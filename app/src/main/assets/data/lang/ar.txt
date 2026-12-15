@@ -1,0 +1,1661 @@
+# Zelda Time to Triumph - Arabic dictionary (English key -> Arabic). # = number placeholder
+Trade item*Talk with the good person to trade it.	غرض للمقايضة*تحدّث مع الشخص المناسب لتبادله.
+You cannot fish here, try to find a pontoon.	لا يمكنك الصيد هنا، حاول إيجاد رصيف.
+You have found a piece of heart!!!	لقد وجدت قطعة قلب!!!
+Collect # more to have a new heart!!!	اجمع # أخرى للحصول على قلب جديد!!!
+You've gained a new heart !!!	لقد حصلت على قلب جديد!!!
+You really enjoy talking to trees, don't you?	تحب الحديث مع الأشجار حقاً، أليس كذلك؟
+Link's house**Do not come any closer.	بيت Link**لا تقترب أكثر.
+N: To the Kakariko Village	الشمال: إلى قرية Kakariko
+E : To Hyrule City	الشرق: إلى مدينة Hyrule
+Nothing caught...	لم يعلق شيء...
+You caught a crawfish!	لقد اصطدت جراد البحر!
+You caught a smelt!	لقد اصطدت سمك الإسملت!
+You caught a zebrafish!	لقد اصطدت سمكة الزيبرا!
+You caught a goby!	لقد اصطدت سمكة الجوبي!
+You caught a crab!	لقد اصطدت سرطاناً!
+You caught an eel larvae!	لقد اصطدت يرقة ثعبان البحر!
+You caught a minnow!	لقد اصطدت سمكة المنو!
+You caught a goldfish!	لقد اصطدت سمكة ذهبية!
+You caught a bleak!	لقد اصطدت سمكة البليك!
+You caught a gudgeon!	لقد اصطدت سمكة الجودجون!
+You caught a loach!	لقد اصطدت سمكة اللوش!
+You caught a stickleback!	لقد اصطدت سمكة أبو شوكة!
+You caught a ruffe!	لقد اصطدت سمكة الروف!
+You caught a blenny!	لقد اصطدت سمكة البلني!
+You caught a magikarp!	لقد اصطدت سمكة ماجيكارب!
+It had no effect...	لم يكن لذلك أي تأثير...
+You caught a trout!*It's a big fish!	لقد اصطدت سمكة سلمونية!*إنها سمكة كبيرة!
+You caught an ayu!*It's a big fish!	لقد اصطدت سمكة أيو!*إنها سمكة كبيرة!
+You caught a black perch!*It's a big fish!	لقد اصطدت سمكة الفرخ الأسود!*إنها سمكة كبيرة!
+You caught an eel!*It's a big fish!	لقد اصطدت ثعبان بحر!*إنها سمكة كبيرة!
+You caught a catfish!*It's a big fish!	لقد اصطدت سمكة السلور!*إنها سمكة كبيرة!
+You caught a largemouth bass!*It's a big fish!	لقد اصطدت سمكة القاروص كبير الفم!*إنها سمكة كبيرة!
+You caught a huchen!*It's a big fish!	لقد اصطدت سمكة الهوخن!*إنها سمكة كبيرة!
+You caught a barbell!*It's a big fish!	لقد اصطدت سمكة البربل!*إنها سمكة كبيرة!
+You caught a lamprey!*It's a big fish!	لقد اصطدت سمكة الجلكي!*إنها سمكة كبيرة!
+You caught a nase!*It's a big fish!	لقد اصطدت سمكة الناز!*إنها سمكة كبيرة!
+You caught a salmon!*This fish is huge!	لقد اصطدت سمكة سلمون!*هذه السمكة ضخمة!
+You caught a sturgeon!*This fish is huge!	لقد اصطدت سمكة الحفش!*هذه السمكة ضخمة!
+You caught an arctic charr!*This fish is huge!	لقد اصطدت سمكة الشار القطبية!*هذه السمكة ضخمة!
+You caught a carp!*This fish is huge!	لقد اصطدت سمكة الشبوط!*هذه السمكة ضخمة!
+You caught a brown bullhead!*This fish is huge!	لقد اصطدت سمكة السلور البني!*هذه السمكة ضخمة!
+You have found a power gem!**Barter it in the city for prices.	لقد وجدت جوهرة قوة!**قايضها في المدينة مقابل مكافآت.
+Good morning sir Link!*You look dreadful, were you asleep?	صباح الخير يا سيد Link!*تبدو في حال سيئة، هل كنت نائماً؟
+The princess wants to see you urgently at the castle!	الأميرة تريد رؤيتك على وجه السرعة في القلعة!
+...	...
+The castle. To the east, don't tell me you've forgotten?	القلعة. شرقاً، لا تقل لي إنك نسيت؟
+Hem Hem...	إهم إهم...
+TUTORIAL : Press B near someone to talk with him, or near a sign to read it.	تعليمات: اضغط B بالقرب من شخص للتحدث معه، أو بالقرب من لافتة لقراءتها.
+You didn't learn any song.	لم تتعلم أي أغنية.
+- SONG OF SOARING*- Do not play	- أغنية التحليق*- لا تعزف
+- Song of Soaring*- DO NOT PLAY	- أغنية التحليق*- لا تعزف
+- SONG OF SOARING*- Inverted Song of Time*- Do not play	- أغنية التحليق*- أغنية الزمن المعكوسة*- لا تعزف
+- Song of Soaring*- INVERTED SONG OF TIME*- Do not play	- أغنية التحليق*- أغنية الزمن المعكوسة*- لا تعزف
+- Song of Soaring*- Inverted Song of Time*- DO NOT PLAY	- أغنية التحليق*- أغنية الزمن المعكوسة*- لا تعزف
+- SONG OF SOARING*- Inverted Song of Time*- Song of Double Time*- Do not play	- أغنية التحليق*- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- Song of Soaring*- INVERTED SONG OF TIME*- Song of Double Time*- Do not play	- أغنية التحليق*- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- Song of Soaring*- Inverted Song of Time*- SONG OF DOUBLE TIME*- Do not play	- أغنية التحليق*- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- Song of Soaring*- Inverted Song of Time*- Song of Double Time*- DO NOT PLAY	- أغنية التحليق*- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- INVERTED SONG OF TIME*- Do not play	- أغنية الزمن المعكوسة*- لا تعزف
+- Inverted Song of Time*- DO NOT PLAY	- أغنية الزمن المعكوسة*- لا تعزف
+- SONG OF DOUBLE TIME*- Do not play	- أغنية الزمن المضاعف*- لا تعزف
+- Song of Double Time*- DO NOT PLAY	- أغنية الزمن المضاعف*- لا تعزف
+- SONG OF SOARING*- Song of Double Time*- Do not play	- أغنية التحليق*- أغنية الزمن المضاعف*- لا تعزف
+- Song of Soaring*- SONG OF DOUBLE TIME*- Do not play	- أغنية التحليق*- أغنية الزمن المضاعف*- لا تعزف
+- Song of Soaring*- Song of Double Time*- DO NOT PLAY	- أغنية التحليق*- أغنية الزمن المضاعف*- لا تعزف
+- INVERTED SONG OF TIME*- Song of Double Time*- Do not play	- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- Inverted Song of Time*- SONG OF DOUBLE TIME*- Do not play	- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+- Inverted Song of Time*- Song of Double Time*- DO NOT PLAY	- أغنية الزمن المعكوسة*- أغنية الزمن المضاعف*- لا تعزف
+No effect...	لا تأثير...
+Link's estate*Private property	عقار Link*ملكية خاصة
+Hyrule City	مدينة Hyrule
+Looks like there are no fish here...	يبدو أنه لا توجد أسماك هنا...
+N: To Hyrule Castle	الشمال: إلى قلعة Hyrule
+The castle is up north, hurry up!	القلعة في الشمال، أسرع!
+The castle is on the other side of the bridge, rush up!	القلعة على الجانب الآخر من الجسر، أسرع!
+The princess is waiting for you at the castle, northerly from here.	الأميرة تنتظرك في القلعة، إلى الشمال من هنا.
+You don't have enough.	ليس لديك ما يكفي.
+Come back if you change your mind.	عد إن غيّرت رأيك.
+A cogwheel for a chicken and # rupees?**              YES ?            no  	ترس مقابل دجاجة و# روبية؟**~> نعم        لا
+A cogwheel for a chicken and # rupees?**              yes              NO ?	ترس مقابل دجاجة و# روبية؟**~نعم        > لا
+You got a cogwheel!*Go and give it to the man near of the waterfall!	حصلت على ترس!*اذهب وأعطه للرجل قرب الشلال!
+A piece of heart for a magma rock and a frosty rock?*              YES ?            no  	قطعة قلب مقابل صخرة حمم وصخرة جليدية؟*~> نعم        لا
+A piece of heart for a magma rock and a frosty rock?*              yes              NO ?	قطعة قلب مقابل صخرة حمم وصخرة جليدية؟*~نعم        > لا
+Sorry, I have nothing in stock anymore.	آسف، لم يتبقَّ عندي شيء في المخزون.
+A wallet able to hold up to # rupees for # feather and # rupees?*              YES ?            no  	محفظة تتسع حتى # روبية مقابل # ريشة و# روبية؟*~> نعم        لا
+A wallet able to hold up to # rupees for # feather and # rupees?*              yes              NO ?	محفظة تتسع حتى # روبية مقابل # ريشة و# روبية؟*~نعم        > لا
+You got a regular wallet!*It allows you to hold up to # rupees!	حصلت على محفظة عادية!*تتسع حتى # روبية!
+A wallet able to hold up to # rubis for a tapestry and # rupees?*              YES ?            no  	محفظة تتسع حتى # روبية مقابل سجادة و# روبية؟*~> نعم        لا
+A wallet able to hold up to # rubis for a tapestry and # rupees?*              yes              NO ?	محفظة تتسع حتى # روبية مقابل سجادة و# روبية؟*~نعم        > لا
+You got a big wallet!*It allows you to hold up to # rupees!!!	حصلت على محفظة كبيرة!*تتسع حتى # روبية!!!
+A wallet able to hold up to # rupees for # amulet, # magma rock and # rupees?*              YES ?            no  	محفظة تتسع حتى # روبية مقابل # تميمة و# صخرة حمم و# روبية؟*~> نعم        لا
+A wallet able to hold up to # rupees for # amulet, # magma rock and # rupees?*              yes              NO ?	محفظة تتسع حتى # روبية مقابل # تميمة و# صخرة حمم و# روبية؟*~نعم        > لا
+You got a huge wallet!!!*It allows you to hold up to # rupees!!!	حصلت على محفظة ضخمة!!!*تتسع حتى # روبية!!!
+A chicken for # bags of rice and # bags of olives?**              YES ?            no  	دجاجة مقابل # أكياس أرز و# أكياس زيتون؟**~> نعم        لا
+A chicken for # bags of rice and # bags of olives?**              yes              NO ?	دجاجة مقابل # أكياس أرز و# أكياس زيتون؟**~نعم        > لا
+You got a chicken!	حصلت على دجاجة!
+You can't carry more...	لا يمكنك حمل المزيد...
+A feather for # jars of spices and # bags of olives ?*              YES ?            no  	ريشة مقابل # برطمانات توابل و# أكياس زيتون؟*~> نعم        لا
+A feather for # jars of spices and # bags of olives?*              yes              NO ?	ريشة مقابل # برطمانات توابل و# أكياس زيتون؟*~نعم        > لا
+You got a feather!	حصلت على ريشة!
+A bag of rice for # rupees?**              YES ?            no  	كيس أرز مقابل # روبية؟**~> نعم        لا
+A bag of rice for # rupees?**              yes              NO ?	كيس أرز مقابل # روبية؟**~نعم        > لا
+You got a bag of rice!	حصلت على كيس أرز!
+A bag of olives for # rupees?**              YES ?            no  	كيس زيتون مقابل # روبية؟**~> نعم        لا
+A bag of olives for # rupees?**              yes              NO ?	كيس زيتون مقابل # روبية؟**~نعم        > لا
+You got a bag of olives!	حصلت على كيس زيتون!
+I feel like I spent my entire life sweeping...*One of these days, I would like to go on a journey...	أشعر أنني قضيت عمري كله في الكنس...*في يوم من الأيام أريد أن أقوم برحلة...
+Is this a chart you have?*Do you mind giving it to me? I dream of going in a travel to see wonderful things!	هل هذه خريطة بحوزتك؟*هل تمانع أن تعطيني إياها؟ أحلم بالسفر لرؤية أشياء رائعة!
+I will give you my broom in return, is it okay with you?*              YES ?            no  	سأعطيك مكنستي مقابلها، هل توافق؟*~> نعم        لا
+I will give you my broom in return, is it okay with you?*              yes              NO ?	سأعطيك مكنستي مقابلها، هل توافق؟*~نعم        > لا
+Thank you! Take my broom as a reward. It's a first-class broom, it is in my family since centuries, you're making a good deal!	شكراً لك! خذ مكنستي مكافأة. إنها مكنسة من الطراز الأول، توارثتها عائلتي منذ قرون، إنها صفقة رابحة!
+Oh. If that's so I guess I just have to keep sweeping...	آه. إن كان الأمر كذلك فعليّ أن أواصل الكنس...
+You traded the chart for a broom!	لقد بدّلت الخريطة بمكنسة!
+So, where am I going?	إذن، إلى أين أنا ذاهب؟
+Sometimes, in my dream, I eat them spit roasted...	أحياناً، في أحلامي، آكلها مشوية على السيخ...
+This town is full of shops of all kinds, too bad I'm interested in none of them...	هذه البلدة مليئة بالمتاجر من كل نوع، للأسف لا يهمني أي منها...
+Since the return of the peace, princess Zelda made a lot for Hyrule. There wouldn't be such prosperous town without her.	منذ عودة السلام، فعلت الأميرة Zelda الكثير من أجل Hyrule. لما كانت هناك مدينة مزدهرة هكذا بدونها.
+To barter is the only way to get some rare objects, or some ingredients to cook.	المقايضة هي الطريقة الوحيدة للحصول على بعض الأغراض النادرة أو مكونات الطبخ.
+My Mom always tells me not to get close the hens... Why?	أمي تقول لي دائماً ألا أقترب من الدجاجات... لماذا؟
+The princess insists that we keep watching on the city... But every one know that Ganon is dead...	الأميرة تصرّ على أن نبقى نراقب المدينة... لكن الجميع يعرف أن Ganon قد مات...
+I would rather sleep in the castle instead of mounting guard here...	أفضّل النوم في القلعة على الوقوف للحراسة هنا...
+Life is good in Hyrule since Ganon is not a threat anymore, thanks again Link!	الحياة جميلة في Hyrule منذ أن زال خطر Ganon، شكراً لك مجدداً يا Link!
+Since the theft in the castle, the princess doubled the guard... and here I am, again...	منذ السرقة في القلعة، ضاعفت الأميرة الحرس... وها أنا ذا مجدداً...
+Join up, they said... It's a man's life, they said...	انضمّ إلينا، قالوا... إنها حياة الرجال، قالوا...
+I heard that a very precious object has been stolen in the castle, and since then the princess would have become an absolute paranoiac...	سمعت أن غرضاً ثميناً جداً سُرق من القلعة، ومنذ ذلك الحين أصبحت الأميرة شديدة الارتياب...
+I guess it was something she was fond of... A mirror of her collection, probably...	أظن أنه كان شيئاً عزيزاً عليها... مرآة من مجموعتها على الأرجح...
+Zzzzz... Zzzzz...	زززز... زززز...
+N : To Ganon Castle	الشرق: إلى قلعة Ganon
+The Moon Pearl for a wheel, a gauge, an energy core and # Gold Ganon?*              YES ?            no  	لؤلؤة القمر مقابل عجلة ومقياس ونواة طاقة و# Ganon ذهبي؟*~> نعم        لا
+The Moon Pearl for a wheel, a gauge, an energy core and # Gold Ganon?*              yes              NO ?	لؤلؤة القمر مقابل عجلة ومقياس ونواة طاقة و# Ganon ذهبي؟*~نعم        > لا
+You got the Moon Pearl!*You regain your normal aspect and the use of your weapons!	حصلت على لؤلؤة القمر!*استعدت هيئتك الطبيعية واستخدام أسلحتك!
+A wallet able to hold up to # Gold Ganon for a pearl and # Gold Ganon?*              YES ?            no  	محفظة تتسع حتى # Ganon ذهبي مقابل لؤلؤة و# Ganon ذهبي؟*~> نعم        لا
+A wallet able to hold up to # Gold Ganon for a pearl and # Gold Ganon?*              yes              NO ?	محفظة تتسع حتى # Ganon ذهبي مقابل لؤلؤة و# Ganon ذهبي؟*~نعم        > لا
+You got a regular wallet!*It allows you to hold up to # Gold Ganon!	حصلت على محفظة عادية!*تتسع حتى # Ganon ذهبي!
+A wallet able to hold up to # Gold Ganon for an amulet and # Gold Ganon?*              YES ?            no  	محفظة تتسع حتى # Ganon ذهبي مقابل تميمة و# Ganon ذهبي؟*~> نعم        لا
+A wallet able to hold up to # Gold Ganon for an amulet and # Gold Ganon?*              yes              NO ?	محفظة تتسع حتى # Ganon ذهبي مقابل تميمة و# Ganon ذهبي؟*~نعم        > لا
+You got a big wallet!*It allows you to hold up to # Gold Ganon!!!	حصلت على محفظة كبيرة!*تتسع حتى # Ganon ذهبي!!!
+A wallet able to hold up to # Gold Ganon for a perfume, a frosty rock and # Gold Ganon?*              YES ?            no  	محفظة تتسع حتى # Ganon ذهبي مقابل عطر وصخرة جليدية و# Ganon ذهبي؟*~> نعم        لا
+A wallet able to hold up to # Gold Ganon for a perfume, a frosty rock and # Gold Ganon?*              yes              NO ?	محفظة تتسع حتى # Ganon ذهبي مقابل عطر وصخرة جليدية و# Ganon ذهبي؟*~نعم        > لا
+You got a huge wallet!!!*It allows you to hold up to # Gold Ganon!!!	حصلت على محفظة ضخمة!!!*تتسع حتى # Ganon ذهبي!!!
+A wheel for # jars of spices?**              YES ?            no  	عجلة مقابل # برطمانات توابل؟**~> نعم        لا
+A wheel for # jars of spices?**              yes              NO ?	عجلة مقابل # برطمانات توابل؟**~نعم        > لا
+You got a wheel!*...*Awesome...	حصلت على عجلة!*...*رائع...
+A bomb bag for # pepper et # jars of spices?**              YES ?            no  	حقيبة قنابل مقابل # فلفل و# برطمانات توابل؟**~> نعم        لا
+A bomb bag for # pepper et # jars of spices?**              yes              NO ?	حقيبة قنابل مقابل # فلفل و# برطمانات توابل؟**~نعم        > لا
+You got a bomb bag!*You will be able to blow out new ways!	حصلت على حقيبة قنابل!*ستتمكن من تفجير طرق جديدة!
+A magma rock for a tapestry, an amulet and a perfume?*              YES ?            no  	صخرة حمم مقابل سجادة وتميمة وعطر؟*~> نعم        لا
+A magma rock for a tapestry, an amulet and a perfume?*              yes              NO ?	صخرة حمم مقابل سجادة وتميمة وعطر؟*~نعم        > لا
+You got a magma rock!	حصلت على صخرة حمم!
+A pearl for # jars of spices and # Gold Ganon? *              YES ?            no  	لؤلؤة مقابل # برطمانات توابل و# Ganon ذهبي؟*~> نعم        لا
+A pearl for # jars of spices and # Gold Ganon? *              yes              NO ?	لؤلؤة مقابل # برطمانات توابل و# Ganon ذهبي؟*~نعم        > لا
+You got a pearl!	حصلت على لؤلؤة!
+A jar of spices for # Gold Ganon?**              YES ?            no  	برطمان توابل مقابل # Ganon ذهبي؟**~> نعم        لا
+A jar of spices for # Gold Ganon?**              yes              NO ?	برطمان توابل مقابل # Ganon ذهبي؟**~نعم        > لا
+You got a jar of spice!	حصلت على برطمان توابل!
+He! Heeeee! Heeeeeeee!	هه! هيييي! هيييييي!
+Last night, the barman didn't have beer left... Ganon turned red with rage and started to destroy everything...*In the end, no one has anything left to drink...	ليلة أمس، نفدت الجعة من صاحب الحانة... احمرّ وجه Ganon غضباً وبدأ يحطم كل شيء...*في النهاية، لم يبقَ لأحد شيء يشربه...
+The destroyed houses were Ganon's opponents' ones...	البيوت المحطمة كانت لخصوم Ganon...
+The bar is destroyed too, but... ...for other reasons...	الحانة محطمة أيضاً، لكن... لأسباب أخرى...
+The market place is main attraction of the city, now that the bar is ruined...	السوق هو الوجهة الرئيسية في المدينة الآن، بعد أن دُمّرت الحانة...
+You've got the Moon Pearl?*Well, in view of the result, maybe it wasn't that much of a good deal...	حصلت على لؤلؤة القمر؟*حسناً، بالنظر إلى النتيجة، ربما لم تكن صفقة جيدة...
+The Moon Pearl helps you regain a human aspect. A stallholder has one, but it's far too expensive...	لؤلؤة القمر تساعدك على استعادة هيئتك البشرية. أحد الباعة يملك واحدة، لكنها باهظة الثمن...
+N : Holy Lands - Camping prohibited	الشمال: الأراضي المقدسة - ممنوع التخييم
+A wallet able to hold up to # Gold coins for a chicken and # Gold coins?*              YES ?            no  	محفظة تتسع حتى # عملة ذهبية مقابل دجاجة و# عملة ذهبية؟*~> نعم        لا
+A wallet able to hold up to # Gold coins for a chicken and # Gold coins?*              yes              NO ?	محفظة تتسع حتى # عملة ذهبية مقابل دجاجة و# عملة ذهبية؟*~نعم        > لا
+You got a regular wallet!*It allows you to hold up to # Gold coins!	حصلت على محفظة عادية!*تتسع حتى # عملة ذهبية!
+A wallet able to hold up to # Gold coins for a perfume and # Gold coins?*              YES ?            no  	محفظة تتسع حتى # عملة ذهبية مقابل عطر و# عملة ذهبية؟*~> نعم        لا
+A wallet able to hold up to # Gold coins or a perfume and # Gold coins?*              yes              NO ?	محفظة تتسع حتى # عملة ذهبية مقابل عطر و# عملة ذهبية؟*~نعم        > لا
+You got a big wallet!*It allows you to hold up to # Gold coins!!!	حصلت على محفظة كبيرة!*تتسع حتى # عملة ذهبية!!!
+A wallet able to hold up to # Gold coins for a tapestry, a magma rock and # Gold coins?*              YES ?            no  	محفظة تتسع حتى # عملة ذهبية مقابل سجادة وصخرة حمم و# عملة ذهبية؟*~> نعم        لا
+A wallet able to hold up to # Gold coins for a tapestry, a magma rock and # Gold coins?*              yes              NO ?	محفظة تتسع حتى # عملة ذهبية مقابل سجادة وصخرة حمم و# عملة ذهبية؟*~نعم        > لا
+You got a huge wallet!!!*It allows you to hold up to # Gold coins!!!	حصلت على محفظة ضخمة!!!*تتسع حتى # عملة ذهبية!!!
+An amulet for # chicken and # bags of olives?*              YES ?            no  	تميمة مقابل # دجاجة و# أكياس زيتون؟*~> نعم        لا
+An amulet for # chicken and # bags of olives?*              yes              NO ?	تميمة مقابل # دجاجة و# أكياس زيتون؟*~نعم        > لا
+You got an amulet!	حصلت على تميمة!
+A feather for a jar of spices and a bag of olives?*              YES ?            no  	ريشة مقابل برطمان توابل وكيس زيتون؟*~> نعم        لا
+A feather for a jar of spices and a bag of olives?*              yes              NO ?	ريشة مقابل برطمان توابل وكيس زيتون؟*~نعم        > لا
+With all these wolves, it's very dangerous to leave the village...	مع كل هذه الذئاب، من الخطر جداً مغادرة القرية...
+Your weapon looks like this of the Knights... *Did you ever fight wolves with it?	سلاحك يشبه سلاح الفرسان... *هل قاتلت الذئاب به من قبل؟
+I hate hens, but if the wolves manage to get in the village, maybe they won't dare coming close...	أكره الدجاجات، لكن إن تمكنت الذئاب من دخول القرية فربما لن تجرؤ على الاقتراب منها...
+The torchs at the entry of the village keep the wolves away, but they come closer and closer every day...	المشاعل عند مدخل القرية تُبعد الذئاب، لكنها تقترب أكثر فأكثر كل يوم...
+The chief of the village had a bar built recently... They say that he would have done this to attract the Hylian Knights so that they would protect us...	زعيم القرية بنى حانة مؤخراً... يقولون إنه فعل ذلك لجذب فرسان Hylian كي يحموننا...
+When time is no good, I make marmelades to keep me busy... But in this season, I guess I will have to find another activity...	حين يسوء الطقس أصنع المربى لأبقى مشغولة... لكن في هذا الموسم أظنني سأبحث عن نشاط آخر...
+Is that a broom you have?*I feel a vocation springing up in me... Will you cede it to me for my last marmelade jar?	هل هذه مكنسة معك؟*أشعر بنداء دعوة في داخلي... هل تتنازل لي عنها مقابل آخر برطمان مربى عندي؟
+This broom for a marmelade pot?**              YES ?            no  	هذه المكنسة مقابل برطمان مربى؟**~> نعم        لا
+This broom for a marmelade pot?**              yes              NO ?	هذه المكنسة مقابل برطمان مربى؟**~نعم        > لا
+Great! This will keep my mind away of all the problems of this time, and maybe it will even keep the wolves away of me!	رائع! هذا سيصرف ذهني عن كل مشاكل هذا الزمن، وربما يُبعد الذئاب عني أيضاً!
+Sooner or later, I'm sure you will give it to me...	عاجلاً أم آجلاً، أنا واثقة أنك ستعطيني إياها...
+You traded the broom for a marmelade pot!	لقد بدّلت المكنسة ببرطمان مربى!
+Giving is giving!	العطاء عطاء!
+Hyrule Castle	قلعة Hyrule
+N : To the graveyard	الشمال: إلى المقبرة
+Welcome in the castle, Sir Link!	أهلاً بك في القلعة يا سيد Link!
+We were ordered to let you pass.	تلقينا أمراً بالسماح لك بالمرور.
+Ganon Castle	قلعة Ganon
+# Gold Ganon and we let ya come'n go in the castle?*              YES ?            no  	# Ganon ذهبي ونتركك تدخل وتخرج من القلعة؟*~> نعم        لا
+# Gold Ganon and we let ya come'n go in the castle?*              yes              NO ?	# Ganon ذهبي ونتركك تدخل وتخرج من القلعة؟*~نعم        > لا
+You can go.	يمكنك المرور.
+MAY THE WAY TO THE TRIFORCE BE OPENED FOR YOU...*SEE APPEAR THE TEMPLE OF THE TRIFORCE!	ليُفتح لك الطريق إلى Triforce...*ليظهر معبد Triforce!
+W : To Hyrule Castle	الغرب: إلى قلعة Hyrule
+N : To the waterfalls	الشمال: إلى الشلالات
+E : Entry of the Lost Woods	الشرق: مدخل الغابة الضائعة
+You've found a magic crystal!!!	لقد وجدت بلورة سحرية!!!
+Again # left to find!	بقي # للعثور عليها!
+Finally you've got them all!!!	أخيراً حصلت عليها كلها!!!
+Do you want to save your game?**                    ? YES ?*                      no   	هل تريد حفظ لعبتك؟**~> نعم*~   لا
+Do you want to save your game?**                      yes  *                    ? NO  ?	هل تريد حفظ لعبتك؟**~   نعم*~> لا
+Game saved.	تم حفظ اللعبة.
+I'm building an opera here, I don't have time to talk during the break!	أبني دار أوبرا هنا، ليس لدي وقت للحديث أثناء الاستراحة!
+What's more, I've lost my precious star accessory...	وفوق ذلك، فقدت إكسسوار النجمة الثمين الخاص بي...
+You've found my fetish skull???*I had forgotten it in jail...*Give it back! I will be eternally grateful!	وجدت جمجمتي التميمة؟؟؟*كنت قد نسيتها في السجن...*أعدها إليّ! سأكون ممتناً لك إلى الأبد!
+This skull for my gratefulness, ok?**              YES ?            no  	هذه الجمجمة مقابل امتنانه، موافق؟**~> نعم        لا
+This skull for my gratefulness, ok?**              yes              NO ?	هذه الجمجمة مقابل امتنانه، موافق؟**~نعم        > لا
+Thank you! I regain all motivation! I will finish this opera!	شكراً لك! استعدت كل حماسي! سأُنهي هذه الأوبرا!
+After a break...	بعد استراحة...
+Thief...	لص...
+You traded the skull for an IOU!	لقد بدّلت الجمجمة بسند دين!
+To be or not to be? that is the question...	أكون أو لا أكون؟ تلك هي المسألة...
+do I say it well ?	هل ألقيتها جيداً؟
+Temple of Courage**Courage, flee!	معبد الشجاعة**يا شجاعة، اهربي!
+Welcome at Tingle's place!	أهلاً بك في مكان Tingle!
+Temple of Air**Chance of cold!	معبد الهواء**احتمال برد قارس!
+S : To Mabe Village	الجنوب: إلى قرية Mabe
+Mabe Village	قرية Mabe
+A tapestry for # pearls and # jars of spices? **              YES ?            no  	سجادة مقابل # لآلئ و# برطمانات توابل؟**~> نعم        لا
+A tapestry for # pearls and # jars of spices? **              yes              NO ?	سجادة مقابل # لآلئ و# برطمانات توابل؟**~نعم        > لا
+You got a tapestry!	حصلت على سجادة!
+An amulet for # chickens and # bags of olives? *              YES ?            no  	تميمة مقابل # دجاجات و# أكياس زيتون؟*~> نعم        لا
+An amulet for # chickens and # bags of olives? *              yes              NO ?	تميمة مقابل # دجاجات و# أكياس زيتون؟*~نعم        > لا
+A pearl for # jars of spices and # bags of rice?*              YES ?            no  	لؤلؤة مقابل # برطمانات توابل و# أكياس أرز؟*~> نعم        لا
+A pearl for # jars of spices and # bags of rice?*              yes              NO ?	لؤلؤة مقابل # برطمانات توابل و# أكياس أرز؟*~نعم        > لا
+A bag of rice for a bag of olives and # rupees? *              YES ?            no  	كيس أرز مقابل كيس زيتون و# روبية؟*~> نعم        لا
+A bag of rice for a bag of olives and # rupees? *              yes              NO ?	كيس أرز مقابل كيس زيتون و# روبية؟*~نعم        > لا
+The men of the village are all obsessed by the fishing contest...*I wonder who will be the winner...	رجال القرية كلهم مهووسون بمسابقة الصيد...*أتساءل من سيكون الفائز...
+You're participating in the fishing contest too?*...*...	أنت تشارك في مسابقة الصيد أيضاً؟*...*...
+In the end you're just like the others...	في النهاية أنت مثل الآخرين...
+You won the fishing contest?*...*...	فزت بمسابقة الصيد؟*...*...
+I am your biggest fan!!!	أنا أكبر معجب بك!!!
+A fishing stand has just opened at the west of the village...*The owner organizes a great fishing contest to mark the start of his shop.	افتُتح للتو كشك صيد غرب القرية...*صاحبه ينظم مسابقة صيد كبيرة احتفالاً بافتتاح متجره.
+You are in the contest too? *It's hopeless, I can't find more than three types of fish...	أنت في المسابقة أيضاً؟ *الأمر ميؤوس منه، لا أجد أكثر من ثلاثة أنواع من الأسماك...
+Since the fishing contest is over, everyone returned to his own business.	بما أن مسابقة الصيد انتهت، عاد كل واحد إلى عمله.
+Ma e Vi l ge	قرية Mabe
+Hang-out of the Fearless Knights	ملتقى الفرسان الشجعان
+A power gem for # pearls?**              YES ?            no  	جوهرة قوة مقابل # لآلئ؟**~> نعم        لا
+A power gem for # pearls?**              yes              NO ?	جوهرة قوة مقابل # لآلئ؟**~نعم        > لا
+A power gem for # feathers?**              YES ?            no  	جوهرة قوة مقابل # ريشات؟**~> نعم        لا
+A power gem for # feathers?**              yes              NO ?	جوهرة قوة مقابل # ريشات؟**~نعم        > لا
+A power gem for # chickens?**              YES ?            no  	جوهرة قوة مقابل # دجاجات؟**~> نعم        لا
+A power gem for # chickens?**              yes              NO ?	جوهرة قوة مقابل # دجاجات؟**~نعم        > لا
+A chicken for # bag of rice and # bags of olives? *              YES ?            no  	دجاجة مقابل # كيس أرز و# أكياس زيتون؟*~> نعم        لا
+A chicken for # bag of rice and # bags of olives? *              yes              NO ?	دجاجة مقابل # كيس أرز و# أكياس زيتون؟*~نعم        > لا
+Beyond Hyrule's South border, a gigantic ocean is said to stand...	يقال إن محيطاً هائلاً يقع وراء الحدود الجنوبية لـ Hyrule...
+At the mating season the seagulls get over the cliff separating us from the seashore and come in the village.	في موسم التزاوج تعبر النوارس الجرف الذي يفصلنا عن الشاطئ وتأتي إلى القرية.
+This village is under the protection of the Hylian Knights, you are safe here.	هذه القرية تحت حماية فرسان Hylian، أنت في أمان هنا.
+Yet, since a tavern opened in the neighbouring town, we don't see our protectors around anymore...	لكن منذ افتتاح حانة في البلدة المجاورة، لم نعد نرى حماتنا حولنا...
+Not here either? But where did I lose it?	ليست هنا أيضاً؟ لكن أين أضعتها؟
+You have found my mother-in-law's vase??? *She makes me look for it everywhere for centuries! *Give it back right away!	وجدت مزهرية حماتي؟؟؟ *تجعلني أبحث عنها في كل مكان منذ قرون! *أعدها إليّ فوراً!
+This vase for a stuff I just found, ok?**              YES ?            no  	هذه المزهرية مقابل غرض وجدته للتو، موافق؟**~> نعم        لا
+This vase for a stuff I just found, ok?**              yes              NO ?	هذه المزهرية مقابل غرض وجدته للتو، موافق؟**~نعم        > لا
+Wise resolution kid.	قرار حكيم يا فتى.
+Kill him...	اقتله...
+You traded the boot for a hammer!	لقد بدّلت الحذاء بمطرقة!
+You wanna enter my gang?**              YES ?            no  	هل تريد الانضمام إلى عصابتي؟**~> نعم        لا
+You wanna enter my gang?**              yes              NO ?	هل تريد الانضمام إلى عصابتي؟**~نعم        > لا
+Ha! Ha! Ha! *I was kidding! *Pathetic little fool! *Do you realize who you are dealing with?!	ها! ها! ها! *كنت أمزح! *أيها الأحمق المسكين! *هل تدرك مع من تتعامل؟!
+Temple of Wisdom**Only the wise ones will stay away from it.	معبد الحكمة**الحكماء وحدهم يبتعدون عنه.
+Boat rental shop	محل تأجير القوارب
+The boat shop is closed for today, I am about to win the fishing contest, I already have three differents!	محل القوارب مغلق اليوم، أوشك على الفوز بمسابقة الصيد، لدي بالفعل ثلاثة أنواع مختلفة!
+Would you like to rent a boat for # rupees?**              YES ?            no  	هل تود استئجار قارب مقابل # روبية؟**~> نعم        لا
+Would you like to rent a boat for # rupees?**              yes              NO ?	هل تود استئجار قارب مقابل # روبية؟**~نعم        > لا
+You can use the boat at the pontoon, have fun, but don't go too far.	يمكنك استخدام القارب عند الرصيف، استمتع، لكن لا تبتعد كثيراً.
+(far away voice:) *I told you... DON'T GO TOO FAR!!!!	(صوت من بعيد:) *قلت لك... لا تبتعد كثيراً!!!!
+Abyss Cave**Thank you to don't come look for the descendant of the wisemen who is not hidding here.	كهف الأعماق**شكراً لك على عدم البحث عن سليل الحكماء الذي لا يختبئ هنا.
+Blacksmith	الحداد
+Great Pyramid	الهرم العظيم
+HINT #: The stone the most at the right is the second one. *HINT #: The stones must all be removed by weight order.	تلميح #: الحجر الأقصى يميناً هو الثاني. *تلميح #: يجب إزالة كل الأحجار بترتيب الوزن.
+HINT #: The tail's stones must be removed before the fin's one. *HINT #: The eye's stone must be the fifth you remove.	تلميح #: يجب إزالة أحجار الذيل قبل حجر الزعنفة. *تلميح #: حجر العين يجب أن يكون الخامس الذي تزيله.
+HINT #: The water stones must be removed before the last one of the tail. *HINT #: The eye's stone must be removed after the fin's one.	تلميح #: يجب إزالة أحجار الماء قبل آخر حجر في الذيل. *تلميح #: يجب إزالة حجر العين بعد حجر الزعنفة.
+HINT #: The last stone is not the eye. *HINT #: The # stones of the tail must not be removed one after the other.	تلميح #: الحجر الأخير ليس حجر العين. *تلميح #: يجب ألا تُزال # أحجار الذيل واحداً تلو الآخر.
+HINT #: One of the nine hints is a fake.	تلميح #: أحد التلميحات التسعة مزيف.
+N : Rocky Mountains	الشمال: الجبال الصخرية
+Kakariko Village	قرية Kakariko
+The Pegasus boots for a tapestry and a perfume? *              YES ?            no  	حذاء Pegasus مقابل سجادة وعطر؟*~> نعم        لا
+The Pegasus boots for a tapestry and a perfume? *              yes              NO ?	حذاء Pegasus مقابل سجادة وعطر؟*~نعم        > لا
+You got the Pegasus boots! *Hold R to run!	حصلت على حذاء Pegasus! *اضغط R مطولاً للركض!
+A perfume for # feathers and # bags of rice? **              YES ?            no  	عطر مقابل # ريشات و# أكياس أرز؟**~> نعم        لا
+A perfume for # feathers and # bags of rice? **              yes              NO ?	عطر مقابل # ريشات و# أكياس أرز؟**~نعم        > لا
+You got a perfume!	حصلت على عطر!
+A jar of spices for # rupees?**              YES ?            no  	برطمان توابل مقابل # روبية؟**~> نعم        لا
+A jar of spices for # rupees?**              yes              NO ?	برطمان توابل مقابل # روبية؟**~نعم        > لا
+The Kakariko Village is a prerequisite for all adventurers willing to climb up the mountain. The less brave ones just reach the saloon...	قرية Kakariko محطة لا بد منها لكل مغامر يريد تسلق الجبل. أما الأقل شجاعة فيكتفون بالوصول إلى الحانة...
+Welcome in our village, Link! *Have fun, but don't go too close of the cactus...	أهلاً بك في قريتنا يا Link! *استمتع، لكن لا تقترب كثيراً من الصبار...
+The Pegasus boots make you going much much faster. It's a real advantage in a fight.	حذاء Pegasus يجعلك أسرع بكثير. إنه ميزة حقيقية في القتال.
+You have these boots? *Then you must be pretty strong now...	معك هذا الحذاء؟ *إذن لا بد أنك قوي جداً الآن...
+A frosty rock for a tapestry, an amulet and a perfume? *              YES ?            no  	صخرة جليدية مقابل سجادة وتميمة وعطر؟*~> نعم        لا
+A frosty rock for a tapestry, an amulet and a perfume? *              yes              NO ?	صخرة جليدية مقابل سجادة وتميمة وعطر؟*~نعم        > لا
+You got a frosty rock!	حصلت على صخرة جليدية!
+A pearl for a jar of spices and a bag of rice? *              YES ?            no  	لؤلؤة مقابل برطمان توابل وكيس أرز؟*~> نعم        لا
+A pearl for a jar of spices and a bag of rice? *              yes              NO ?	لؤلؤة مقابل برطمان توابل وكيس أرز؟*~نعم        > لا
+This village is under the protection of the # Wise Men. Because of their magic, you have to go pretty far before seeing a wolf...	هذه القرية تحت حماية الحكماء الـ #. بفضل سحرهم، عليك أن تبتعد كثيراً قبل أن ترى ذئباً...
+You are here in the safer village you could find. Nothing to see withthe hamlet in the center doomed to disappear, or with the west village protected by alcoholics...	أنت هنا في أكثر القرى أماناً. لا شيء يُذكر مقارنة بالقرية الصغيرة في الوسط المحكوم عليها بالزوال، أو بالقرية الغربية التي يحميها السكارى...
+Temple of Time	معبد الزمن
+Mine Entry	مدخل المنجم
+Temple of Power**Only for sturdy.	معبد القوة**للأقوياء فقط.
+I isolated myself from the world to meditate on the meaning of life...	عزلت نفسي عن العالم لأتأمل في معنى الحياة...
+...but I must admitt I miss some particular things...	...لكن عليّ الاعتراف بأنني أفتقد بعض الأشياء بعينها...
+Is this a bottle of wine you have??? *Give it to me! I will give you gold for it!!!	هل هذه زجاجة نبيذ معك؟؟؟ *أعطنيها! سأعطيك ذهباً مقابلها!!!
+This bottle for gold, ok ?**              YES ?            no  	هذه الزجاجة مقابل الذهب، موافق؟**~> نعم        لا
+This bottle for gold, ok ?**              yes              NO ?	هذه الزجاجة مقابل الذهب، موافق؟**~نعم        > لا
+I feel I'm getting close of the truth!	أشعر أنني أقترب من الحقيقة!
+...*I will have to meditate on the meaning of your refusal...	...*سأضطر للتأمل في معنى رفضك...
+You traded the bottle for Gold Dust!	لقد بدّلت الزجاجة بغبار ذهب!
+I finally found the meaning of life... -hiccup- !	وجدت أخيراً معنى الحياة... -هيك- !
+Tower of Ice**The way will open when all the power gems are found.	برج الجليد**سيُفتح الطريق عند العثور على كل جواهر القوة.
+From here I can admire the lake of lava... *In fact, I love all the red and shiny things.	من هنا أستطيع الإعجاب ببحيرة الحمم... *في الواقع أحب كل الأشياء الحمراء اللامعة.
+Mmm... it's an amazing gemstone you have here... *Would you give it to me for... a surprise?	مممم... هذه جوهرة مذهلة معك... *هل تعطيني إياها مقابل... مفاجأة؟
+This red gemstone for a surprise, ok?**              YES ?            no  	هذه الجوهرة الحمراء مقابل مفاجأة، موافق؟**~> نعم        لا
+This red gemstone for a surprise, ok?**              yes              NO ?	هذه الجوهرة الحمراء مقابل مفاجأة، موافق؟**~نعم        > لا
+Thank you! Here is your surprise! I tried to get ride of it for a looong time...	شكراً لك! إليك مفاجأتك! كنت أحاول التخلص منها منذ زمن طويييل...
+Too bad for you, no gemstone no surprise.	سوء حظك، لا جوهرة لا مفاجأة.
+You traded the red gemstone for an anvil! You can't run nor swim while you have it!	لقد بدّلت الجوهرة الحمراء بسندان! لا يمكنك الركض ولا السباحة وهو معك!
+I feel like I have a great weight off me, and I'm wealthier too, so happy!	أشعر وكأن حملاً ثقيلاً أُزيح عني، وأصبحت أغنى أيضاً، يا لسعادتي!
+Temple of Fire	معبد النار
+We are talking reindeers.	نتحدث عن حيوانات الرنة.
+We ran aground here after crashing into a seagull... *It wouldn't have happened if I had have a horn...	جنحنا هنا بعد أن اصطدمنا بنورس... *لم يكن ليحدث ذلك لو كان معي بوق...
+Oh, I almost forgot: *Ho! Ho! Ho!	آه، كدت أنسى: *هو! هو! هو!
+Is this a bell here? It's giving me an idea... Would you give it to me? I don't have pony anymore, but I guess I can find something to thank you...	هل هذا جرس؟ لقد أعطاني فكرة... هل تعطيني إياه؟ لم يعد لدي مهر، لكن أظنني أستطيع إيجاد شيء لأشكرك به...
+This little bell for a gift, ok?**              YES ?            no  	هذا الجرس الصغير مقابل هدية، موافق؟**~> نعم        لا
+This little bell for a gift, ok?**              yes              NO ?	هذا الجرس الصغير مقابل هدية، موافق؟**~نعم        > لا
+Thank you! Here is your gift: the axe I had to deliver to the local executioner. Happy ?	شكراً لك! إليك هديتك: الفأس الذي كان عليّ تسليمه للجلاد المحلي. سعيد؟
+... *What is your name, naughty boy?*I strike you off my list.	... *ما اسمك أيها الولد الشقي؟*سأشطبك من قائمتي.
+You traded the little bell for an axe!	لقد بدّلت الجرس الصغير بفأس!
+Ho! Ho! Ho!	هو! هو! هو!
+That's all very well, but how do I go home?	كل هذا جميل، لكن كيف أعود إلى البيت؟
+TUTORIAL :*A hit on one of these colored sphere switch the stumbling blocks.	تعليمات:*ضربة على إحدى هذه الكرات الملونة تبدّل العوائق.
+You have found a sword!!!*Use it with X, or keep X held to charge a spin attack!	لقد وجدت سيفاً!!!*استخدمه بالزر X، أو أبقِ X مضغوطاً لشحن هجوم دوّار!
+TUTORIAL :*Falling in a hole will bring you at the floor below. However, if there is no floor below like here, a fall will make you lose life and will bring at the entry of the area, so be careful!	تعليمات:*السقوط في حفرة يوصلك إلى الطابق الأسفل. لكن إن لم يكن هناك طابق أسفل كما هنا، فالسقوط يُفقدك الحياة ويعيدك إلى مدخل المنطقة، فكن حذراً!
+TUTORIAL :*During the game, you might see some spots apparently inaccessible, like the platform underneath. You will then have	تعليمات:*أثناء اللعبة قد ترى أماكن تبدو بعيدة المنال، مثل المنصة في الأسفل. ستحتاج حينها إلى
+to come back later with more equipment to reach it.	العودة لاحقاً بمعدات أكثر للوصول إليها.
+The guards saw you heading toward the forest, I thought you may have a lead so I ran up...	رأى الحراس أنك متجه نحو الغابة، ظننت أن لديك أثراً فركضت إليك...
+Mmm... This stele is written in ancient hylian... I will translate it:	مممم... هذه المسلّة مكتوبة بلغة Hylian القديمة... سأترجمها:
+At the dawn of cataclysm, shall the heroe find this stele. The Pendents of Courage, Wisdom and Power in his possession, his only chance to save the world will arise.	عند فجر الكارثة، سيجد البطل هذه المسلّة. وبحوزته قلائد الشجاعة والحكمة والقوة، ستنشأ فرصته الوحيدة لإنقاذ العالم.
+I'm afraid we'll have to forget about the ocarina for a moment...*If this stele says the truth, you have to gather the # pendents as soon as possible...	أخشى أن علينا نسيان الأوكارينا للحظة...*إن كانت هذه المسلّة صادقة، فعليك جمع القلائد الـ # في أسرع وقت ممكن...
+They are hidden in # temples, the nearest is a tower by the waterfalls, north of here... Take this map, it will help you find your way!	إنها مخبأة في # معابد، أقربها برج قرب الشلالات، شمال هنا... خذ هذه الخريطة، ستساعدك في إيجاد طريقك!
+You got the map of Hyrule!**Press L outdoors to see it.	حصلت على خريطة Hyrule!**اضغط L في الخارج لرؤيتها.
+The first pendent is in a tower North of this forest. Leave the forest by the West and head North to arrive in the waterfalls area.	القلادة الأولى في برج شمال هذه الغابة. اترك الغابة من الغرب واتجه شمالاً لتصل إلى منطقة الشلالات.
+The second pendent is in the temple in the middle of the Lake. You should rent a boat at the Mabe village...	القلادة الثانية في المعبد وسط البحيرة. عليك استئجار قارب من قرية Mabe...
+The last pendent is in a temple surrounded by the mountains, North of the Kakariko Village.	القلادة الأخيرة في معبد تحيط به الجبال، شمال قرية Kakariko.
+You've found all the pendents ?*Very well, we don't know what is going to happen, so take this sword with you.	وجدت كل القلائد؟*حسناً، لا نعرف ما الذي سيحدث، فخذ هذا السيف معك.
+You got the Master Sword!!!*You will probably need its power!	حصلت على السيف الرئيسي!!!*ستحتاج قوته على الأرجح!
+it looks like a teleportation portal, but... ...we have no information about where it goes...	يبدو كبوابة انتقال، لكن... ليست لدينا معلومات عن وجهتها...
+Try to touch the stele, something will surely happen now that you've got the pendents...	حاول لمس المسلّة، سيحدث شيء حتماً الآن وقد حصلت على القلائد...
+One last thing:*Monsters are starting to appear everywhere in Hyrule... It's a very bad omen... Be careful.	شيء أخير:*بدأت الوحوش بالظهور في كل مكان في Hyrule... إنها فأل سيئ جداً... كن حذراً.
+Hello Link, I don't have many visitors these times...	مرحباً Link، ليس عندي زوار كثر هذه الأيام...
+Let me improve your shield...	دعني أحسّن درعك...
+You got a better shield!!!*Your defense raises by one point!	حصلت على درع أفضل!!!*دفاعك يزداد نقطة واحدة!
+Come back to see me if you are hurt, I would take care of your wounds.	عد لزيارتي إن أُصبت، سأعتني بجراحك.
+You got # bags of rice!	حصلت على # أكياس أرز!
+You got # jars of spices!	حصلت على # برطمانات توابل!
+You got # bags of olives!	حصلت على # أكياس زيتون!
+To reach the Pyramid, find and write down the # hints hidden on the desert's signs, the lift the whale's stones in the right order, and the way will open...	للوصول إلى الهرم، ابحث عن # تلميحات مخبأة على لافتات الصحراء ودوّنها، ثم ارفع أحجار الحوت بالترتيب الصحيح، وسيُفتح الطريق...
+Cart express: I'm out for the moment, in case of emergency, I am at the saloon.** - The mine employee -	عربة سريعة: أنا خارج الآن، وفي الطوارئ ستجدني في الحانة.** - موظف المنجم -
+Cart express : service is provided again!	عربة سريعة: عادت الخدمة!
+Jump on the cart and let me take care of the lever. *Don't worry, it's my job!	اقفز على العربة ودعني أتولى الرافعة. *لا تقلق، هذه وظيفتي!
+You have found some wooden planks!*You could use them to build a bridge...	وجدت بعض الألواح الخشبية!*يمكنك استخدامها لبناء جسر...
+Looks like a good place to build a bridge.	يبدو مكاناً جيداً لبناء جسر.
+                      Link*                 Heroe of Hyrule*               - Killed by Ganon -	Link*بطل Hyrule*- قتله Ganon -
+We are all back together, we can open the portal...	عدنا جميعاً معاً، يمكننا فتح البوابة...
+Be sure to be ready, the ocarina's thief is probably a powerfull creature...	تأكد من استعدادك، فسارق الأوكارينا على الأرجح مخلوق قوي...
+You took the ocarina back? Congratulations!	استعدت الأوكارينا؟ تهانينا!
+This portal is very special, it leads to an exact place in the past... But we are not able to keep it opened forever, hurry up!	هذه البوابة خاصة جداً، فهي تقود إلى مكان محدد في الماضي... لكننا لا نستطيع إبقاءها مفتوحة إلى الأبد، أسرع!
+You got the ocarina? Then we completed the mission our ancestors entrusted us with...	حصلت على الأوكارينا؟ إذن أنجزنا المهمة التي أوكلها إلينا أجدادنا...
+The portal is finally opened... Hurry Link, you've got to take the ocarina back!	فُتحت البوابة أخيراً... أسرع يا Link، عليك استعادة الأوكارينا!
+The Ocarina of Time...	أوكارينا الزمن...
+Go to the Temple of Time, fulfil your destiny!	اذهب إلى معبد الزمن، وحقّق قدرك!
+When we are all together with the key of Time, we'll open the portal...	حين نجتمع كلنا مع مفتاح الزمن، سنفتح البوابة...
+You succeeded... We close the portal now...	نجحت... سنغلق البوابة الآن...
+You got a gauge!*...*Awesome...	حصلت على مقياس!*...*رائع...
+Okay I have enough gold, go away.	حسناً، لدي ذهب كافٍ، ابتعد.
+Gimme # Gold Ganon right away if you want a reward, ok ?*              YES ?            no  	أعطني # Ganon ذهبي فوراً إن أردت مكافأة، اتفقنا؟*~> نعم        لا
+Gimme # Gold Ganon right away if you want a reward, ok ?*              yes              NO ?	أعطني # Ganon ذهبي فوراً إن أردت مكافأة، اتفقنا؟*~نعم        > لا
+You're making me lose my time, sheesh!	أنت تضيّع وقتي، يا للهول!
+I will increase the number of arrows you can carry with you.*Say thank you !	سأزيد عدد السهام التي يمكنك حملها.*قل شكراً!
+I will increase the number of bombs you can carry with you.*I'm too kind with children...	سأزيد عدد القنابل التي يمكنك حملها.*أنا لطيف جداً مع الأطفال...
+Give me # Gold Ganon if you want a four-star reward, ok?*              YES ?            no  	أعطني # Ganon ذهبي إن أردت مكافأة بأربع نجوم، اتفقنا؟*~> نعم        لا
+Give me # Gold Ganon if you want a four-star reward, ok?*              yes              NO ?	أعطني # Ganon ذهبي إن أردت مكافأة بأربع نجوم، اتفقنا؟*~نعم        > لا
+Your account of arrows will now fill up permanently, don't hesitate to shoot anymore.	مخزون سهامك سيمتلئ الآن بشكل دائم، لا تتردد في الرماية بعد اليوم.
+Your bomb stock restores permanently now, you can blow up freely!	مخزون قنابلك يتجدد الآن بشكل دائم، يمكنك التفجير بحرية!
+Welcome heroe, I will increase your Magic Meter, you may need it.	أهلاً أيها البطل، سأزيد عداد سحرك، قد تحتاجه.
+Your stock of magic power doubled!	مخزون قوتك السحرية تضاعف!
+Do you want something to drink?	هل تريد شيئاً للشرب؟
+According to the gossips, a fairy would hide behind the waterfall...*Absolute poppycock...	بحسب الشائعات، تختبئ جنية خلف الشلال...*هراء مطلق...
+I'm er... mounting guard in the bar, that's it.*But I would prefer this to be between you and me, ok?	أنا آ... أحرس الحانة، هذا كل شيء.*لكنني أفضّل أن يبقى هذا بيننا، اتفقنا؟
+Heroe of Hyrule or whatever, don't think you can drink for free.	بطل Hyrule أو أياً كنت، لا تظن أنك تشرب مجاناً.
+It's too risky for you to go in there, you could be seen.	من الخطر عليك الدخول إلى هناك، قد يراك أحد.
+Choose what you want.*	اختر ما تريد.*
+# arrows for # rupees?**              YES ?            no  	# سهام مقابل # روبية؟**~> نعم        لا
+# arrows for # rupees?**              yes              NO ?	# سهام مقابل # روبية؟**~نعم        > لا
+# bombs for # rupees?**              YES ?            no  	# قنابل مقابل # روبية؟**~> نعم        لا
+# bombs for # rupees?**              yes              NO ?	# قنابل مقابل # روبية؟**~نعم        > لا
+You need a bag of bomb to buy this.	تحتاج إلى حقيبة قنابل لشراء هذا.
+You need a bow to buy this.	تحتاج إلى قوس لشراء هذا.
+You don't need this.	لا تحتاج إلى هذا.
+Thank you.	شكراً لك.
+A heart for # rupees?**              YES ?            no  	قلب مقابل # روبية؟**~> نعم        لا
+A heart for # rupees?**              yes              NO ?	قلب مقابل # روبية؟**~نعم        > لا
+A little magic jar for # rupees?**              YES ?            no  	برطمان سحر صغير مقابل # روبية؟**~> نعم        لا
+A little magic jar for # rupees?**              yes              NO ?	برطمان سحر صغير مقابل # روبية؟**~نعم        > لا
+A big magic jar for # rupees?**              YES ?            no  	برطمان سحر كبير مقابل # روبية؟**~> نعم        لا
+A big magic jar for # rupees?**              yes              NO ?	برطمان سحر كبير مقابل # روبية؟**~نعم        > لا
+I've just arrived in the city, I'm not open yet, come back later.	وصلت للتو إلى المدينة، لم أفتح بعد، عد لاحقاً.
+If I have a frosty rock?*Yes, that's right.	إن كان لدي صخرة جليدية؟*نعم، هذا صحيح.
+I thought no one had power gems, so I wasn't sure whether to open my shop or not, but you helped me decide.	ظننت أنه لا أحد يملك جواهر قوة، فلم أكن متأكداً من فتح متجري، لكنك ساعدتني في القرار.
+At your next visit I will be open, you will be able to buy extremly rare items for power gems.	في زيارتك القادمة سأكون مفتوحاً، وستتمكن من شراء أغراض نادرة جداً مقابل جواهر القوة.
+I let you have it for # power gems, ok?**              YES ?            no  	أتركها لك مقابل # جواهر قوة، موافق؟**~> نعم        لا
+I let you have it for # power gems, ok?**              yes              NO ?	أتركها لك مقابل # جواهر قوة، موافق؟**~نعم        > لا
+You don't have enough gems.*Look better, they can be found anywhere.	ليس لديك جواهر كافية.*ابحث جيداً، يمكن العثور عليها في كل مكان.
+This detector will help you know whether you have all the power gems in the area you are or not. An essential tool for someone looking for all the gems, it's yours for # power gems!	هذا الكاشف سيساعدك على معرفة ما إذا كنت تملك كل جواهر القوة في المنطقة التي أنت فيها. أداة لا غنى عنها لمن يبحث عن كل الجواهر، وهو لك مقابل # جواهر قوة!
+The detector for # power gems, ok?**              YES ?            no  	الكاشف مقابل # جواهر قوة، موافق؟**~> نعم        لا
+The detector for # power gems, ok?**              yes              NO ?	الكاشف مقابل # جواهر قوة، موافق؟**~نعم        > لا
+You got the detector!*In the menu, the number of gems in your possession is written in green if you have all the gems of the area.	حصلت على الكاشف!*في القائمة، يُكتب عدد الجواهر التي بحوزتك بالأخضر إذا كنت تملك كل جواهر المنطقة.
+An empty bottle for # power gems?**              YES ?            no  	زجاجة فارغة مقابل # جواهر قوة؟**~> نعم        لا
+An empty bottle for # power gems?**              yes              NO ?	زجاجة فارغة مقابل # جواهر قوة؟**~نعم        > لا
+You got a bottle!*You can fill it with potions!	حصلت على زجاجة!*يمكنك ملؤها بالجرعات!
+An improvment of your strength for # power gems? *              YES ?            no  	تحسين لقوتك مقابل # جواهر قوة؟*~> نعم        لا
+An improvment of your strength for # power gems? *              yes              NO ?	تحسين لقوتك مقابل # جواهر قوة؟*~نعم        > لا
+Your strength increases by one point!	قوتك تزداد نقطة واحدة!
+An improvment of your defense for # power gems? *              YES ?            no  	تحسين لدفاعك مقابل # جواهر قوة؟*~> نعم        لا
+An improvment of your defense for # power gems? *              yes              NO ?	تحسين لدفاعك مقابل # جواهر قوة؟*~نعم        > لا
+Your defense increases by one point!	دفاعك يزداد نقطة واحدة!
+Mmm... my stock is empty...	مممم... مخزوني فارغ...
+I guess you've found all the power gems, it's incredible...	أظنك وجدت كل جواهر القوة، هذا لا يُصدَّق...
+According to an old legend, when all the power gems are found, a temple hidding a fabulous treasure will open...*We just have to wait...	وفق أسطورة قديمة، حين تُوجد كل جواهر القوة، سيُفتح معبد يخفي كنزاً أسطورياً...*علينا فقط أن ننتظر...
+Come back when you have an empty bottle and I will sell you my potions.	عد حين تملك زجاجة فارغة وسأبيعك جرعاتي.
+Red potions restore your energy and green potions restore your magic.	الجرعات الحمراء تعيد طاقتك والجرعات الخضراء تعيد سحرك.
+Which one would you like?*                ?  RED POTION  ?*                  green potion  *                     no one    	أيها تريد؟*~> جرعة حمراء*~   جرعة خضراء*~   لا شيء
+Which one would you like?*                   red potion   *                ? GREEN POTION ?*                     no one    	أيها تريد؟*~   جرعة حمراء*~> جرعة خضراء*~   لا شيء
+Which one would you like?*                   red potion   *                  green potion  *                ?    NO ONE    ?	أيها تريد؟*~   جرعة حمراء*~   جرعة خضراء*~> لا شيء
+A red potion for # rupees?**              YES ?            no  	جرعة حمراء مقابل # روبية؟**~> نعم        لا
+A red potion for # rupees?**              yes              NO ?	جرعة حمراء مقابل # روبية؟**~نعم        > لا
+A green potion for # rupees?**              YES ?            no  	جرعة خضراء مقابل # روبية؟**~> نعم        لا
+A green potion for # rupees?**              yes              NO ?	جرعة خضراء مقابل # روبية؟**~نعم        > لا
+You got a red potion!!!**Drink it to restore all your energy!!!	حصلت على جرعة حمراء!!!**اشربها لاستعادة كل طاقتك!!!
+You got a green potion!!!**Drink it to restore all your magic!!!	حصلت على جرعة خضراء!!!**اشربها لاستعادة كل سحرك!!!
+You got a blue potion!!!**Drink it to restore your energy and your magic!!!	حصلت على جرعة زرقاء!!!**اشربها لاستعادة طاقتك وسحرك!!!
+You don't need to drink this potion now.	لا تحتاج إلى شرب هذه الجرعة الآن.
+                 Already tired?                  ?                 CONTINUE                 ?                   Save and quit                               Quit without saving            	هل تعبت بالفعل؟*~> متابعة*~   حفظ وخروج*~   خروج بدون حفظ
+                 Already tired?                                    Continue                     ?               SAVE AND QUIT              ?                Quit without saving            	هل تعبت بالفعل؟*~   متابعة*~> حفظ وخروج*~   خروج بدون حفظ
+                 Already tired?                                    Continue                                     Save and quit                  ?            QUIT WITHOUT SAVING           ?	هل تعبت بالفعل؟*~   متابعة*~   حفظ وخروج*~> خروج بدون حفظ
+I am the unluckiest man of the country, nothing good ever happen to me...	أنا أتعس رجل في البلاد، لا يحدث لي شيء جيد أبداً...
+Is this a lucky charm you have?*Give it to me!*Nobody in the world need it more than me!	هل هذا تعويذة حظ معك؟*أعطني إياها!*لا أحد في العالم يحتاجها أكثر مني!
+This horseshoe for... nothing, ok?**              YES ?            no  	هذه حدوة الحصان مقابل... لا شيء، موافق؟**~> نعم        لا
+This horseshoe for... nothing, ok?**              yes              NO ?	هذه حدوة الحصان مقابل... لا شيء، موافق؟**~نعم        > لا
+Thank you so much! Maybe I will be lucky now!	شكراً جزيلاً! ربما سأكون محظوظاً الآن!
+I'm sorry my friend, but I have nothing to give you in return, unlucky for you.	آسف يا صديقي، لكن ليس عندي ما أعطيك إياه مقابلها، يا لسوء حظك.
+... *How unlucky I am...	... *يا لتعاستي...
+You traded the horseshoe for... his gratitude?	لقد بدّلت حدوة الحصان بـ... امتنانه؟
+In the end I'm a lucky devil.	في النهاية أنا شيطان محظوظ.
+I don't have price to put in game anymore, sorry.	لم يعد عندي جوائز لوضعها في اللعبة، آسف.
+There are # prices in these # chests, do you want to try your luck for # rupees ?*You can open only one chest, ok?*              YES ?            no  	هناك # جوائز في هذه الصناديق الـ #، هل تريد تجربة حظك مقابل # روبية؟*يمكنك فتح صندوق واحد فقط، موافق؟*~> نعم        لا
+There are # prices in these # chests, do you want to try your luck for # rupees ?*You can open only one chest, ok?*              yes              NO ?	هناك # جوائز في هذه الصناديق الـ #، هل تريد تجربة حظك مقابل # روبية؟*يمكنك فتح صندوق واحد فقط، موافق؟*~نعم        > لا
+Choose a chest.	اختر صندوقاً.
+Hey! You gotta pay to open one of my chests!!!	ها! عليك الدفع لفتح أحد صناديقي!!!
+You lose! This chest is empty.	خسرت! هذا الصندوق فارغ.
+Good morning Link, you want to cross the bridge to go to the temple?	صباح الخير Link، هل تريد عبور الجسر للذهاب إلى المعبد؟
+Usually I would just have to turn this lever, but I played with it all last night and well... it brokes.	عادةً يكفي أن أدير هذه الرافعة، لكنني لعبت بها طوال الليلة الماضية و... انكسرت.
+I even tought about putting wooden planks to allow the path, but someone stole them during the night...	فكرت حتى في وضع ألواح خشبية للسماح بالمرور، لكن أحدهم سرقها أثناء الليل...
+I could fix the lever, but I need a replacement part, and I can't leave my post...	يمكنني إصلاح الرافعة، لكنني أحتاج قطعة بديلة، ولا أستطيع ترك مكاني...
+I need a cogwheel, they can be found at the marketplace of Hyrule City.	أحتاج إلى ترس، يمكن إيجاده في سوق مدينة Hyrule.
+You know how it works, don't you? Each stallholder offers some products for others, you've got to gather what they want in order to get what you want.	أنت تعرف كيف يعمل الأمر، أليس كذلك؟ كل بائع يعرض بضائع مقابل أخرى، عليك جمع ما يريدونه لتحصل على ما تريد.
+I will give you the merchandises I already have.*If you want to see what you have in your bag, press D-Pad left (Press it again to change list).	سأعطيك البضائع التي أملكها بالفعل.*إن أردت رؤية ما في حقيبتك، اضغط زر D-Pad الأيسر (اضغطه مجدداً لتغيير القائمة).
+I need a cogwheel to fix that lever.*Go find one at the marketplace of Hyrule city if you want to cross the bridge.	أحتاج إلى ترس لإصلاح تلك الرافعة.*اذهب وابحث عن واحد في سوق مدينة Hyrule إن أردت عبور الجسر.
+You brought me a cogwheel?*Very well, now it should work.	أحضرت لي ترساً؟*حسناً، الآن يجب أن تعمل.
+The lever is broken again...*At least now the bridge is out...*It will teach me to build exotic bridge	الرافعة معطلة مجدداً...*على الأقل الجسر الآن خارج الخدمة...*سيعلمني هذا ألا أبني جسراً غريباً
+A blue potion for # rupees?*You will like it...*              YES ?            no  	جرعة زرقاء مقابل # روبية؟*ستعجبك...*~> نعم        لا
+A blue potion for # rupees?*You will like it...*              yes              NO ?	جرعة زرقاء مقابل # روبية؟*ستعجبك...*~نعم        > لا
+I'm fond of every thing green and shiny!	أحب كل شيء أخضر ولامع!
+Don't worry, I'm not going to steal your rupees... *I'm trying to quit.	لا تقلق، لن أسرق رو بياتك... *أحاول الإقلاع عن ذلك.
+It's really beautiful what you have here... *Love it!*I trade it for a chart of an... INESTIMABLE value!	ما معك جميل حقاً... *أعشقه!*سأبادله بخريطة ذات قيمة... لا تُقدَّر!
+This green gemstone for a map, ok?**              YES ?            no  	هذه الجوهرة الخضراء مقابل خريطة، موافق؟**~> نعم        لا
+This green gemstone for a map, ok?**              yes              NO ?	هذه الجوهرة الخضراء مقابل خريطة، موافق؟**~نعم        > لا
+Thank youuuu!!! Here is your chart, now get lost!	شكراً لكااا!!! إليك خريطتك، والآن اغرب عن وجهي!
+Very well... *Watch out for your rupees then!	حسناً... *انتبه على روبياتك إذن!
+You traded the gemstone for a map!	لقد بدّلت الجوهرة بخريطة!
+You came to give me some rupees?*How nice of you!	جئت لتعطيني بعض الروبيات؟*كم هذا لطيف منك!
+The princess wants me to warn her if anything strange happen on the town...	الأميرة تريدني أن أبلغها إن حدث أي شيء غريب في البلدة...
+This morning I saw a seagull flying strangely... I'm not sure whether I've got to tell her or not...	هذا الصباح رأيت نورساً يطير بشكل غريب... لست متأكداً إن كان عليّ إخبارها أم لا...
+Hello Link, welcome at the fishing stand!	مرحباً Link، أهلاً بك في كشك الصيد!
+To unveil the opening of my stand, I'm organizing a great fishing contest!*You've probably heard about it, all the city participates!	احتفالاً بافتتاح كشكي، أنظم مسابقة صيد كبيرة!*ربما سمعت عنها، المدينة كلها تشارك!
+To win the contest and the special price, you've got to be the first one to hook # different types of fish.	لتفوز بالمسابقة والجائزة الخاصة، عليك أن تكون أول من يصطاد # أنواع مختلفة من الأسماك.
+Do you want to try? The registration fee is # Rupees, ok?*              YES ?            no  	هل تريد المحاولة؟ رسوم التسجيل # روبية، موافق؟*~> نعم        لا
+Do you want to try? The registration fee is # Rupees, ok?*              yes              NO ?	هل تريد المحاولة؟ رسوم التسجيل # روبية، موافق؟*~نعم        > لا
+Excellent, here is a fishing rod, come back when you've caught # different types of fish.	ممتاز، إليك صنارة صيد، عد حين تصطاد # أنواع مختلفة من الأسماك.
+Mmm... Do you want to participate for # Rupees? *              YES ?            no  	مممم... هل تريد المشاركة مقابل # روبية؟*~> نعم        لا
+Mmm... Do you want to participate for # Rupees? *              yes              NO ?	مممم... هل تريد المشاركة مقابل # روبية؟*~نعم        > لا
+Very well, here is a fishing rod, come back when you've caught # different types of fish.	حسناً، إليك صنارة صيد، عد حين تصطاد # أنواع مختلفة من الأسماك.
+And for # Rupees?**              YES ?            no  	وبـ # روبية؟**~> نعم        لا
+And for # Rupees?**              yes              NO ?	وبـ # روبية؟**~نعم        > لا
+Well, here is a fishing rod, come back when you've caught # different types of fish.	حسناً، إليك صنارة صيد، عد حين تصطاد # أنواع مختلفة من الأسماك.
+For # Rupees ?**              YES ?            no  	مقابل # روبية؟**~> نعم        لا
+For # Rupees ?**              yes              NO ?	مقابل # روبية؟**~نعم        > لا
+Ok, here is a fishing rod, come back when you've caught # different types of fish.	حسناً، إليك صنارة صيد، عد حين تصطاد # أنواع مختلفة من الأسماك.
+Don't tell me you want to participate for free???*               YEAH ?          no  	لا تقل لي إنك تريد المشاركة مجاناً؟؟؟*~> نعم   لا
+Don't tell me you want to participate for free???*               yeah            NO ?	لا تقل لي إنك تريد المشاركة مجاناً؟؟؟*~نعم   > لا
+...*Here is a fishing rod, come back when you've caught # different types of fish.	...*إليك صنارة صيد، عد حين تصطاد # أنواع مختلفة من الأسماك.
+Go away, enemy of fishermen!	ابتعد يا عدو الصيادين!
+You got a fishing rod!*Use it on a pontoon, then bring the fish up pressing Y when the line is moving.	حصلت على صنارة صيد!*استخدمها على الرصيف، ثم اسحب السمكة بالضغط على Y عندما يتحرك الخيط.
+Still # different fish to find, good luck!	بقي # أنواع من الأسماك للعثور عليها، حظاً سعيداً!
+Just one more fish to find!	بقي نوع واحد فقط من الأسماك!
+You have found # fish???*You must be super-fisherman!	وجدت # سمكة؟؟؟*لا بد أنك صياد خارق!
+This means the fishing contest is over, and you are the winner!	هذا يعني أن مسابقة الصيد انتهت، وأنك الفائز!
+I guess you want your price now...*Well, as a reward for your victory in the fishing contest: *... ... ...	أظنك تريد جائزتك الآن...*حسناً، مكافأةً على فوزك بمسابقة الصيد: *... ... ...
+I hire you!	أنا أوظّفك!
+There are a lot of other types of fish in Hyrule, I want to list them all by area.	هناك أنواع كثيرة أخرى من الأسماك في Hyrule، أريد تسجيلها كلها حسب المنطقة.
+I will reward you each time you bring me # new types of fish.*From now on you can consult the list pressing D-Pad down (Press it again to change list).	سأكافئك في كل مرة تحضر لي # أنواع جديدة من الأسماك.*من الآن يمكنك الاطلاع على القائمة بالضغط على زر D-Pad السفلي (اضغطه مجدداً لتغيير القائمة).
+With your current fishing rod, you will unfortunately be able to catch only little fish...	بصنارتك الحالية، للأسف لن تتمكن من صيد سوى الأسماك الصغيرة...
+Be sure to go fishing every where!*Each fish caught give you some energy, did you notice?	احرص على الصيد في كل مكان!*كل سمكة تصطادها تمنحك بعض الطاقة، هل لاحظت ذلك؟
+Bring me # new types of fish for the next reward!	أحضر لي # أنواع جديدة من الأسماك لتحصل على المكافأة التالية!
+Here is your reward for the # different types of fish you found:	إليك مكافأتك على # أنواع مختلفة من الأسماك وجدتها:
+You got a better fishing rod!!!*You'll be able to catch fish of regular size.	حصلت على صنارة صيد أفضل!!!*ستتمكن من صيد الأسماك ذات الحجم العادي.
+You got the better fishing rod!!!*You will be able to catch gigantic fish!	حصلت على أفضل صنارة صيد!!!*ستتمكن من صيد الأسماك العملاقة!
+Here is your reward for having found all the different types of fish in Hyrule:	إليك مكافأتك على العثور على كل أنواع الأسماك المختلفة في Hyrule:
+YOU ARE FIRED!!!!	أنت مفصول!!!!
+Finally, all the fish existing in Hyrule are listed, my fisherman guidebook is finished...	أخيراً، سُجّلت كل الأسماك الموجودة في Hyrule، ودليل الصياد الخاص بي اكتمل...
+Good morning Link.*I am the mayor, welcome in the Mabe Village.	صباح الخير Link.*أنا العمدة، أهلاً بك في قرية Mabe.
+At this time a fishing contest is organized on the town, everybody speaks about nothing but this... *Is that why you came?	تُنظَّم في البلدة هذه الأيام مسابقة صيد، والكل لا يتحدث إلا عنها... *هل لهذا جئت؟
+The fishing contest being over, Mabe Village returns to its usual calmness.	بعد انتهاء مسابقة الصيد، عادت قرية Mabe إلى هدوئها المعتاد.
+I am the legendary fisherman!*I like the blue and shiny of the ocean...	أنا الصياد الأسطوري!*أحب زرقة المحيط ولمعانه...
+Why I didn't win the fishing contest?*Well... I'm not interested in that kind of thing.... That's why.	لماذا لم أفز بمسابقة الصيد؟*حسناً... لا تهمني هذه الأمور... لهذا السبب.
+A blue and shiny gemstone?*I need it!*I trade it for the last thing I hooked!	جوهرة زرقاء لامعة؟*أحتاجها!*سأبادلها بآخر ما اصطدته!
+The blue gemstone for his fishing, ok ?**              YES ?            no  	الجوهرة الزرقاء مقابل صيده، موافق؟**~> نعم        لا
+The blue gemstone for his fishing, ok ?**              yes              NO ?	الجوهرة الزرقاء مقابل صيده، موافق؟**~نعم        > لا
+He-he! You drive a bargain kid.	هيه هيه! أنت تعقد صفقات جيدة يا فتى.
+This boot was full of wales when I found it, unusual isn't it?	كان هذا الحذاء مليئاً بالحيتان حين وجدته، غريب، أليس كذلك؟
+You are too nice, but don't worry about me, don't be afraid of defrauding me.	أنت لطيف جداً، لكن لا تقلق عليّ، لا تخف من أن تغشني.
+You traded the blue gemstone for an old boot!*Way to go...	لقد بدّلت الجوهرة الزرقاء بحذاء قديم!*أحسنت...
+If you ever find new blue gemstones, it will be a pleasure to do a deal with you!	إن وجدت جواهر زرقاء جديدة، فسيسعدني عقد صفقة معك!
+These days, young men never listen to their elder's advice...*I think this fishing contest will last...	هذه الأيام، الشباب لا يستمعون إلى نصائح كبارهم...*أظن أن مسابقة الصيد هذه ستستمر...
+Formerly I was a famous fisherman, do you want me to give you some hints?	كنت في الماضي صياداً مشهوراً، هل تريد أن أعطيك بعض النصائح؟
+ABOUT THE TYPES OF FISH          ?*About the areas of fishing        *About the bonus                   *Nothing at all                    	عن أنواع الأسماك*~> عن مناطق الصيد*~   عن المكافأة*~   لا شيء على الإطلاق
+About the types of fish           *ABOUT THE AREAS OF FISHING       ?*About the bonus                   *Nothing at all                    	عن أنواع الأسماك*~   عن مناطق الصيد*~> عن المكافأة*~   لا شيء على الإطلاق
+About the types of fish           *About the areas of fishing        *ABOUT THE BOUNS                  ?*Nothing at all                    	عن أنواع الأسماك*~   عن مناطق الصيد*~   عن المكافأة*~> لا شيء على الإطلاق
+About the types of fish           *About the areas of fishing        *About the bonus                   *NOTHING AT ALL                   ?	عن أنواع الأسماك*~   عن مناطق الصيد*~   عن المكافأة*~   لا شيء على الإطلاق
+They say that waters in Hyrule provide a habitat for no less than # types of fish, but they all have their own area, you will not find them all at the same place.	يقولون إن مياه Hyrule موطن لما لا يقل عن # نوعاً من الأسماك، لكن لكل نوع منطقته، ولن تجدها كلها في المكان نفسه.
+There are in Hyrule a lot of spot to fish, but only # distinct areas. To find new fish you will have to go fishing in other places.	في Hyrule أماكن كثيرة للصيد، لكن لا توجد سوى # مناطق متميزة. للعثور على أسماك جديدة عليك الصيد في أماكن أخرى.
+If you find a fish already hooked somewhere else, this means you are in the same fishing area.	إن وجدت سمكة اصطدتها من قبل في مكان آخر، فهذا يعني أنك في منطقة الصيد نفسها.
+Fishing is not only for fun, a fish hooked will give you energy. The quantity of life earned depends of the fish.	الصيد ليس للمتعة فقط، فكل سمكة تصطادها تمنحك طاقة. كمية الحياة المكتسبة تعتمد على السمكة.
+Tsss... youth these days...	تسس... شباب هذه الأيام...
+I spent hours fishing in the lake and could only find # different types of fish...	قضيت ساعات أصطاد في البحيرة ولم أجد سوى # أنواع مختلفة من الأسماك...
+We had to go fishing at different places to find more than # fish?*If I had known...	كان علينا الصيد في أماكن مختلفة لإيجاد أكثر من # سمكة؟*لو كنت أعلم...
+You need help from the drunk guy there? *Unfortunately for you I can't let him go if he doesn't pay.	تحتاج مساعدة من ذلك السكير هناك؟ *لسوء حظك لا أستطيع تركه يذهب إن لم يدفع.
+You want to pay it off? It's # # Rupees, ok? *              YES ?            no  	تريد أن تسدد عنه؟ المبلغ # # روبية، موافق؟*~> نعم        لا
+You want to pay it off? It's # # Rupees, ok? *              yes              NO ?	تريد أن تسدد عنه؟ المبلغ # # روبية، موافق؟*~نعم        > لا
+Of course...	بالطبع...
+Okay, I got another idea: usually I use a frosty rock to prepare my fresh drinks, but I just finished the last one I heritated from my ancestors...	حسناً، لدي فكرة أخرى: عادةً أستخدم صخرة جليدية لتحضير مشروباتي الباردة، لكنني استهلكت للتو آخر واحدة ورثتها عن أجدادي...
+If you bring me a new frosty rock, I will consider his debt payed.	إن أحضرت لي صخرة جليدية جديدة، فسأعتبر دينه مسدداً.
+So, you can't find a frosty rock?	إذن، لا تستطيع إيجاد صخرة جليدية؟
+You got a frosty rock? Impressive...	حصلت على صخرة جليدية؟ مثير للإعجاب...
+You give me this frosty rock and I'll forget his debt, ok?*              YES ?            no  	تعطيني هذه الصخرة الجليدية وسأنسى دينه، موافق؟*~> نعم        لا
+You give me this frosty rock and I'll forget his debt, ok?*              yes              NO ?	تعطيني هذه الصخرة الجليدية وسأنسى دينه، موافق؟*~نعم        > لا
+I understand, after all it's nothing of your business.	أفهم، فلا شأن لك بالأمر في النهاية.
+Thank you!*As promised, the old man can go, he doesn't owe me anything more.	شكراً لك!*كما وعدت، يمكن للرجل العجوز الذهاب، لم يعد مديناً لي بشيء.
+Let me drink alone! -hiccups- !	دعني أشرب وحدي! -هيك- !
+You went to the mine?*I used to work there...*But because monsters appeared in, the mine is temporarly closed...	ذهبت إلى المنجم؟*كنت أعمل هناك...*لكن بسبب ظهور وحوش بداخله، أُغلق المنجم مؤقتاً...
+I would like to help you cross the mine, but the barman doesn't want to let me go if I don't pay. Yet I don't have money anymore, so I can't leave, and I drink to spend the time.	أود مساعدتك في عبور المنجم، لكن صاحب الحانة لا يتركني أذهب إن لم أدفع. وليس معي مال، فلا أستطيع المغادرة، وأشرب لأمضي الوقت.
+Someone should really pay off my debt for me... ...* -hiccup- !	يجب أن يسدد أحدهم ديني عني فعلاً... ...* -هيك- !
+You want to know where to find a frosty rock? *Mmm... I heard that a guy arrived in Hyrule City lately, and he is about to open a shop of a new kind...	تريد معرفة مكان العثور على صخرة جليدية؟ *مممم... سمعت أن رجلاً وصل مؤخراً إلى مدينة Hyrule وهو على وشك افتتاح متجر من نوع جديد...
+Well, I think this guy has got a frosty rock.	حسناً، أظن أن هذا الرجل لديه صخرة جليدية.
+Go and see the guy in the strange shop at Hyrule City, he should have a frosty rock.	اذهب وقابل الرجل في المتجر الغريب في مدينة Hyrule، يفترض أن لديه صخرة جليدية.
+You got a frosty rock???*Give it to the barman, I promise I will help you with the mine!	حصلت على صخرة جليدية؟؟؟*أعطها لصاحب الحانة، أعدك بأنني سأساعدك في المنجم!
+I'm free now... I tought I would have to do the dishes for the rest of the week!*Thank you Link!	أنا حرّ الآن... ظننت أنني سأغسل الصحون بقية الأسبوع!*شكراً لك يا Link!
+You can go to the mine, I'll meet you there.** -hiccup- !	يمكنك الذهاب إلى المنجم، سألتقي بك هناك.** -هيك- !
+Welcome in the saloon, make yourself at home Link!	أهلاً بك في الحانة، اعتبر نفسك في بيتك يا Link!
+While the mine up north is closed, I don't have anything to do but spending my time here...	بينما المنجم في الشمال مغلق، ليس عندي ما أفعله سوى قضاء وقتي هنا...
+Almost all the men in the village work in the mine north of the village.	تقريباً كل رجال القرية يعملون في المنجم شمال القرية.
+This morning monsters appeared inside so the mine had to close.	ظهرت وحوش داخله هذا الصباح فاضطُر المنجم للإغلاق.
+Rice, spices and olives are the basis of the barter in Hyrule, you should always have some with you.	الأرز والتوابل والزيتون هي أساس المقايضة في Hyrule، يجب أن يكون معك منها دائماً.
+I am the head of the mine, and the most powerful man in the village, so don't try to look down upon me, boy.	أنا رئيس المنجم وأقوى رجل في القرية، فلا تحاول الاستخفاف بي يا فتى.
+I am the chief of the village... But actually the chief of the mine is much more influent than me, he hired almost all the village's men.	أنا زعيم القرية... لكن في الواقع رئيس المنجم أكثر نفوذاً مني، فقد وظّف تقريباً كل رجال القرية.
+The bank is under our surveillance. Nothing to report.	البنك تحت مراقبتنا. لا شيء يستحق الإبلاغ.
+Welcome in the Hyrule bank. I am specialized in currencies.	أهلاً بك في بنك Hyrule. أنا متخصص في العملات.
+You have nothing interesting, come back if you find gold, I'll give you a good price for it.	ليس معك شيء مثير للاهتمام، عد إن وجدت ذهباً، سأعطيك سعراً جيداً.
+You have some gold coins? With the face of a monster on it... Gold Ganon you say?	معك عملات ذهبية؟ عليها وجه وحش... Ganon الذهبي تقول؟
+It's really ugly, but the gold is reusable, let's see...	إنها قبيحة حقاً، لكن الذهب قابل لإعادة الاستخدام، لنرَ...
+# Gold Ganon for # Rupees, ok?**              YES ?            no  	# Ganon ذهبي مقابل # روبية، موافق؟**~> نعم        لا
+# Gold Ganon for # Rupees, ok?**              yes              NO ?	# Ganon ذهبي مقابل # روبية، موافق؟**~نعم        > لا
+Your wallet is full, come back later, I'll buy all that off you.	محفظتك ممتلئة، عد لاحقاً، سأشتري منك كل ذلك.
+It's a deal!	اتفقنا!
+You have Gold Coins? I tought this currency didn't exist anymore...	معك عملات ذهبية؟ ظننت أن هذه العملة لم تعد موجودة...
+I'll give you a good price, let's see...	سأعطيك سعراً جيداً، لنرَ...
+# Gold Coins for # Rupees, ok?**              YES ?            no  	# عملة ذهبية مقابل # روبية، موافق؟**~> نعم        لا
+# Gold Coins for # Rupees, ok?**              yes              NO ?	# عملة ذهبية مقابل # روبية، موافق؟**~نعم        > لا
+What do you want to sell me?*   - GOLD COINS ?*   - Gold Ganon  *   - Nothing  	ماذا تريد أن تبيعني؟*~> - عملات ذهبية*~   - Ganon الذهبي*~   - لا شيء
+What do you want to sell me?*   - Gold Coins  *   - GOLD GANON ?*   - Nothing  	ماذا تريد أن تبيعني؟*~   - عملات ذهبية*~> - Ganon الذهبي*~   - لا شيء
+What do you want to sell me?*   - Gold Coins  *   - Gold Ganon  *   - NOTHING ?	ماذا تريد أن تبيعني؟*~   - عملات ذهبية*~   - Ganon الذهبي*~> - لا شيء
+I'm here to build a bridge northerly. I'm sure it would be useful some day.	أنا هنا لأبني جسراً في الشمال. أنا متأكد أنه سيفيد يوماً ما.
+The problem is... I don't have tools...*What should I do?	المشكلة هي... أنني لا أملك أدوات...*ماذا أفعل؟
+This hammer looks good...*It could really help me, will you give it to me for a legendary treasure I found when i was an explorer?	هذه المطرقة تبدو جيدة...*يمكن أن تساعدني فعلاً، هل تعطيني إياها مقابل كنز أسطوري وجدته حين كنت مستكشفاً؟
+This hammer for a legendary treasure, ok?**              YES ?            no  	هذه المطرقة مقابل كنز أسطوري، موافق؟**~> نعم        لا
+This hammer for a legendary treasure, ok?**              yes              NO ?	هذه المطرقة مقابل كنز أسطوري، موافق؟**~نعم        > لا
+Thank you, you can have this:	شكراً لك، يمكنك أخذ هذا:
+I think I'll never finish this bridge...	أظنني لن أُنهي هذا الجسر أبداً...
+You got the Fire Arrows!*These burning arrows use magic and release an incredible power!	حصلت على السهام النارية!*هذه السهام المحترقة تستخدم السحر وتُطلق قوة مذهلة!
+Looks like I finally got all I need...*I get myself motivated, and I do it!	يبدو أنني حصلت أخيراً على كل ما أحتاجه...*سأحفّز نفسي وأنجزه!
+Is that a bridge plan?*I really need that, will you give it to me for a legendary treasure I found when I was an explorer?	هل هذه خطة جسر؟*أحتاجها فعلاً، هل تعطيني إياها مقابل كنز أسطوري وجدته حين كنت مستكشفاً؟
+This plan for a legendary treasure, ok?**              YES ?            no  	هذه الخطة مقابل كنز أسطوري، موافق؟**~> نعم        لا
+This plan for a legendary treasure, ok?**              yes              NO ?	هذه الخطة مقابل كنز أسطوري، موافق؟**~نعم        > لا
+Thank you, take this gift in return:	شكراً لك، خذ هذه الهدية في المقابل:
+You got the Ice Arrows!*These freezing arrows use magic and release an incredible power!	حصلت على السهام الجليدية!*هذه السهام المتجمدة تستخدم السحر وتُطلق قوة مذهلة!
+You've got a saw?*I can't make a bridge without it, will you give it to me for a legendary treasure I found when I was an explorer?	معك منشار؟*لا أستطيع بناء جسر بدونه، هل تعطيني إياه مقابل كنز أسطوري وجدته حين كنت مستكشفاً؟
+This saw for a legendary treasure, ok?**              YES ?            no  	هذا المنشار مقابل كنز أسطوري، موافق؟**~> نعم        لا
+This saw for a legendary treasure, ok?**              yes              NO ?	هذا المنشار مقابل كنز أسطوري، موافق؟**~نعم        > لا
+Thank you, take this in exchange:	شكراً لك، خذ هذا في المقابل:
+You got the Light Arrows!*These arrows use a lot of magic and release an ultimate power!	حصلت على السهام الضوئية!*هذه السهام تستخدم الكثير من السحر وتُطلق قوة مطلقة!
+You've got a nail?*I guess it may help, will you give it to me for a bauble?	معك مسمار؟*أظنه قد يفيد، هل تعطيني إياه مقابل حلية؟
+This nail for a bauble, ok?**              YES ?            no  	هذا المسمار مقابل حلية، موافق؟**~> نعم        لا
+This nail for a bauble, ok?**              yes              NO ?	هذا المسمار مقابل حلية، موافق؟**~نعم        > لا
+Thank you, I give you that in return:	شكراً لك، أعطيك هذا في المقابل:
+Hello Link, do you remember me?	مرحباً Link، هل تتذكرني؟
+Monsters appeared in Hyrule today, so once again I'll try to list them all, and once again I count on your help.	ظهرت وحوش في Hyrule اليوم، لذا سأحاول مجدداً تسجيلها كلها، ومجدداً أعتمد على مساعدتك.
+Pressing D-Pad up, you can see the monsters already listed (Press it again to change list). You just have to kill a monster to add it.	بالضغط على زر D-Pad العلوي يمكنك رؤية الوحوش المسجلة (اضغطه مجدداً لتغيير القائمة). عليك فقط قتل وحش لإضافته.
+I'll owe you # for each new monster. Come and see me when you have some time to get your money.	سأدين لك بـ # عن كل وحش جديد. تعال لرؤيتي حين يتسع وقتك لتأخذ مالك.
+# Gold Coins	# عملة ذهبية
+# Rupees	# روبية
+# Gold Ganon	# Ganon ذهبي
+I owe you #, do you want to be paid now?*              YES ?            no  	أدين لك بـ #، هل تريد أن تقبضها الآن؟*~> نعم        لا
+I owe you #, do you want to be paid now?*              yes              NO ?	أدين لك بـ #، هل تريد أن تقبضها الآن؟*~نعم        > لا
+Your account is at #, I gave you everything.	حسابك عند #، وقد أعطيتك كل شيء.
+Welcome in the Hyrule Bank. I am specialized in currencies.	أهلاً بك في بنك Hyrule. أنا متخصص في العملات.
+You don't have anything interesting, come back if you find some gold or rupees, I'll give you a good price.	ليس معك شيء مثير للاهتمام، عد إن وجدت ذهباً أو روبيات، سأعطيك سعراً جيداً.
+You have some rupees? We haven't used them for ages, but they are still very valuable...	معك روبيات؟ لم نستخدمها منذ زمن طويل، لكنها لا تزال ثمينة جداً...
+Let's see...	لنرَ...
+# Rupees for # Gold Ganon, ok?**              YES ?            no  	# روبية مقابل # Ganon ذهبي، موافق؟**~> نعم        لا
+# Rupees for # Gold Ganon, ok?**              yes              NO ?	# روبية مقابل # Ganon ذهبي، موافق؟**~نعم        > لا
+You possess Gold Coins? It's unbelievable that you could find such an ancient money!	معك عملات ذهبية؟ لا يُصدَّق أنك وجدت نقداً قديماً كهذا!
+They contain a lot of gold... *Let's see...	فيها الكثير من الذهب... *لنرَ...
+# Gold Coins for # Gold Ganon, ok?**              YES ?            no  	# عملة ذهبية مقابل # Ganon ذهبي، موافق؟**~> نعم        لا
+# Gold Coins for # Gold Ganon, ok?**              yes              NO ?	# عملة ذهبية مقابل # Ganon ذهبي، موافق؟**~نعم        > لا
+What do you want to sell me?*   - GOLD COINS ?*   - Rupees  *   - Nothing  	ماذا تريد أن تبيعني؟*~> - عملات ذهبية*~   - روبيات*~   - لا شيء
+What do you want to sell me?*   - Gold Coins  *   - RUPEES ?*   - Nothing  	ماذا تريد أن تبيعني؟*~   - عملات ذهبية*~> - روبيات*~   - لا شيء
+What do you want to sell me?*   - Gold Coins  *   - Rupees  *   - NOTHING ?	ماذا تريد أن تبيعني؟*~   - عملات ذهبية*~   - روبيات*~> - لا شيء
+It's been a long time since I had so much fun!	مضى وقت طويل منذ استمتعت هكذا!
+One of my ancestors wanted to build a bridge, but in the end he just made the plan...	أحد أسلافي أراد بناء جسر، لكنه في النهاية لم يضع سوى الخطة...
+I'm from a lineage of incapables, no wonder I suck in every thing I do... On top of that I'm sick, and no one loves me...	أنا من سلالة العاجزين، فلا عجب أنني فاشل في كل ما أفعله... وفوق ذلك أنا مريض ولا أحد يحبني...
+You have a rope?*Give it to me please, I will give you the heritage of my family, I don't have any descendants anyway...	معك حبل؟*أعطني إياه من فضلك، سأعطيك إرث عائلتي، فليس عندي أحفاد على أي حال...
+This rope for his heritage, ok?**              YES ?            no  	هذا الحبل مقابل إرثه، موافق؟**~> نعم        لا
+This rope for his heritage, ok?**              yes              NO ?	هذا الحبل مقابل إرثه، موافق؟**~نعم        > لا
+Well...*...Thank you man...*...	حسناً...*...شكراً لك يا رجل...*...
+I knew that, nobody have never given anything anyway...	كنت أعرف ذلك، لم يعطني أحد شيئاً قط على أي حال...
+You traded the rope for a bridge's plan.	لقد بدّلت الحبل بخطة جسر.
+...*I would like to be alone just a moment...	...*أود أن أبقى وحدي للحظة فقط...
+Good day, you must be Link, I was waiting for you.	يوم سعيد، لا بد أنك Link، كنت أنتظرك.
+I'm a descendant of the # Wise Men. Chased by Ganon's minions, I had to run away and hide here.	أنا من سلالة الحكماء الـ #. طاردني أتباع Ganon فاضطررت للهرب والاختباء هنا.
+Seeing you here brings hope, I will go in the portal's cave.*Take this, I think it might help you.	رؤيتك هنا تبعث الأمل، سأذهب إلى كهف البوابة.*خذ هذا، أظنه قد يفيدك.
+You got a pepper!	حصلت على فلفل!
+Good luck Link!	حظاً سعيداً يا Link!
+Welcome Link, I was waiting for you...	أهلاً Link، كنت أنتظرك...
+I guess you have a lot of questions, allow me to answer you.	أظن أن لديك أسئلة كثيرة، اسمح لي بالإجابة عنها.
+We are in Hyrule, but in a time that is nothing for you but a sad future...*The portal you took allowed you to come here and now, to be the witness of these sad days...	نحن في Hyrule، لكن في زمن ليس بالنسبة إليك سوى مستقبل حزين...*البوابة التي عبرتها سمحت لك بالمجيء إلى هنا الآن لتشهد هذه الأيام الحزينة...
+You want to know what happened? Ganon attacked the castle, stronger than ever, and you were defeated.	تريد أن تعرف ما حدث؟ هاجم Ganon القلعة، أقوى من أي وقت مضى، وهُزمت أنت.
+Before her execution, princess Zelda managed to send her plan to the wise men. She thought the theft of the Ocarina was the turning point of the war, so she ordered that the descendants of the # wise men give you the Ocarina back whenever you would arrive by the portal.	قبل إعدامها، تمكنت الأميرة Zelda من إرسال خطتها إلى الحكماء. ظنت أن سرقة الأوكارينا كانت نقطة التحول في الحرب، فأمرت أن يعيد أحفاد الحكماء الـ # إليك الأوكارينا متى وصلت عبر البوابة.
+Since you are here, in front of me, this means the day has finally arrived.*However... the ocarina was never found.	بما أنك هنا أمامي، فهذا يعني أن اليوم المنتظر قد حان أخيراً.*لكن... الأوكارينا لم يُعثر عليها قط.
+So we drew up another plan. We are going to send you in the past, the night when the ocarina was stolen, and you will catch the thief red-handed.	لذلك وضعنا خطة أخرى. سنرسلك إلى الماضي، في الليلة التي سُرقت فيها الأوكارينا، وستمسك اللص متلبساً.
+Now, we are only # descendants remaining, search and find the two others as well as the Key of Time, and we'll open the portal.	لم يبقَ منا الآن سوى # أحفاد، ابحث عن الاثنين الآخرين ومفتاح الزمن، وسنفتح البوابة.
+Take this, it will help you in your researches:	خذ هذا، سيساعدك في أبحاثك:
+You got the hookshot!*Use it to jump over ditches!	حصلت على الخطاف!*استخدمه لتقفز فوق الخنادق!
+One of them is hidden in a temple, in the middle of the lake.	أحدهم مختبئ في معبد وسط البحيرة.
+The last wise man is hidden nearby the waterfalls.	الحكيم الأخير مختبئ قرب الشلالات.
+The key of time was placed in the Grand Pyramid.	وُضع مفتاح الزمن في الهرم العظيم.
+The wise men are in the cave, the key of time in your possession...*Very well, meet us at the portal's cave, time has come.	الحكماء في الكهف ومفتاح الزمن بحوزتك...*حسناً، قابلنا في كهف البوابة، لقد حان الوقت.
+In the Temple of Time is hidden a song that, played with the ocarina, will bring you back at your time.	في معبد الزمن أغنية مخبأة، إذا عُزفت بالأوكارينا ستعيدك إلى زمنك.
+Good luck Link, we are all counting on you.	حظاً سعيداً يا Link، نعتمد عليك جميعاً.
+# arrows for # Gold Ganon?**              YES ?            no  	# سهام مقابل # Ganon ذهبي؟**~> نعم        لا
+# arrows for # Gold Ganon?**              yes              NO ?	# سهام مقابل # Ganon ذهبي؟**~نعم        > لا
+# bombs for # Gold Ganon?**              YES ?            no  	# قنابل مقابل # Ganon ذهبي؟**~> نعم        لا
+# bombs for # Gold Ganon?**              yes              NO ?	# قنابل مقابل # Ganon ذهبي؟**~نعم        > لا
+One heart for # Gold Ganon?**              YES ?            no  	قلب واحد مقابل # Ganon ذهبي؟**~> نعم        لا
+One heart for # Gold Ganon?**              yes              NO ?	قلب واحد مقابل # Ganon ذهبي؟**~نعم        > لا
+A little magic jar for # Gold Ganon?**              YES ?            no  	برطمان سحر صغير مقابل # Ganon ذهبي؟**~> نعم        لا
+A little magic jar for # Gold Ganon?**              yes              NO ?	برطمان سحر صغير مقابل # Ganon ذهبي؟**~نعم        > لا
+A big magic jar for # Gold Ganon? *              YES ?            no  	برطمان سحر كبير مقابل # Ganon ذهبي؟*~> نعم        لا
+A big magic jar for # Gold Ganon? *              yes              NO ?	برطمان سحر كبير مقابل # Ganon ذهبي؟*~نعم        > لا
+One second is one drip of the coffee pot. Let's hurry it up.	الثانية الواحدة تساوي قطرة من إبريق القهوة. لنسرّع الأمر.
+You want to work for me? The true measure of a man is in the amount of work he does. That's what I always say.	تريد العمل عندي؟ المقياس الحقيقي للرجل هو مقدار عمله. هذا ما أقوله دائماً.
+Run on the moving walkway to charge the dynamo, then stand on the button. This will start up the drip coffee maker. Then come to me to receive your money.	اركض على الممر المتحرك لشحن الدينامو، ثم قف على الزر. سيشغّل هذا صانعة القهوة بالتنقيط. ثم تعال إليّ لتستلم مالك.
+I don't ask you if you're ready, preparation is the last refuge of the weak..	لن أسألك إن كنت مستعداً، فالتحضير ملاذ الضعفاء الأخير..
+I never drink more than # cups of coffee during a day.*But the first one is always the best.	لا أشرب أبداً أكثر من # أكواب قهوة في اليوم.*لكن الأول هو الأفضل دائماً.
+Blacker than a moonless night, hotter and more bitter than Hell itself... *That is coffee.	أشد سواداً من ليلة بلا قمر، وأسخن وأمرّ من الجحيم نفسه... *تلك هي القهوة.
+Obviously, we'll take another.	من الواضح أننا سنأخذ كوباً آخر.
+By the way, I wouldn't put salt in my coffee. The two don't go well, after all.	بالمناسبة، لن أضع الملح في قهوتي. فهما لا يتوافقان في النهاية.
+This coffee here... It's my own special blend. I call it Godot #. I'm trying to decide wheter to cut down on the acidity or the bitterness...*That's the only thing I've got on my mind right now...	هذه القهوة هنا... إنها خلطتي الخاصة. أسميها Godot #. أحاول أن أقرر هل أقلل الحموضة أم المرارة...*هذا كل ما يشغل بالي الآن...
+Ha... !*My #th cup of coffee is staring up at me coldly.	آه... !*كوب قهوتي رقم # يحدّق بي ببرود.
+Godot Blend #...*... My personal favorite.	خلطة Godot #...*... المفضلة لدي.
+Ha... ! This blend...*Godot Blend #...*I've decided... It's a little too bitter after all!	آه... ! هذه الخلطة...*خلطة Godot #...*قررت... إنها مرّة قليلاً في النهاية!
+...*Aaah, bitter!	...*آآآه، مرّة!
+The weak get washed away by the tides of fate, The strong drink it up.*Ha... !*It's bitter today, too... Just like my destiny.	الضعفاء تجرفهم أمواج القدر، والأقوياء يشربونه.*آه... !*إنها مرّة اليوم أيضاً... تماماً مثل قدري.
+...My #th cup.*I've promised to drink no more than # during a day. Which means I'm still good 'til the last drop.	...كوبي رقم #.*وعدت ألا أشرب أكثر من # في اليوم. وهذا يعني أنني بخير حتى آخر قطرة.
+A single drop of milk is all it takes to destroy the pure black magic in the cup!	قطرة حليب واحدة تكفي لتدمير السحر الأسود الخالص في الكوب!
+... What bitterness.*You will learn to appreciate the bitterness when you're older.	... يا للمرارة.*ستتعلم تقدير المرارة حين تكبر.
+You know what my golden rule is?*Chuck out a bad cup of coffee. *You can always get another.	أتعرف ما هي قاعدتي الذهبية؟*ارمِ كوب القهوة السيئ. *يمكنك دائماً الحصول على آخر.
+Ha... !*Then I'd say that gives me time... to enjoy another cup of pure black magic!	آه... !*إذن أقول إن لدي وقتاً... للاستمتاع بكوب آخر من السحر الأسود الخالص!
+Two minutes isn't even enough time to brew a good cup o' Joe...	دقيقتان لا تكفيان حتى لتحضير كوب قهوة جيد...
+...Cup number #. The last cup.*It seems like the time has come to put an end to this deal.	...الكوب رقم #. الكوب الأخير.*يبدو أن الوقت حان لوضع حد لهذه الصفقة.
+I drank my # cups, this is a reward	شربت # أكواب، وهذه مكافأة
+You still need money? Here's...	ما زلت تحتاج إلى المال؟ إليك...
+Which one do you want?*                ? RED POTION ?*                  green potion  *                      no one      	أيها تريد؟*~> جرعة حمراء*~   جرعة خضراء*~   لا شيء
+Which one do you want?*                  red potion  *                ? GREEN POTION ?*                      no one      	أيها تريد؟*~   جرعة حمراء*~> جرعة خضراء*~   لا شيء
+Which one do you want?*                  red potion  *                  green potion  *                ?     NOTHING     ?	أيها تريد؟*~   جرعة حمراء*~   جرعة خضراء*~> لا شيء
+A red potion for # Gold Ganon?**              YES ?            no  	جرعة حمراء مقابل # Ganon ذهبي؟**~> نعم        لا
+A red potion for # Gold Ganon?**              yes              NO ?	جرعة حمراء مقابل # Ganon ذهبي؟**~نعم        > لا
+A green potion for # Gold Ganon?**              YES ?            no  	جرعة خضراء مقابل # Ganon ذهبي؟**~> نعم        لا
+A green potion for # Gold Ganon?**              yes              NO ?	جرعة خضراء مقابل # Ganon ذهبي؟**~نعم        > لا
+My family only knew misfortune for centuries... Even if I would like to help, I have nothing for you.	عائلتي لم تعرف سوى المصائب منذ قرون... حتى لو أردت المساعدة، ليس عندي ما أعطيك.
+I am the most lucky man in the country.	أنا أكثر رجل محظوظ في البلاد.
+You don't believe me?*Take this treasure I found this morning wandering around, I will probably find another one tomorrow!	لا تصدقني؟*خذ هذا الكنز الذي وجدته هذا الصباح وأنا أتجول، وسأجد آخر غداً على الأرجح!
+You got a precious jewel!	حصلت على جوهرة ثمينة!
+How strange, giving you this jewel makes me feel like I've settled an old familial debt...	غريب، إعطاؤك هذه الجوهرة يجعلني أشعر أنني سددت دَيناً عائلياً قديماً...
+I am the best pastry chef of the country.	أنا أفضل صانع حلويات في البلاد.
+Unfortunately, I have nothing in stock, you can't find anything sweet around here...	للأسف لا شيء عندي في المخزون، لا يمكنك إيجاد شيء حلو هنا...
+You have marmelade???*I thought the last ones were out-of-date since centuries! Give it to me, for my special breakfast stock!	معك مربى؟؟؟*ظننت أن آخر البرطمانات انتهت صلاحيتها منذ قرون! أعطني إياه لمخزون فطوري الخاص!
+This marmelade for his stock, ok?**              YES ?            no  	هذا المربى مقابل مخزونه، موافق؟**~> نعم        لا
+This marmelade for his stock, ok?**              yes              NO ?	هذا المربى مقابل مخزونه، موافق؟**~نعم        > لا
+I will have my best breakfast since ages!*Here is what I had put aside:	سأتناول أفضل فطور منذ زمن بعيد!*إليك ما كنت قد أبقيته جانباً:
+In that case why did you display it? *Show off...	في هذه الحالة لماذا عرضته؟ *استعراض...
+You traded the marmelade for a croissant.	لقد بدّلت المربى بكرواسان.
+Sooner or later, I guess I will have to find a new job...	عاجلاً أم آجلاً، أظنني سأضطر لإيجاد عمل جديد...
+You look even more broke than I am...*You should go to see the guy in the coffe house, he looks for an employee.	تبدو مفلساً أكثر مني...*عليك رؤية الرجل في المقهى، إنه يبحث عن موظف.
+Also, take this, you'll need it:	وخذ هذا أيضاً، ستحتاجه:
+You got a wallet able to hold up to # Gold Ganon!	حصلت على محفظة تتسع حتى # Ganon ذهبي!
+So, how goes your money?	إذن، كيف حال مالك؟
+You don't have anything interesting, come back if you find precious currencies, I will give you a good price.	ليس معك شيء مثير للاهتمام، عد إن وجدت عملات ثمينة، سأعطيك سعراً جيداً.
+These are rupees you say? Pretty curious.	تقول إنها روبيات؟ غريبة نوعاً ما.
+It seems to be precious, let's see...	تبدو ثمينة، لنرَ...
+# Rupees for # Gold Coins, ok?**              YES ?            no  	# روبية مقابل # عملة ذهبية، موافق؟**~> نعم        لا
+# Rupees for # Gold Coins, ok?**              yes              NO ?	# روبية مقابل # عملة ذهبية، موافق؟**~نعم        > لا
+You have gold? With a monster head on it... You call that Gold Ganon?	معك ذهب؟ عليه رأس وحش... تسميه Ganon الذهبي؟
+# Gold Ganon for # Gold Coins, ok?**              YES ?            no  	# Ganon ذهبي مقابل # عملة ذهبية، موافق؟**~> نعم        لا
+# Gold Ganon for # Gold Coins, ok?**              yes              NO ?	# Ganon ذهبي مقابل # عملة ذهبية، موافق؟**~نعم        > لا
+What do you want to sell me?*   - RUPEES ?*   - Gold Ganon  *   - Nothing  	ماذا تريد أن تبيعني؟*~> - روبيات*~   - Ganon الذهبي*~   - لا شيء
+What do you want to sell me?*   - Rupees  *   - GOLD GANON ?*   - Nothing  	ماذا تريد أن تبيعني؟*~   - روبيات*~> - Ganon الذهبي*~   - لا شيء
+What do you want to sell me?*   - Rupees  *   - Gold Ganon  *   - NOTHING ?	ماذا تريد أن تبيعني؟*~   - روبيات*~   - Ganon الذهبي*~> - لا شيء
+Hello Link, I was waiting for you.	مرحباً Link، كنت أنتظرك.
+I am the leader of the # Wise Men, and also the most powerful of them. I saw you in my dreams, as well as a very sad future...	أنا قائد الحكماء الـ #، وأقواهم أيضاً. رأيتك في أحلامي، ورأيت أيضاً مستقبلاً حزيناً جداً...
+Your presence here seems to show that I was successful... At least partially...	وجودك هنا يبدو دليلاً على نجاحي... جزئياً على الأقل...
+I was the one who created the portal to the future, for you to be the witness of my visions.	أنا من أنشأ البوابة إلى المستقبل، لتكون شاهداً على رؤاي.
+I also built the Temple of Time with the others wise men, so that you would travel as you wish across the times.	وبنيت أيضاً معبد الزمن مع الحكماء الآخرين، لتسافر عبر العصور كما تشاء.
+From now on it's up to you. You have to find the # magic crystals that will open the way to the legendary Goddesses Temple, and be the first to find and take the Triforce!	من الآن الأمر بيدك. عليك إيجاد البلورات السحرية الـ # التي ستفتح الطريق إلى معبد الإلهات الأسطوري، وأن تكون أول من يجد Triforce ويأخذها!
+Shall his path lead the true heroe to the Triforce.	ليقد دربه البطل الحقيقي إلى Triforce.
+Don't judge me on my size, I am a first-class blacksmith!	لا تحكم عليّ من حجمي، أنا حداد من الطراز الأول!
+But I got admit, I happen to have just arrived here, and I couldn't move all my forge here... So I don't have anything.	لكن عليّ الاعتراف، وصلت هنا للتو ولم أستطع نقل كل أدوات ورشتي... فليس عندي شيء.
+You've carried an anvil with you???*What are you, stupid?	حملت سندانة معك؟؟؟*ما أنت، غبي؟
+I can get you rid of it if you want, I need one. *I would even give you a little reward for your trouble.	يمكنني أن أخلصك منها إن أردت، فأنا أحتاج واحدة. *سأعطيك حتى مكافأة صغيرة على تعبك.
+This anvil for a reward, ok?**              YES ?            no  	هذه السندانة مقابل مكافأة، موافق؟**~> نعم        لا
+This anvil for a reward, ok?**              yes              NO ?	هذه السندانة مقابل مكافأة، موافق؟**~نعم        > لا
+Thank you, there, it's a horseshoe I made some time ago:	شكراً لك، تفضل، إنها حدوة حصان صنعتها منذ مدة:
+I only said that to help you...	قلت ذلك فقط لمساعدتك...
+ You got a horseshoe!	حصلت على حدوة حصان!
+With all these things you brought to me, I can open my forge again!	بكل هذه الأشياء التي أحضرتها لي، أستطيع فتح ورشتي من جديد!
+It's a good hammer you have here...*It may be useful in my forge... Will you give it to me? I will reward you with one of my creations.	هذه مطرقة جيدة معك...*قد تفيد في ورشتي... هل تعطيني إياها؟ سأكافئك بإحدى صنائعي.
+This hammer for a reward, ok?**              YES ?            no  	هذه المطرقة مقابل مكافأة، موافق؟**~> نعم        لا
+This hammer for a reward, ok?**              yes              NO ?	هذه المطرقة مقابل مكافأة، موافق؟**~نعم        > لا
+Thank you, here is one of my most beautiful creations:	شكراً لك، إليك إحدى أجمل صنائعي:
+As if you knew what to do with this hammer...	وكأنك كنت تعرف ما تفعله بهذه المطرقة...
+You got a little bell!	حصلت على جرس صغير!
+You have some Gold Dust?*I will need it to forge new wonderful objects, will you give it to me for a wonderful reward?	معك غبار ذهب؟*سأحتاجه لصنع أغراض رائعة جديدة، هل تعطيني إياه مقابل مكافأة رائعة؟
+The Gold Dust for a wonderful reward, ok?**              YES ?            no  	غبار الذهب مقابل مكافأة رائعة، موافق؟**~> نعم        لا
+The Gold Dust for a wonderful reward, ok?**              yes              NO ?	غبار الذهب مقابل مكافأة رائعة، موافق؟**~نعم        > لا
+Thank you, take this magic mirror in return! *It was bewitched by the wise men and got some mysterious powers...	شكراً لك، خذ هذه المرآة السحرية في المقابل! *سحرها الحكماء ولها قوى غامضة...
+It was areally good reward though...	لكنها كانت مكافأة جيدة فعلاً...
+You got the magic mirror!	حصلت على المرآة السحرية!
+You sword is really impressive... But I think I could improve it...	سيفك مثير للإعجاب حقاً... لكن أظنني أستطيع تحسينه...
+Do you want me to work on your sword?**              YES ?            no  	هل تريدني أن أعمل على سيفك؟**~> نعم        لا
+Do you want me to work on your sword?**              yes              NO ?	هل تريدني أن أعمل على سيفك؟**~نعم        > لا
+So give me your sword, it won't be long.	إذن أعطني سيفك، لن يطول الأمر.
+What a pity, your sword really is fascinating...	يا للأسف، سيفك مذهل حقاً...
+You entrusted the Master Sword.	لقد سلّمت السيف الرئيسي.
+It won't be long, don't worry.	لن يطول الأمر، لا تقلق.
+It's done, here is your sword:	انتهيت، إليك سيفك:
+The Master Sword was reforge! His power is improved!	أُعيد تشكيل السيف الرئيسي! تحسنت قوته!
+One day, I will forge a sword as beautiful as yours, word of blacksmith!	يوماً ما سأصنع سيفاً جميلاً كسيفك، وعد حداد!
+You shouldn't go too far away from the village by this weather...	لا يجدر بك الابتعاد كثيراً عن القرية في هذا الطقس...
+# arrows for # Gold Coins?**              YES ?            no  	# سهام مقابل # عملة ذهبية؟**~> نعم        لا
+# arrows for # Gold Coins?**              yes              NO ?	# سهام مقابل # عملة ذهبية؟**~نعم        > لا
+# bombs for # Gold Coins?**              YES ?            no  	# قنابل مقابل # عملة ذهبية؟**~> نعم        لا
+# bombs for # Gold Coins?**              yes              NO ?	# قنابل مقابل # عملة ذهبية؟**~نعم        > لا
+One heart for # Gold Coins?**              YES ?            no  	قلب واحد مقابل # عملة ذهبية؟**~> نعم        لا
+One heart for # Gold Coins?**              yes              NO ?	قلب واحد مقابل # عملة ذهبية؟**~نعم        > لا
+A little magic jar for # Gold Coins? *              YES ?            no  	برطمان سحر صغير مقابل # عملة ذهبية؟*~> نعم        لا
+A little magic jar for # Gold Coins? *              yes              NO ?	برطمان سحر صغير مقابل # عملة ذهبية؟*~نعم        > لا
+A big magic jar for Gold Coins? *              YES ?            no  	برطمان سحر كبير مقابل # عملة ذهبية؟*~> نعم        لا
+A big magic jar for # Gold Coins? *              yes              NO ?	برطمان سحر كبير مقابل # عملة ذهبية؟*~نعم        > لا
+You find the book of Mudora!*From now on you understand the ancient Hylian!	وجدت كتاب Mudora!*من الآن تفهم لغة Hylian القديمة!
+Hello, I am the chief of the village. *Don't listen to the gossips saying that this village is endangered, and enjoy your time with us.	مرحباً، أنا زعيم القرية. *لا تصغِ للشائعات التي تقول إن هذه القرية في خطر، واستمتع بوقتك معنا.
+Looks like it stopped snowing...	يبدو أن الثلج توقف عن التساقط...
+Wich one do you want?*                ? RED POTION ?*                  green potion  *                      no one      	أيها تريد؟*~> جرعة حمراء*~   جرعة خضراء*~   لا شيء
+Wich one do you want?*                  red potion  *                ? GREEN POTION ?*                      no one      	أيها تريد؟*~   جرعة حمراء*~> جرعة خضراء*~   لا شيء
+Wich one do you want?*                  red potion  *                  green potion  *                ?     NO ONE     ?	أيها تريد؟*~   جرعة حمراء*~   جرعة خضراء*~> لا شيء
+A red potion for # Gold Coins?**              YES ?            no  	جرعة حمراء مقابل # عملة ذهبية؟**~> نعم        لا
+A red potion for # Gold Coins?**              yes              NO ?	جرعة حمراء مقابل # عملة ذهبية؟**~نعم        > لا
+A green potion for # Gold Coins?**              YES ?            no  	جرعة خضراء مقابل # عملة ذهبية؟**~> نعم        لا
+A green potion for # Gold Coins?**              yes              NO ?	جرعة خضراء مقابل # عملة ذهبية؟**~نعم        > لا
+You look pretty moneyless, you don't even have a wallet?*Here, take this one:	تبدو مفلساً تماماً، ألا تملك حتى محفظة؟*خذ هذه:
+You've got a wallet able to hold up to # Gold Coins!	حصلت على محفظة تتسع حتى # عملة ذهبية!
+Hello, I am one of the # wise men, in passing through this town.	مرحباً، أنا أحد الحكماء الـ #، أمرّ بهذه البلدة.
+The book of Mudora was bewitched to enable anyone having it to speak our language.	كتاب Mudora مسحور ليمكّن من يملكه من التحدث بلغتنا.
+You must come from far away if you don't speak our language... Keep this book, it will help you.	لا بد أنك قادم من بعيد إن كنت لا تتحدث لغتنا... احتفظ بهذا الكتاب، سيساعدك.
+Hi man, the name is Ganondorf, if you hear anything about the magic crystals, you come and speak to me, got it?	مرحباً يا رجل، اسمي Ganondorf، إن سمعت أي شيء عن البلورات السحرية فتعال وأخبرني، مفهوم؟
+I am the head of the hylian knights. *If you don't want any trouble behave yourself, follow Ganondorf's example, he is a good guy.	أنا قائد فرسان Hylian. *إن لم ترد مشاكل فتصرف بأدب، واقتدِ بـ Ganondorf، إنه رجل طيب.
+This Ganondorf keep treating us to drink... *He really is a good fellow...	هذا Ganondorf يواصل الإنفاق علينا في الشراب... *إنه حقاً زميل رائع...
+To drink is very well... but when do we eat?	الشرب جميل جداً... لكن متى نأكل؟
+Don't tell me... This smell... It's a croissant!*Give it to me, for my endless friendship!	لا تقل لي... هذه الرائحة... إنها كرواسان!*أعطني إياه، مقابل صداقتي الأبدية!
+This croissant for his friendship, ok?**              YES ?            no  	هذا الكرواسان مقابل صداقته، موافق؟**~> نعم        لا
+This croissant for his friendship, ok?**              yes              NO ?	هذا الكرواسان مقابل صداقته، موافق؟**~نعم        > لا
+Thank you!!!*Take this present in return, it's the symbol of our friendship!	شكراً لك!!!*خذ هذه الهدية في المقابل، إنها رمز صداقتنا!
+... You are declaring war to the Hylian Knight???*Are you out of your mind???	... أنت تعلن الحرب على فارس Hylian؟؟؟*هل جننت؟؟؟
+You traded the croissant for a beer.	لقد بدّلت الكرواسان بجعة.
+Hi pal!*Will you drink something with us?	مرحباً يا صاح!*هل ستشرب شيئاً معنا؟
+If you want a hylian knight to disclose a restricted information, you have to treat him a drink. It's our rule.	إن أردت أن يكشف لك فارس Hylian معلومة سرية، فعليك أن تسقيه شراباً. هذه قاعدتنا.
+You already know all my informations...*Hic!	تعرف كل معلوماتي بالفعل...*هيك!
+I have a lot of restricted informations known only by ourselves (and by Ganondorf). A glass of beer is # Gold Coin, do we have a deal?	عندي الكثير من المعلومات السرية التي لا يعرفها إلا نحن (و Ganondorf). كأس الجعة بـ # عملة ذهبية، اتفقنا؟
+An information for # Gold Coin, ok?**              YES ?            no  	معلومة مقابل # عملة ذهبية، موافق؟**~> نعم        لا
+An information for # Gold Coin, ok?**              yes              NO ?	معلومة مقابل # عملة ذهبية، موافق؟**~نعم        > لا
+The Hylian Knights were founded in order to protect the temple of the Goddesses... This temple is supposed to hide a powerful relic called the Triforce...	تأسس فرسان Hylian لحماية معبد الإلهات... يُفترض أن هذا المعبد يخفي أثراً قوياً يُسمى Triforce...
+To open the way to the temple of the Godesses, you have to go in the Holy Land, North of here, and stand on the Triforce symbol with the # crystals in your possession.	لفتح الطريق إلى معبد الإلهات، عليك الذهاب إلى الأرض المقدسة شمال هنا، والوقوف على رمز Triforce وبحوزتك البلورات الـ #.
+The # magic crystals are hidden every where in Hyrule... And, keep this as a secret, one of them is kept by the legendary hylian knights!	البلورات السحرية الـ # مخبأة في كل مكان في Hyrule... وسراً بيننا، إحداها يحتفظ بها فرسان Hylian الأسطوريون!
+Our chief chased him downstairs...	زعيمنا طارده إلى الطابق السفلي...
+What a strenght... he beat us so easily...	يا لها من قوة... هزمنا بسهولة...
+He is... downstairs...*Be careful... ... my friend.	إنه... في الأسفل...*كن حذراً... ... يا صديقي.
+He is too strong... The chief won't hold out any longer...*Help him, I'm begging you...	إنه قوي جداً... الزعيم لن يصمد أكثر...*ساعده، أتوسل إليك...
+Someone ... stop him...	أحد ما... أوقفه...
+Do you intend to be on my way too? So en garde!	هل تنوي الوقوف في طريقي أنت أيضاً؟ إذن استعد!
+I failed...*Forgive me master...	لقد فشلت...*سامحني يا سيدي...
+Thank you for your help Link, without you, Ganondorf would have take the crystal...	شكراً لمساعدتك يا Link، بدونك كان Ganondorf سيأخذ البلورة...
+The order of the Hylian Knight was founded to protect the access to the Temple of the Goddesses, it was our mission to keep the crystal safe. Without this one, the # others are useless.	تأسس أمر فرسان Hylian لحماية الوصول إلى معبد الإلهات، وكانت مهمتنا إبقاء البلورة آمنة. بدون هذه، تصبح الـ # الأخرى بلا فائدة.
+Unfortunately, with time, the order became weak. And today, we failed.	للأسف، مع الوقت، ضعف الأمر. واليوم فشلنا.
+Keep the crystal, you seem much more trustworthy than we are...	احتفظ بالبلورة، تبدو أجدر بالثقة منا بكثير...
+As for Ganondorf... We couldn't have guessed he would betray us... He was almost one of us...	أما Ganondorf... ما كان بإمكاننا أن نتوقع أنه سيخوننا... كان تقريباً واحداً منا...
+He was send to the Supermax prison, north of here... *He shouldn't be any trouble now...	أُرسل إلى سجن الحراسة القصوى شمال هنا... *لن يسبب أي مشكلة الآن...
+I failed against Ganondorf, but don't underestimate me. I am the man who killed a hundred wolves.	فشلت أمام Ganondorf، لكن لا تستخف بي. أنا الرجل الذي قتل مئة ذئب.
+You didn't kill any wolf???*You are a coward!	لم تقتل أي ذئب؟؟؟*أنت جبان!
+You killed only one wolf???*You are weak!	لم تقتل سوى ذئب واحد؟؟؟*أنت ضعيف!
+You killed only # wolves?*It's not that great...	لم تقتل سوى # ذئاب؟*هذا ليس رائعاً جداً...
+You killed # wolves?*Not bad...	قتلت # ذئباً؟*ليس سيئاً...
+You killed # wolves?*Pretty impressive...	قتلت # ذئباً؟*مثير للإعجاب جداً...
+You killed # wolves?*As many as I did... it's hard to believe...	قتلت # ذئباً؟*بقدر ما قتلت أنا... يصعب تصديق ذلك...
+You killed more than a hundred wolves???*Incredible...	قتلت أكثر من مئة ذئب؟؟؟*لا يُصدَّق...
+You really deserve this reward:	أنت تستحق هذه المكافأة فعلاً:
+It's time for me to go back in the training...	حان وقت العودة إلى التدريب...
+I will change my hairstyle.	سأغيّر تسريحة شعري.
+I will start a diet.	سأبدأ حمية غذائية.
+I won't sell restricted informations anymore.	لن أبيع معلومات سرية بعد اليوم.
+I won't spend my days in the tavern.	لن أقضي أيامي في الحانة.
+I broke my last axe... So I play hangman to kill time, but it's not the same...	كسرت فأسي الأخير... فألعب المشنقة لأقتل الوقت، لكنه ليس نفس الشيء...
+You have an axe for me???*Give it to me! I trade it for a rope just as effective!	معك فأس لي؟؟؟*أعطني إياه! سأبادله بحبل فعّال مثله!
+This axe for a rope, ok?**              YES ?            no  	هذا الفأس مقابل حبل، موافق؟**~> نعم        لا
+This axe for a rope, ok?**              yes              NO ?	هذا الفأس مقابل حبل، موافق؟**~نعم        > لا
+I am so touched...*That's for you:	أنا متأثر جداً...*هذا لك:
+...*It should be punishable by death penalty...	...*يجب أن يُعاقب هذا بالإعدام.
+You traded the axe for a rope.	لقد بدّلت الفأس بحبل.
+I can't wait to try this axe!	لا أطيق الانتظار لتجربة هذا الفأس!
+Hello, I am the head of this village.	مرحباً، أنا زعيم هذه القرية.
+The Mabe village is like a paradise for tourists, but like a hell for robbers.	قرية Mabe كالجنة للسياح، لكنها كالجحيم للصوص.
+Did you know that famous pirate was captured here when he passed by this town?	هل تعلم أن القرصان المشهور أُسر هنا حين مرّ بهذه البلدة؟
+You find a hammer!	وجدت مطرقة!
+My husband is guard at the prison.*It's a full-time job so I don't see him very often...	زوجي حارس في السجن.*إنها وظيفة بدوام كامل فلا أراه كثيراً...
+???*What do you have here???*Let me have a look at it!	???*ما الذي معك هنا؟؟؟*دعني ألقي نظرة عليه!
+Give her the wedding ring, ok?**              YES ?            no  	أعطها خاتم الزواج، موافق؟**~> نعم        لا
+Give her the wedding ring, ok?**              yes              NO ?	أعطها خاتم الزواج، موافق؟**~نعم        > لا
+It's my husband's wedding ring!*Don't tell me he went to see HER again!!!	إنه خاتم زوجي!*لا تقل لي إنه ذهب لرؤيتها هي مجدداً!!!
+...*It seems more and more shady...*Gimme that!	...*الأمر يبدو مشبوهاً أكثر فأكثر...*هاتِ ذلك!
+You traded the wedding ring for nothing.	لقد بدّلت خاتم الزواج بلا شيء.
+Out of my way!	ابتعد عن طريقي!
+Don't go in the storeroom, I didn't do the cleaning!	لا تدخل المخزن، لم أنظّفه!
+A famous pirate named Ganon D. Roger was captured in this town a long time ago...	قرصان مشهور اسمه Ganon D. Roger أُسر في هذه البلدة منذ زمن بعيد...
+They say that a descendant of this pirate would live in Hyrule right now...	يقولون إن سليلاً لهذا القرصان يعيش في Hyrule الآن...
+You are in the # wise men's residence.*This place is devoted to meditation and knowledge.	أنت في مقر الحكماء الـ #.*هذا المكان مكرّس للتأمل والمعرفة.
+Our chief, the most powerful of the # wise men, is barely seen here. He prefers to stay meditating in his house at the South of the Village.	زعيمنا، أقوى الحكماء الـ #، نادراً ما يُرى هنا. يفضل البقاء للتأمل في بيته جنوب القرية.
+Some years ago, we were # wise men. One of us, Agahnim, thought that it was our duty to take the Triforce and to use it for the sake of everyone.	قبل سنوات كنا # حكماء. أحدنا، Agahnim، رأى أن من واجبنا أخذ Triforce واستخدامها لصالح الجميع.
+Our chief squarely refused. He said that such a power should not fall into the hands of men, that the consequences could be desastrous...	زعيمنا رفض ذلك قطعاً. قال إن قوة كهذه لا يجب أن تقع في أيدي البشر، وإن العواقب قد تكون كارثية...
+After this quarrel, Agahnim left the order. But lately, he reappeared, endowed with strange powers...*We unfortunately do not know what he may have in mind.	بعد هذا الشجار، غادر Agahnim الأمر. لكنه ظهر مؤخراً مجدداً، مزوداً بقوى غريبة...*للأسف لا نعرف ما قد يدور في ذهنه.
+A legendary pirate came in Hyrule long ago. He was captured after a long fighting against the hylian knights of the time.	جاء قرصان أسطوري إلى Hyrule منذ زمن بعيد. أُسر بعد قتال طويل ضد فرسان Hylian في ذلك العصر.
+The day of his public execution, a man in the crowd asked him where he had hidden his treasure. The pirate explained that it was hidden in # temples in Hyrule.	في يوم إعدامه العلني، سأله رجل من الحشد أين أخفى كنزه. أوضح القرصان أنه مخبأ في # معابد في Hyrule.
+After this declaration, many men went in search of this treasure but no one ever came back...	بعد هذا الإعلان، ذهب كثير من الرجال بحثاً عن هذا الكنز لكن لم يعد أحد قط...
+Did you meet a man named Ganondorf? *When he was just a child he almost ended up in the stomach of a wolf, but he was saved by a former member of our order.	هل قابلت رجلاً اسمه Ganondorf؟ *حين كان طفلاً كاد ينتهي في بطن ذئب، لكن أنقذه عضو سابق في أمرنا.
+Since then he considers his saviour as his master.	ومنذ ذلك الحين يعتبر منقذه معلّمه.
+Our chief asked us to gather our powers in order to create a very special temple East of here. He says that this temple would save the world...	زعيمنا طلب منا جمع قوانا لإنشاء معبد خاص جداً شرق هنا. يقول إن هذا المعبد سينقذ العالم...
+The moutain North of the village hid a temple. Far end of this temple is hidden an incredible treasure. But... it's far to dangerous to go in.	الجبل شمال القرية يخفي معبداً. في أقصى هذا المعبد كنز مذهل. لكن... الدخول إليه خطر جداً.
+I still can't believe you were able to find this treasure...	ما زلت لا أصدق أنك تمكنت من العثور على هذا الكنز...
+WHAT ??? YOU FOUND THE TREASURE OF THE TEMPLE!!!	ماذا؟؟؟ وجدت كنز المعبد!!!
+Incredible... take this, I want to reward you for this feat!	لا يُصدَّق... خذ هذا، أريد مكافأتك على هذا الإنجاز!
+It's been along time since HE gave me anything...	مضى وقت طويل منذ أعطاني هو أي شيء...
+You have a jewel?*It's from HIM, isn't it?*Yes, it can only be from HIM!	معك جوهرة؟*إنها منه هو، أليس كذلك؟*نعم، لا يمكن أن تكون إلا منه هو!
+Give the jewel?**              YES ?            no  	أتعطيها الجوهرة؟**~> نعم        لا
+Give the jewel?**              yes              NO ?	أتعطيها الجوهرة؟**~نعم        > لا
+It's so nice of him...*Could you go to the prison and give him this letter please?	ما ألطفه...*هل يمكنك الذهاب إلى السجن وإعطاءه هذه الرسالة من فضلك؟
+...*I'll tell HIM!	...*سأخبر هو!
+You traded the jewel for a letter.	لقد بدّلت الجوهرة برسالة.
+He! He! He!	هي! هي! هي!
+I am the chief of the village and er... anyway the wise men are the one in control here...	أنا زعيم القرية و آ... على أي حال الحكماء هم المتحكمون هنا...
+We are closed to the public.	نحن مغلقون أمام الجمهور.
+We waited for you for a long time...*Take the time to visit my opera...	انتظرناك طويلاً...*خذ وقتك في زيارة أوبراي...
+This opera has a long story, take your time to discover it...	لهذه الأوبرا قصة طويلة، خذ وقتك لاكتشافها...
+Welcome visitor, allow me to tell you the story of this opera.	أهلاً أيها الزائر، اسمح لي أن أروي لك قصة هذه الأوبرا.
+I am the founder of this opera, but formerly I was nothing but a mere thief.	أنا مؤسس هذه الأوبرا، لكن في الماضي لم أكن سوى لص عادي.
+One day, a burglary went wrong and the hylian knights patrolling near the tavern fell on me. I was punished and sent in prison.	في أحد الأيام فشلت عملية سطو وانقضّ عليّ فرسان Hylian الذين كانوا يجوبون قرب الحانة. عوقبت وأُرسلت إلى السجن.
+In prison, I found an old skull under my berth. I used it as an accessory to recite monologues, much to the delight of my cellmate.	في السجن وجدت جمجمة قديمة تحت سريري. استخدمتها إكسسواراً لإلقاء المونولوجات، مما أسعد زميلي في الزنزانة.
+Thus was born my passion for the theatre and then for the opera, in prison.	هكذا وُلد شغفي بالمسرح ثم بالأوبرا، في السجن.
+Shortly before my release, I made the promise on the old skull to construct the most somptuous of the theatres before my cellmate's release.	قبل إطلاق سراحي بقليل، قطعت وعداً على الجمجمة القديمة ببناء أفخم المسارح قبل إطلاق سراح زميلي.
+Once free, I went in search of a building land. Until the day when, chased by wolves, I had to take refuge in the Lost Woods.	بعد أن تحررت، ذهبت أبحث عن أرض للبناء. حتى جاء يوم طاردتني فيه الذئاب فاضطررت للاحتماء في الغابة الضائعة.
+That's when I found this glade, at the far end of the forest, in a green setting, protected by the one-thousand-year-old trees...	حينها وجدت هذه الساحة في أقصى الغابة، في إطار أخضر، تحميها أشجار عمرها ألف عام...
+I started to built my opera. The plans were quickly made, but without money to pay workers, it seemed an impossible task.	بدأت ببناء أوبراي. الخطط أُنجزت بسرعة، لكن دون مال لدفع العمال بدا الأمر مستحيلاً.
+When I was thinking of giving up, an odd fellow came and brought me back the skull, and reminded me my promise.	حين كنت أفكر في الاستسلام، جاء رجل غريب وأعاد إليّ الجمجمة، وذكّرني بوعدي.
+After months of work, the opera was finished. It was the most beautiful opera ever seen in Hyrule.	بعد أشهر من العمل، اكتملت الأوبرا. كانت أجمل أوبرا شهدتها Hyrule.
+Quickly, prestigious artists coming from all countries came to perform here. I had fufilled my dream and kept my promise.	سرعان ما جاء فنانون مرموقون من كل البلاد للأداء هنا. حققت حلمي وحافظت على وعدي.
+During the war against Ganon, many smugglers used the chaos to prosper.	خلال الحرب ضد Ganon، استغل كثير من المهربين الفوضى للازدهار.
+One of them was none other than my old cellmate, newly released, who asked to use the opera as his hideout.	وكان أحدهم زميلي القديم في الزنزانة، حديث الإفراج، الذي طلب استخدام الأوبرا مخبأً له.
+With the return of the peace, the King of Hyrule wished to end the smuggling. He sent his best soldiers to chase the culprits.	مع عودة السلام، أراد ملك Hyrule إنهاء التهريب. فأرسل أفضل جنوده لملاحقة المذنبين.
+I was afraid of losing every thing because of my complicity, I asked my old friend to leave the opera, saying that I would hand him over the king if he refused.	خفت أن أخسر كل شيء بسبب تواطئي، فطلبت من صديقي القديم مغادرة الأوبرا، وقلت إنني سأسلّمه للملك إن رفض.
+Obliged to leave the opera, the bandits locked me in their old hideout with the employees, and burned it down.	اضطر قطاع الطرق لمغادرة الأوبرا، فحبسوني في مخبئهم القديم مع الموظفين، وأحرقوه.
+This is how I died, along with my opera, that was destroyed forever...	هكذا مت، مع أوبراي التي دُمّرت إلى الأبد...
+You know my story, don't you have anything to show me?	أنت تعرف قصتي، ألا تملك ما تريني إياه؟
+I have waited your coming for centuries to settle that old debt...	انتظرت قدومك لقرون لتسوية ذلك الدين القديم...
+Make him settle his debt?**              YES ?            no  	أتسدد له دينه؟**~> نعم        لا
+Make him settle his debt?**              yes              NO ?	أتسدد له دينه؟**~نعم        > لا
+My life was short but exciting. Nothing of it would have been possible without your intervention.	كانت حياتي قصيرة لكنها مثيرة. لم يكن أي منها ممكناً لولا تدخلك.
+I wanted to give you this: the saw I used to construct this opera!	أردت أن أعطيك هذا: المنشار الذي استخدمته لبناء هذه الأوبرا!
+...*You must be kidding?	...*لا بد أنك تمزح؟
+You traded the IOU for a saw.	لقد بدّلت سند الدين بمنشار.
+Go now, it is time for us to rest in peace...	اذهب الآن، حان وقت أن نرتاح بسلام...
+As the barman, I know all the gossips...	بصفتي صاحب الحانة، أعرف كل الشائعات...
+Here is one: my favorite color is said to be the yellow...*But I didn't tell you anything, ok?	إليك واحدة: يقال إن لوني المفضل هو الأصفر...*لكنني لم أخبرك بشيء، اتفقنا؟
+It's a pretty yellow stone you have here... Will you trade it for my best bottle?	هذه حجر أصفر جميل معك... هل تبادله بأفضل زجاجة عندي؟
+This yellow gemstone for a bottle, ok?**              YES ?            no  	هذه الجوهرة الصفراء مقابل زجاجة، موافق؟**~> نعم        لا
+This yellow gemstone for a bottle, ok?**              yes              NO ?	هذه الجوهرة الصفراء مقابل زجاجة، موافق؟**~نعم        > لا
+Yay! It's mine!	هاي! إنها لي!
+Tsss... no one will give you more for it you know...	تسس... لن يعطيك أحد أكثر منها، تعرف...
+You traded the yellow gemstone for a bottle of wine.	لقد بدّلت الجوهرة الصفراء بزجاجة نبيذ.
+You want something to drink? It will be free for you.	تريد شيئاً للشرب؟ سيكون مجانياً لك.
+A melody is engraved on the stele:	لحن منقوش على المسلّة:
+You learn the song of soaring!*Play it outside to teleport!	تعلمت أغنية التحليق!*اعزفها في الخارج للانتقال الفوري!
+You learn the inverted song of time!*Play it outside to go back in time!	تعلمت أغنية الزمن المعكوسة!*اعزفها في الخارج للعودة بالزمن!
+You learn the song of double time!*Play it outside to travel to the future!	تعلمت أغنية الزمن المضاعف!*اعزفها في الخارج للسفر إلى المستقبل!
+I am a part-time guard in this prison. *Outside of the visit hours I'm not allowed to let you pass.	أنا حارس بدوام جزئي في هذا السجن. *خارج ساعات الزيارة لا يُسمح لي بتمريرك.
+This letter is for me? It's probably from HER... Give it quickly!	هذه الرسالة لي؟ على الأرجح أنها منها هي... أعطني إياها بسرعة!
+Give the letter?**              YES ?            no  	أتعطيه الرسالة؟**~> نعم        لا
+Give the letter?**              yes              NO ?	أتعطيه الرسالة؟**~نعم        > لا
+...*...*...	...*...*...
+I have to leave my post... it's er... an emergency... You look like a good guy, take my place. Oh and keep that for me:	عليّ ترك منصبي... إنه آ... طارئ... تبدو رجلاً طيباً، خذ مكاني. وأيضاً احتفظ بهذا لي:
+It's not for me?*Too bad...	ليست لي؟*يا للأسف...
+You traded the letter for a wedding ring.	لقد بدّلت الرسالة بخاتم زواج.
+I gotta go!	عليّ الذهاب!
+I am but a mere innocent arrived here by mistake... You wouldn't have something to help me fly from here?	أنا مجرد بريء وصلت إلى هنا بالخطأ... ألا تملك ما يساعدني على الفرار من هنا؟
+A... spoon huh?	ملعقة... إذن؟
+Give the spoon?**              YES ?            no  	أتعطيه الملعقة؟**~> نعم        لا
+Give the spoon?**              yes              NO ?	أتعطيه الملعقة؟**~نعم        > لا
+Thank you... ... ...*There, take this gift as a thanks...*It belonged to my former cellmate...	شكراً لك... ... ...*تفضل، خذ هذه الهدية شكراً لك...*كانت تخص زميلي السابق في الزنزانة.
+Sounds like a wonderful spoon escape possibility just fled...	يبدو أن إمكانية هروب رائعة بالملعقة قد فرّت للتو...
+You traded the spoon for a skull.	لقد بدّلت الملعقة بجمجمة.
+Well... some work has to be done now...	حسناً... هناك عمل يجب أن يُنجز الآن...
+I didn't think my mission could fail... The hylian knights aren't very strong, even their chief is getting weaker...	لم أتخيل أن مهمتي قد تفشل... فرسان Hylian ليسوا أقوياء، حتى زعيمهم يضعف...
+The explosion came from the room at the right.	الانفجار جاء من الغرفة على اليمين.
+So here is the man who was able to stop the powerful Ganondorf...	إذن هذا هو الرجل الذي استطاع إيقاف Ganondorf القوي...
+I am Agahnim, former wise man, and Ganondorf's mentor. As for you, you must be Link...	أنا Agahnim، حكيم سابق، ومعلّم Ganondorf. أما أنت فلا بد أنك Link...
+Like it or not, we are going to take the Triforce.*Farewell!	شئت أم أبيت، سنأخذ Triforce.*وداعاً!
+                    Level # :                                                                                Temple of Courage	المستوى # :**معبد الشجاعة
+                    Level # :                                                                                 Temple of Wisdom	المستوى # :**معبد الحكمة
+                    Level # :                                                                                  Temple of Power	المستوى # :**معبد القوة
+                    Level # :                                                                                   Abyss Ruins	المستوى # :**أطلال الأعماق
+                    Level # :                                                                                 Phantom Pyramid	المستوى # :**الهرم الشبحي
+                 Great Pyramid	الهرم العظيم
+                Temple of Earth	معبد الأرض
+                 Temple of Air	معبد الهواء
+                Temple of Water	معبد الماء
+                 Temple of Fire	معبد النار
+               Temple of Goddesses	معبد الإلهات
+                 Hyrule Castle	قلعة Hyrule
+                   Final Level :                                                                               Hyrule Castle	المستوى الأخير :**قلعة Hyrule
+            Second Quest - Level # :                                                                               Casino	المهمة الثانية - المستوى # :**الكازينو
+            Second Quest - Level # :                                                                            Tower of Gem	المهمة الثانية - المستوى # :**برج الجواهر
+          Second Quest - Final Level :                                                                        Final Destination	المهمة الثانية - المستوى الأخير :**الوجهة النهائية
+You found the map!!!**Press L to see the dungeon map.	وجدت الخريطة!!!**اضغط L لرؤية خريطة الزنزانة.
+You found the compass!!!**The Boss and chests are now indicated on the map.	وجدت البوصلة!!!**يظهر الآن الزعيم والصناديق على الخريطة.
+You found the Boss Key!!!**Use it to open his haunt.	وجدت مفتاح الزعيم!!!**استخدمه لفتح وكره.
+You found a little key.**Use it to unlock a door.	وجدت مفتاحاً صغيراً.**استخدمه لفتح باب.
+You found a new heart!!! **Your amount of life increases by one heart!!!	وجدت قلباً جديداً!!! **مقدار حياتك يزداد بقلب واحد!!!
+You found a bow!!!**Equip it selecting the bow from inventory then use it with Y to attack from a distance!	وجدت قوساً!!!**جهّزه باختياره من الحقيبة ثم استخدمه بزر Y للهجوم عن بُعد!
+You found the Pendant of Courage!!!	وجدت قلادة الشجاعة!!!
+You found the Pendant of Wisdom!!!	وجدت قلادة الحكمة!!!
+You found the Pendant of Power!!!	وجدت قلادة القوة!!!
+You found the Power Gloves!!!**Now you can lift rocks!	وجدت قفازات القوة!!!**الآن يمكنك رفع الصخور!
+I give up, you win!*How could you defeat the Ultimate LOL technique???	أستسلم، لقد فزت!*كيف تمكنت من هزيمة تقنية LOL المطلقة؟؟؟
+You won't let me get out of it so easily, huh?*The code in the next room is #... Now get lost.	لن تتركني أنجو بهذه السهولة، أليس كذلك؟*الرمز في الغرفة التالية هو #... والآن اغرب عن وجهي.
+I should have stayed in the family gang...	كان عليّ البقاء في عصابة العائلة...
+You found the lantern!!!**Now you can shot up flames!	وجدت الفانوس!!!**الآن يمكنك إطلاق اللهب!
+You found the flippers!!!**Now you can cross the water!	وجدت الزعانف!!!**الآن يمكنك عبور الماء!
+???*How could you arrive in here? *My pet was supposed to mount guard!	???*كيف وصلت إلى هنا؟ *كان من المفترض أن يحرس حيواني الأليف!
+...*You are Link, you say?*...*So the time has already come?	...*أنت Link، تقول؟*...*إذن فقد حان الوقت بالفعل؟
+Ganon's minions discovered my existence and destroyed the village I lived in. That's why I came in this temple to hide.	اكتشف أتباع Ganon وجودي ودمروا القرية التي كنت أعيش فيها. لهذا جئت إلى هذا المعبد للاختباء.
+Continue your quest Link, I will see you again in the portal's cave!	تابع مهمتك يا Link، سأراك مجدداً في كهف البوابة!
+You found a better tunic!!!**Your defense raises by one point!	وجدت سترة أفضل!!!**دفاعك يزداد نقطة واحدة!
+You found the Key of Time!!!**Go quickly show it to the wise men!	وجدت مفتاح الزمن!!!**أسرع وأره للحكماء!
+You found the Magic Hammer!!!**Use it to pound the stakes blocking your way!	وجدت المطرقة السحرية!!!**استخدمها لدق الأوتاد التي تسد طريقك!
+You found the Titan's Mitt!!!**Now you can lift the heaviest rocks!!!	وجدت قفاز العملاق!!!**الآن يمكنك رفع أثقل الصخور!!!
+You found a Yellow Gemstone!**It's an inestimable treasure!	وجدت جوهرة صفراء!**إنها كنز لا يُقدَّر!
+You found the Fairy Bow!!!**Your arrows are now incredibly powerful!!!	وجدت قوس الجنية!!!**سهامك الآن قوية بشكل لا يُصدَّق!!!
+You found a Green Gemstone!**It's an inestimable treasure!	وجدت جوهرة خضراء!**إنها كنز لا يُقدَّر!
+You found the Ice Rod!!!**Now you can freeze your enemies from a distance!!!	وجدت عصا الجليد!!!**الآن يمكنك تجميد أعدائك من بعيد!!!
+You found a Blue Gemstone!**It's an inestimable treasure!	وجدت جوهرة زرقاء!**إنها كنز لا يُقدَّر!
+You found the Fire Rod!!!**You can now shoot up powerful fire balls!!!	وجدت عصا النار!!!**الآن يمكنك إطلاق كرات نار قوية!!!
+You found a Red Gemstone!**It's an inestimable treasure!	وجدت جوهرة حمراء!**إنها كنز لا يُقدَّر!
+You found an incredibly tough shield!!!*Your defense raises with one point!	وجدت درعاً صلباً بشكل لا يُصدَّق!!!*دفاعك يزداد نقطة واحدة!
+Here you are at last.	ها قد وصلت أخيراً.
+Did you really think you could outrun a sorcerer able to teleport?	هل ظننت حقاً أنك تستطيع الفرار من ساحر قادر على الانتقال الفوري؟
+I guess i still have to thank you. *To find this temple is no easy. Ganondorf and I spent months without finding even one crystal.	أظنني ما زلت مدين لك بالشكر. *إيجاد هذا المعبد ليس سهلاً. أنا و Ganondorf قضينا شهوراً دون إيجاد بلورة واحدة.
+And the day when finally, we were about to reach one easily you turned up and brought down the powerful Ganondorf... *I have to admit I wasn't expecting that...	وفي اليوم الذي كنا فيه على وشك الوصول إلى واحدة بسهولة ظهرت أنت وأسقطت Ganondorf القوي... *عليّ الاعتراف أنني لم أتوقع ذلك...
+However, it seemed obvious that we were working towards the same end, and that you were in advance of us.	لكن بدا واضحاً أننا نعمل نحو الغاية نفسها، وأنك سبقتنا.
+So we decided you would find the temple for us.	لذلك قررنا أن تجد لنا المعبد.
+You had fun all this time, but now is our turn.	استمتعت طوال هذا الوقت، لكن الآن جاء دورنا.
+It is time for you to disappear.	حان وقت اختفائك.
+What??? *You couldn't possibly defeat Aghanim???	ماذا؟؟؟ *لا يمكن أنك هزمت Agahnim؟؟؟
+... *Hope still remains, I can do something...	... *ما زال الأمل قائماً، أستطيع فعل شيء...
+Welcome Link. *We are Din, Nayru et Farore, the founding Goddesses of Hyrule.	أهلاً Link. *نحن Din وNayru وFarore، الإلهات المؤسِّسات لـ Hyrule.
+Your efforts to save Hyrule finally lead you in front of us.	جهودك لإنقاذ Hyrule أوصلتك أخيراً أمامنا.
+As you may have undestood already, You cannot change the past. All of your acts had the only effect of preparing the present you come from.	كما فهمت بالفعل، لا يمكنك تغيير الماضي. كل أفعالك لم يكن لها أثر سوى تهيئة الحاضر الذي أتيت منه.
+Ganondorf came to our temple to follow his master, and he finally brought him back to life.	جاء Ganondorf إلى معبدنا لاتباع معلّمه، وأعاده أخيراً إلى الحياة.
+He wished to be able to travel between life and death, but only the most powerful demons can do that.	أراد أن يتمكن من التنقل بين الحياة والموت، لكن الشياطين الأقوى فقط تستطيع ذلك.
+Thanks to his new powers, Ganon was able to bring Aghanim back to life, but his new nature overflew his reason.	بفضل قواه الجديدة، تمكن Ganon من إعادة Aghanim إلى الحياة، لكن طبيعته الجديدة طغت على عقله.
+He changed Agahnim into zombi in his pay, proclaimed himself King of Evil and came back to conquer Hyrule.	حوّل Agahnim إلى زومبي في خدمته، ونصّب نفسه ملك الشر وعاد لغزو Hyrule.
+The chief of the middle village organized the defense of Hyrule after proclaiming himself King. He had the Master Sword forged and made knights and wise men work together.	زعيم القرية الوسطى نظّم الدفاع عن Hyrule بعد أن نصّب نفسه ملكاً. صنع السيف الرئيسي وجعل الفرسان والحكماء يعملون معاً.
+The Hylian Knights were destroyed, but their chief, armed with the Master Sword, beat back Ganon long enough to give the wise men time to seal him forever.	دُمّر فرسان Hylian، لكن زعيمهم، المسلح بالسيف الرئيسي، صدّ Ganon بما يكفي ليمنح الحكماء الوقت لختمه إلى الأبد.
+But you know what happened next. Using Agahnim, Ganon eliminated the wise men's descendents ans broke off the seal.	لكنك تعرف ما حدث بعد ذلك. باستخدام Agahnim، قضى Ganon على أحفاد الحكماء وكسر الختم.
+With the Master Sword you beat him off several times, but the world of death can't keep him prisoner for long.	بالسيف الرئيسي صددته مرات عدة، لكن عالم الموت لا يستطيع إبقاءه سجيناً طويلاً.
+Ganon found the Triforce, but this temple hides some other treasurs...	وجد Ganon القوة الثلاثية، لكن هذا المعبد يخفي كنوزاً أخرى...
+Against the Triforce, able to give an illimited power to the one touching it, we created an anti-Triforce.	في مواجهة Triforce، القادرة على منح قوة غير محدودة لمن يلمسها، صنعنا Triforce مضادة.
+They are # weapons with an exceptional power. If two of them unite against the Triforce holder, they will call of his wish.	إنها # أسلحة ذات قوة استثنائية. إن اتحد اثنان منها ضد حامل Triforce، فسيبطلان أمنيته.
+The Sword of Courage is rightfully yours. We also entrust you with the Bow of Wisdom, give it to the only one able to handle it.	سيف الشجاعة من حقك. ونودعك أيضاً قوس الحكمة، فأعطه للوحيد القادر على استخدامه.
+As for the Trident of Power, we send it to the last chosen one.	أما رمح القوة، فسنرسله إلى المختار الأخير.
+You got the Sword of Courage!!! *This legendary weapon gives off a tremendous power.	حصلت على سيف الشجاعة!!! *هذا السلاح الأسطوري يطلق قوة هائلة.
+You got the Bow of Wisdom!!! *A mysterious power prevents you from using it...	حصلت على قوس الحكمة!!! *قوة غامضة تمنعك من استخدامه...
+Time has come Link, we send you back to your era.	حان الوقت يا Link، سنعيدك إلى عصرك.
+Link! It's Zelda! I'm talking with you by telepathy, you couldn't be reach!	Link! أنا Zelda! أتحدث إليك بالتخاطر، لم يكن ممكناً الوصول إليك!
+Ganon is back! He's attacking the castle! *All of the guards have been changed into monsters under his control, be careful!	Ganon عاد! إنه يهاجم القلعة! *كل الحراس تحولوا إلى وحوش تحت سيطرته، كن حذراً!
+The throne room is further North.	قاعة العرش أبعد إلى الشمال.
+The Princess is not ready to receive you yet.	الأميرة ليست جاهزة لاستقبالك بعد.
+However, she instructed me to tell that some items have been stored for you in the storeroom.	لكنها كلفتني بإخبارك بأن بعض الأغراض خُزّنت لك في المخزن.
+The Princess will be ready to see you in a few minutes.	ستكون الأميرة جاهزة لرؤيتك خلال دقائق.
+You got the authorization to go in the storeroom? *Very well, you can go on.	معك تصريح دخول المخزن؟ *حسناً، يمكنك المتابعة.
+The storeroom is further East	المخزن أبعد إلى الشرق
+The castle is under control.	القلعة تحت السيطرة.
+You found a shield!*Your defense raises by one point!	وجدت درعاً!*دفاعك يزداد نقطة واحدة!
+You got a wallet able to hold up to # Rupees !	حصلت على محفظة تتسع حتى # روبية !
+Princess Zelda is waiting for you.	الأميرة Zelda تنتظرك.
+Hello Link.	مرحباً Link.
+Er, Link! *I'm here!*Yoo-hoo!	آ، Link! *أنا هنا!*يوهووو!
+Some thing terrible happenned last night, Link...	شيء فظيع حدث الليلة الماضية يا Link...
+The Ocarina of Time you brought back from Termina... *I kept it in a safety vault here in the castle, but it has been stolen!	أوكارينا الزمن التي أحضرتها من Termina... *أبقيتها في خزنة آمنة هنا في القلعة، لكنها سُرقت!
+I send guards everywhere in Hyrule, so I don't think the thief could make his way any far...	أرسلت حراساً إلى كل مكان في Hyrule، لذا لا أظن أن اللص يستطيع الذهاب بعيداً...
+I would like you to find and bring back the Ocarina. Start your investigation in the safety vault in the basement, I'll meet you there.	أريدك أن تجد الأوكارينا وتعيدها. ابدأ تحقيقك في خزنة الأمان في الطابق السفلي، سألقاك هناك.
+The safety vaults are this way.	خزائن الأمان من هذا الاتجاه.
+The access to the safety vault is stricly forbidden.	الدخول إلى خزنة الأمان ممنوع منعاً باتاً.
+The Princess instructed you with investigating the Ocarina theft? *In that case you can go. There is nothing left to steal anyway...	كلّفتك الأميرة بالتحقيق في سرقة الأوكارينا؟ *في هذه الحالة يمكنك المرور. لم يتبقَّ ما يُسرق على أي حال...
+I was guarding this door last night. I am absolutely sure no one came through it...	كنت أحرس هذا الباب الليلة الماضية. أنا متأكد تماماً أن أحداً لم يمر منه...
+That's where the Ocarina was kept. The guard heard a big noise. But before he realized it was coming from inside the room, the safe had been cleared out.	هنا كانت الأوكارينا محفوظة. سمع الحارس ضجة كبيرة. لكن قبل أن يدرك أنها صادرة من داخل الغرفة، كانت الخزنة قد أُفرغت.
+If you see anything suspicious, go in front of it and press B to point it out to me.	إن رأيت أي شيء مريب، قف أمامه واضغط B لتريني إياه.
+It's a torch... What were you expecting for? A ceiling chandelier?	إنها شعلة... ماذا كنت تتوقع؟ ثرية معلقة بالسقف؟
+This safe is the one in which the Ocarina was kept. Until last night...	هذه الخزنة التي كانت فيها الأوكارينا. حتى الليلة الماضية...
+This room used to lead out into the sewer... *Before changing it into a safety vault I had the way sealed off. The curtains are here to hide that it wasn't good work...	كانت هذه الغرفة تؤدي إلى المجاري... *قبل تحويلها إلى خزنة أمان سددت الطريق. الستائر هنا لإخفاء أن العمل لم يكن جيداً...
+It's er... a rubber duck. *Don't ask me what it's doing here...	إنها آ... بطة مطاطية. *لا تسألني ماذا تفعل هنا...
+These curtains intrigue you apparently... *Let's see what's behind...	يبدو أن هذه الستائر تثير فضولك... *لنرَ ما وراءها...
+So that's where the thief came from! *What are you waiting for? Go after him!	إذن من هنا جاء اللص! *ما الذي تنتظره؟ اذهب خلفه!
+I feel forgotten... *Here I am, guarding a safety vault empty and wide open...	أشعر أنني منسي... *ها أنا أحرس خزنة أمان فارغة ومفتوحة على مصراعيها...
+The thief is probably in this forest, you can't give up now!	اللص على الأرجح في هذه الغابة، لا يمكنك الاستسلام الآن!
+TUTORIAL : Press A in front of a light object like a jar in order to lift it up. Press a second time to throw it.	تعليمات: اضغط A أمام غرض خفيف مثل إبريق لرفعه. اضغط مرة ثانية لرميه.
+TUTORIAL : Press B in front of a chest to open it. You can open a chest only if you are down it.	تعليمات: اضغط B أمام صندوق لفتحه. يمكنك فتح الصندوق فقط إذا كنت في أسفله.
+This way leads to the prison cells, you have nothing to do there.	هذا الطريق يؤدي إلى زنازين السجن، ليس لك شأن هناك.
+This way leads to a very high safety zone. Even the Hero of Hyrule is not allowed to go in.	هذا الطريق يؤدي إلى منطقة أمان عالية جداً. حتى بطل Hyrule لا يُسمح له بالدخول.
+Er... How did you arrive here?	آ... كيف وصلت إلى هنا؟
+These stairs lead to the safety vaults.	هذه الدرجات تؤدي إلى خزائن الأمان.
+The throne room is behind this door.	قاعة العرش خلف هذا الباب.
+The throne room is called the throne room because there is only one throne left...	تسمى قاعة العرش بهذا الاسم لأنه لم يبقَ سوى عرش واحد...
+The door left-hand leads to the dancehall and the VIP quarters, and the door up leads to the dinig room and the kitchen.	الباب الأيسر يؤدي إلى قاعة الرقص وأجنحة كبار الشخصيات، والباب العلوي يؤدي إلى غرفة الطعام والمطبخ.
+In the old days I played the piano standing up, but in the course of time, I decided to sit.	في الأيام الخوالي كنت أعزف البيانو واقفاً، لكن مع الوقت قررت الجلوس.
+I'm here as a musician, but the dancing nights I prefer to forget the harp and dance.	أنا هنا عازف، لكن في ليالي الرقص أفضّل نسيان القيثارة والرقص.
+I heard that a musical instrument thief came in the castle last night.	سمعت أن لص آلات موسيقية دخل القلعة الليلة الماضية.
+Fortunately, he didn't see my violin.	لحسن الحظ لم يرَ كماني.
+A little tonic ?**              YES ?            no  	هل تريد منشطاً صغيراً؟**~> نعم        لا
+A little tonic ?**              yes              NO ?	هل تريد منشطاً صغيراً؟**~نعم        > لا
+Chef in the castle, it's no sinecure...	طاهٍ في القلعة، ليست وظيفة سهلة...
+They say the best cooks are able to read and cook at the same time. As for me, I can half-do it.	يقولون إن أفضل الطهاة يستطيعون القراءة والطبخ في آن واحد. أما أنا فأستطيع نصف ذلك.
+I never know what to prepare, I have to find an idea quick!	لا أعرف أبداً ماذا أحضّر، يجب أن أجد فكرة بسرعة!
+Waitress in the castle, it's a pretty good job, quiet and well-paying.	نادلة في القلعة، وظيفة جيدة جداً، هادئة وذات أجر جيد.
+The West wing is only for VIPs. And er... I didn't receive any orders about you... an oversight probably.	الجناح الغربي لكبار الشخصيات فقط. وآ... لم أتلقَّ أي أوامر بشأنك... سهو على الأرجح.
+The East wing of the castle is only for the guards. Sorry, but you've got nothing to do there.	الجناح الشرقي من القلعة للحراس فقط. آسف، لكن ليس لك شأن هناك.
+This door leads to the storeroom.	هذا الباب يؤدي إلى المخزن.
+The library is a place... pretty quiet.	المكتبة مكان... هادئ جداً.
+You got a energy core!*...*It's not that bad...	حصلت على نواة طاقة!*...*ليس سيئاً...
+The access to the throne room is only allowed to accredited people.	الدخول إلى قاعة العرش مسموح للمعتمدين فقط.
+The access to this part of the castle is reserved to the renovation staff.	الدخول إلى هذا الجزء من القلعة محجوز لطاقم التجديد.
+You know the secret phrase?*I knew that under your look of cute little bunny a Ganon's elite soldier was hiding.	تعرف العبارة السرية؟*كنت أعلم أنه تحت مظهرك كأرنب صغير لطيف يختبئ جندي نخبة من جنود Ganon.
+You got the authorization to go everywhere in the castle??? *Well, go through if that's so...	معك تصريح بالذهاب إلى كل مكان في القلعة؟؟؟ *حسناً، تفضل بالمرور إن كان كذلك...
+You came to free me? *I didn't need your help...	جئت لتحريري؟ *لم أكن أحتاج مساعدتك...
+I wanted to take this castle by force... So I came to challenge Ganon.	أردت الاستيلاء على هذه القلعة بالقوة... فجئت لأتحدى Ganon.
+It was a long and terrible fight... *But the throne room guards finally arrested me...	كان قتالاً طويلاً ومروعاً... *لكن حراس قاعة العرش اعتقلوني في النهاية...
+Such a rotten luck, I really wanted to meet Ganon...	يا لسوء الحظ، كنت أريد حقاً مقابلة Ganon...
+Since then I heard that there is a secret phrase to give to the guards to pass. You have to tell them this :	منذ ذلك الحين سمعت أن هناك عبارة سرية يجب إعطاؤها للحراس للمرور. عليك أن تقول لهم هذا:
+Sorry, but our princess is in another castle!	آسف، لكن أميرتنا في قلعة أخرى!
+Next time, I'll do it.	في المرة القادمة سأفعلها.
+!!!*Hey, you are...	!!!*مهلاً، أنت...
+A little pink bunny! *I love pink!	أرنب صغير وردي! *أحب اللون الوردي!
+Make yourself at home little bunny, I entitle you to wander in the castle as you wish.	اعتبر نفسك في بيتك أيها الأرنب الصغير، أمنحك حق التجول في القلعة كما تشاء.
+I feel like I met you somewhere... *Anyway, you don't know where I could find a good beer?	أشعر أنني قابلتك في مكان ما... *على أي حال، ألا تعرف أين أجد جعة جيدة؟
+Is it a beer you have?*I take it, you're here for that anyway, aren't you?	هل هذه جعة معك؟*سآخذها، فأنت هنا لأجلها على أي حال، أليس كذلك؟
+Here, you can have that, as a reward.	تفضل، يمكنك أخذ هذا كمكافأة.
+You traded the beer for some nails...	لقد بدّلت الجعة ببعض المسامير...
+I think I like you, you're a good boy. *You wouldn't have another beer for me?	أظنني أحبك، أنت فتى طيب. *ألا تملك جعة أخرى لي؟
+A score is engraved. If you had an instrument you could try to play it.	نُقشت مقطوعة موسيقية. لو كان معك آلة لحاولت عزفها.
+You have... er... stolen the ocarina ??? *Let's say it's for a good cause...	هل... آ... سرقت الأوكارينا؟؟؟ *لنقل إنه لسبب وجيه...
+At the instant when he played the tune with the ocarina, Link was brought back to his area. He ran to the castle to tell his story to the Princess...	في اللحظة التي عزف فيها اللحن على الأوكارينا، عاد Link إلى عصره. ركض إلى القلعة ليروي قصته للأميرة...
+What an awful story... *Is the Hyrule Realm really doomed to fall into Ganon's hands?	يا لها من قصة مروعة... *هل مملكة Hyrule محكوم عليها حقاً بالسقوط في يد Ganon؟
+What should we do now? *If only Ganon had never found the Triforce...	ماذا نفعل الآن؟ *لو أن Ganon لم يجد Triforce قط...
+The Ocarina carried Link once again. The Hero of Hyrule arrived in a vast snow-covered field...	حملت الأوكارينا Link مرة أخرى. وصل بطل Hyrule إلى حقل واسع مغطى بالثلج...
+Is that mirror for me?**              YES ?            no  	هل تلك المرآة لي؟**~> نعم        لا
+Is that mirror for me?**              yes              NO ?	هل تلك المرآة لي؟**~نعم        > لا
+... You're giving me a mirror??? Do you think I'm the kind of girl who spends her whole day looking at herself???	... تعطيني مرآة؟؟؟ هل تظن أنني من الفتيات اللواتي يقضين يومهن في النظر إلى أنفسهن؟؟؟
+Oh well, you can have this, as a thanks.	حسناً، يمكنك أخذ هذا، شكراً لك.
+...*Go away quick if you don't want to end up in a cell.	...*اذهب بسرعة إن لم ترد أن تنتهي في زنزانة.
+You traded the mirror for a spoon!	لقد بدّلت المرآة بملعقة!
+You are in a high safety zone, I will ask you to leave.	أنت في منطقة أمان عالية، سأطلب منك المغادرة.
+You found an extremly tough tunic!!!*Your defense raises by one point!	وجدت سترة صلبة للغاية!!!*دفاعك يزداد نقطة واحدة!
+Happy to see you at last Link!	سعيدة برؤيتك أخيراً يا Link!
+You're telling that this bow is for me and able to defeat Ganon?*Cool!	تقول إن هذا القوس لي وقادر على هزيمة Ganon؟*رائع!
+You gave the Bow of Wisdom to the Princess.	لقد أعطيت قوس الحكمة للأميرة.
+Don't worry about me, I'll be able to make my own way now.	لا تقلق عليّ، سأشق طريقي بنفسي الآن.
+We have to breast Ganon, you go first, I'll meet you there.*I have to put my make-up on first.	علينا مواجهة Ganon، اذهب أنت أولاً، سألحق بك.*يجب أن أضع مكياجي أولاً.
+!!! *Ganon regained his human form! *He is not a demon anymore, he is not able to come back from the dead world, we won!	!!! *Ganon استعاد هيئته البشرية! *لم يعد شيطاناً، ولا يستطيع العودة من عالم الموتى، لقد انتصرنا!
+???	???
+Here you are at last Link. *This time victory will be mine, I perfected my techniques especially to beat you.	ها أنت وصلت أخيراً يا Link. *هذه المرة سيكون النصر لي، أتقنت تقنياتي خصيصاً لأهزمك.
+Once again we face each other Link. *I feel like I get out of a long nightmare...	نلتقي وجهاً لوجه مرة أخرى يا Link. *أشعر أنني خرجت من كابوس طويل.
+Agahnim was wrong, the Triforce should have never been found.	Agahnim كان مخطئاً، ما كان يجب أن يُعثر على Triforce أبداً.
+Listen to me carefully Link, a long long time ago now, Agahnim disappeared after he left the order of the wisemen.	اسمعني جيداً يا Link، قبل زمن بعيد جداً اختفى Agahnim بعد مغادرته أمر الحكماء.
+The day he came back, he was gifted with very dark power. As a wiseman, he would never have been able to shoot fire ball, his speciality was rabbits...	في اليوم الذي عاد فيه، كان يملك قوة مظلمة جداً. كحكيم، ما كان ليستطيع إطلاق كرات نار، فتخصصه كان الأرانب...
+I owed too much to Agahnim to put up to him, but I made inquiry while we were looking for the crystals.	كنت مديناً لـ Agahnim بالكثير فلم أستطع مواجهته، لكنني أجريت تحقيقاً بينما كنا نبحث عن البلورات.
+It seems like he got his powers from an entity far more dangerous and powerful than I never could be	يبدو أنه حصل على قواه من كيان أخطر وأقوى بكثير مما قد أكونه أنا
+There are still in Hyrule places you didn't explored and enemies you didn't fight. Youre quest is not finished yet...	ما زالت في Hyrule أماكن لم تستكشفها وأعداء لم تقاتلهم. مهمتك لم تنتهِ بعد...
+You want to know why i'm telling you all of that? *I guess I ain't gonna get out of it that easily, after what I've done...	تريد أن تعرف لماذا أخبرك بكل هذا؟ *أظنني لن أنجو بهذه السهولة بعد ما فعلته...
+If I fail today, someone will have to avenge Aghanim instead of me. *But...	إن فشلت اليوم، فسيتعين على أحدهم الانتقام لـ Aghanim بدلاً مني. *لكن...
+... will you be able to?	... هل ستتمكن من ذلك؟
+You have found the Triforce!!!	لقد وجدت Triforce!!!
+That's how Ganondorf was defeated forever. The Triforce was once again get back and kept safe in the castle. **However, concerned by Ganondorf's last words, Link spent the rest of his life watching over Hyrule. ***End of the First Quest.	هكذا هُزم Ganondorf إلى الأبد. استُعيدت Triforce وحُفظت في القلعة بأمان. **لكن، قلقاً من كلمات Ganondorf الأخيرة، قضى Link بقية حياته يحرس Hyrule. ***نهاية المهمة الأولى.
+Ganon has recovered a human form... *is he still our enemy?	Ganon استعاد هيئة بشرية... *هل ما زال عدونا؟
+Ready for a last duel?	مستعد لمبارزة أخيرة؟
+Welcome to the Casino !	أهلاً بك في الكازينو!
+Welcome dear guest, the entry fee is # Golden Ganon, are you okay with that?*              YES ?            no  	أهلاً بالضيف العزيز، رسوم الدخول # Ganon ذهبي، هل توافق؟*~> نعم        لا
+Welcome dear guest, the entry fee is # Golden Ganon, are you okay with that?*              yes              NO ?	أهلاً بالضيف العزيز، رسوم الدخول # Ganon ذهبي، هل توافق؟*~نعم        > لا
+Too bad.	يا للأسف.
+Welcome in the Casino!	أهلاً بك في الكازينو!
+Be back when you have money my friend.	عد حين يكون معك مال يا صديقي.
+We are closed for now, come back later.	نحن مغلقون الآن، عد لاحقاً.
+Welcome in the family Casino, do you want me to explain you the game rules for # Golden Ganon?*              YES ?            no  	أهلاً بك في كازينو العائلة، هل تريدني أن أشرح لك قواعد اللعبة مقابل # Ganon ذهبي؟*~> نعم        لا
+Welcome in the family Casino, do you want me to explain you the game rules for # Golden Ganon?*              yes              NO ?	أهلاً بك في كازينو العائلة، هل تريدني أن أشرح لك قواعد اللعبة مقابل # Ganon ذهبي؟*~نعم        > لا
+In this casino, enemies won't take you energy but money. Each attack makes you lose a little more life than the last one.	في هذا الكازينو، لن يأخذ الأعداء طاقتك بل مالك. كل هجوم يجعلك تخسر أكثر قليلاً من سابقه.
+You don't have a rupee left, you're expeled. We're not interested by broke clients.	لم يبقَ معك روبية واحدة، أنت مطرود. لا نريد زبائن مفلسين.
+However, if you win the various games in the casino, you will win marvelous prices.	لكن إن فزت بالألعاب المختلفة في الكازينو، ستربح جوائز رائعة.
+Strike the enemies to stop them on a mark. Get the # different marks and you'll win the price.	اضرب الأعداء لإيقافهم على علامة. اجمع # علامات مختلفة وستربح الجائزة.
+Do you want to try for # Golden Ganon?**              YES ?            no  	هل تريد المحاولة مقابل # Ganon ذهبي؟**~> نعم        لا
+Do you want to try for # Golden Ganon?**              yes              NO ?	هل تريد المحاولة مقابل # Ganon ذهبي؟**~نعم        > لا
+You already won this game.	لقد فزت بهذه اللعبة بالفعل.
+Congratulation!*Here is your price:	تهانينا!*إليك جائزتك:
+You will probably be more lucky next time.	ستكون أوفر حظاً في المرة القادمة على الأرجح.
+Strike the enmies to stop them on a figure. Get a #, a # and a # and you'll get the price.	اضرب الأعداء لإيقافهم على رقم. احصل على #، و#، و# وستنال الجائزة.
+Talk to me if you fail, you'll just start again with the right numbers you've already found.	تحدّث إليّ إن فشلت، ستبدأ من جديد بالأرقام الصحيحة التي وجدتها بالفعل.
+Do you want to complete for # Golden Ganon?**              YES ?            no  	هل تريد المشاركة مقابل # Ganon ذهبي؟**~> نعم        لا
+Do you want to complete for # Golden Ganon?**              yes              NO ?	هل تريد المشاركة مقابل # Ganon ذهبي؟**~نعم        > لا
+This is the Casino Great Race's starting line, you've got # seconds to reach the finishing line.	هذا خط بداية السباق الكبير للكازينو، لديك # ثانية للوصول إلى خط النهاية.
+You're losing time there, you know?	أنت تضيّع الوقت هناك، تعرف؟
+This is the Casino Great Race's finishing line. Go to the starting line if you want to break the record.	هذا خط نهاية السباق الكبير للكازينو. اذهب إلى خط البداية إن أردت تحطيم الرقم القياسي.
+Strike the enemies to stop them on a figure and get more than I do with one die less.	اضرب الأعداء لإيقافهم على رقم واحصل على أكثر مما أحصل عليه أنا بنرد أقل.
+Chose a figure, eather #, or #. I will throw # dices, if your figure is in, you win, if not, you pay # time the difference with the closest dice.	اختر رقماً، إما # أو #. سأرمي # نرد، إن كان رقمك بينها تفوز، وإلا تدفع # أضعاف الفرق مع أقرب نرد.
+Do you want to try?**              YES ?            no  	هل تريد المحاولة؟**~> نعم        لا
+Do you want to try?**              yes              NO ?	هل تريد المحاولة؟**~نعم        > لا
+Which figure do you chose?**              ONE  ?            six  	أي رقم تختار؟**~> واحد   ستة
+Which figure do you chose?**              one               SIX ?	أي رقم تختار؟**~   واحد   > ستة
+Strike the enemy to stop them on a figure that will be handed over to a block on the right. The push the blocks so that they arrive at # onto the flagstones.	اضرب العدو لإيقافه على رقم سيُسلَّم إلى مكعب على اليمين. ثم ادفع المكعبات لتصل إلى # على البلاطات.
+I sell you a key for a price equal to the sum of your four dices times the amount of mine.	أبيعك مفتاحاً بسعر يساوي مجموع أربعة نرد خاصتك مضروباً في عدد نردي.
+I sell you a key for # Golden Ganon, are you okay with that?*              YES ?            no  	أبيعك مفتاحاً مقابل # Ganon ذهبي، هل توافق؟*~> نعم        لا
+I sell you a key for # Golden Ganon, are you okay with that?*              yes              NO ?	أبيعك مفتاحاً مقابل # Ganon ذهبي، هل توافق؟*~نعم        > لا
+The Chest room is at the end of the corridor on the left. Only the best customers may hope to reach it.	غرفة الصناديق في نهاية الممر على اليسار. أفضل الزبائن فقط يمكنهم أن يأملوا في الوصول إليها.
+Did you open the chest?*Then now you should try the Special Room.	هل فتحت الصندوق؟*الآن عليك تجربة الغرفة الخاصة.
+People like you have got nothing to do in a casino...*We are broke...	أمثالك ليس لهم شأن في كازينو...*نحن مفلسون...
+Welcome to the Casino Great Quiz!	أهلاً بك في المسابقة الكبرى للكازينو!
+Here I'm the one asking questions, and bad answers are expensive.	هنا أنا من يطرح الأسئلة، والإجابات الخاطئة مكلفة.
+I don't ask you if you want to play, I'm a boss after all.*So let's get it started...	لن أسألك إن كنت تريد اللعب، فأنا رئيس بعد كل شيء.*لنبدأ إذن...
+Next question...	السؤال التالي...
+This casino houses a total of # different games without this quiz, right?*              RIGHT ?          wrong  	يضم هذا الكازينو # ألعاب مختلفة دون هذه المسابقة، أليس كذلك؟*~> صحيح        خطأ
+This casino houses a total of # different games without this quiz, right?*              right            WRONG ?	يضم هذا الكازينو # ألعاب مختلفة دون هذه المسابقة، أليس كذلك؟*~صحيح        > خطأ
+Correct! There are # games, # for the map, # for the compass and # for the keys.	صحيح! هناك # ألعاب، # للخريطة، # للبوصلة و# للمفاتيح.
+No! There are # games, # for the map, # for the compass and # for the keys.	خطأ! هناك # ألعاب، # للخريطة، # للبوصلة و# للمفاتيح.
+The guy in the cofee house never drinks more than # cofeecups a day, right?*             RIGHT ?          wrong  	الرجل في المقهى لا يشرب أبداً أكثر من # أكواب قهوة في اليوم، أليس كذلك؟*~> صحيح        خطأ
+The guy in the cofee house never drinks more than # cofeecups a day, right?*             right            WRONG ?	الرجل في المقهى لا يشرب أبداً أكثر من # أكواب قهوة في اليوم، أليس كذلك؟*~صحيح        > خطأ
+Correct! He can go up to # cups!	صحيح! يمكنه الوصول إلى # أكواب!
+No! He can go up to # cups!	خطأ! يمكنه الوصول إلى # أكواب!
+This game contains a total of # power gems, right?*             RIGHT ?          wrong  	تحتوي هذه اللعبة على # جواهر قوة في المجموع، أليس كذلك؟*~> صحيح        خطأ
+This game contains a total of # power gems, right?*             right            WRONG ?	تحتوي هذه اللعبة على # جواهر قوة في المجموع، أليس كذلك؟*~صحيح        > خطأ
+Correct! There are #.	صحيح! هناك #.
+No! There are #.	خطأ! هناك #.
+There are only # houses left in the middle village, is that so?*             RIGHT ?          wrong  	لم يتبقَّ سوى # بيوت في القرية الوسطى، أليس كذلك؟*~> صحيح        خطأ
+There are only # houses left in the middle village, is that so?*             right            WRONG ?	لم يتبقَّ سوى # بيوت في القرية الوسطى، أليس كذلك؟*~صحيح        > خطأ
+Correct! The # others are destroyed.	صحيح! الـ # الأخرى مدمرة.
+No! There are # houses, # of them are destroyed, so only # are left.	خطأ! هناك # بيوت، # منها مدمرة، فلم يبقَ سوى #.
+You died # times, am I right?**             RIGHT ?          wrong  	متّ # مرات، أليس كذلك؟**~> صحيح        خطأ
+You died # times, am I right?**             right            WRONG ?	متّ # مرات، أليس كذلك؟**~صحيح        > خطأ
+Correct! You died # times.	صحيح! متّ # مرات.
+No! You died # times.	خطأ! متّ # مرات.
+# bad answers are enough to make lose any player, right?*             RIGHT ?          wrong  	# إجابات خاطئة تكفي لجعل أي لاعب يخسر، أليس كذلك؟*~> صحيح        خطأ
+# bad answers are enough to make lose any player, right?*             right            WRONG ?	# إجابات خاطئة تكفي لجعل أي لاعب يخسر، أليس كذلك؟*~صحيح        > خطأ
+Correct! # bad answer make lose minimum # Golden Ganon out of # transportable.	صحيح! # إجابة خاطئة تُخسرك # Ganon ذهبي على الأقل من أصل # قابلة للحمل.
+No! # bad answer make lose minimum # Golden Ganon out of # transportable.	خطأ! # إجابة خاطئة تُخسرك # Ganon ذهبي على الأقل من أصل # قابلة للحمل.
+I'm the coolest boss in the game, right?**             RIGHT ?          wrong  	أنا أروع زعيم في اللعبة، أليس كذلك؟**~> صحيح        خطأ
+I'm the coolest boss in the game, right?**             right            WRONG ?	أنا أروع زعيم في اللعبة، أليس كذلك؟**~صحيح        > خطأ
+Ha! Ha! We agree.	ها! ها! نحن متفقان.
+... *This one is wrong, on principle...	... *هذه الإجابة خاطئة، من حيث المبدأ...
+Only # dungeons in the past are necessary to finish the game, right? *             RIGHT ?          wrong  	# زنزانات فقط في الماضي ضرورية لإنهاء اللعبة، أليس كذلك؟*~> صحيح        خطأ
+Only # dungeons in the past are necessary to finish the game, right? *             right            WRONG ?	# زنزانات فقط في الماضي ضرورية لإنهاء اللعبة، أليس كذلك؟*~صحيح        > خطأ
+Correct! Temple of the air, temple of fire and the Goddesses Temple.	صحيح! معبد الهواء ومعبد النار ومعبد الإلهات.
+No! There are # indeed, the temple of the air, temple of fire and the Goddesses Temple.	خطأ! هناك # بالفعل، معبد الهواء ومعبد النار ومعبد الإلهات.
+More than # Golden Ganon are necessary to get all of the fat fairy's prices, right?*            RIGHT ?          wrong  	أكثر من # Ganon ذهبي ضرورية للحصول على كل جوائز الجنية السمينة، أليس كذلك؟*~> صحيح        خطأ
+More than # Golden Ganon are necessary to get all of the fat fairy's prices, right?*            right            WRONG ?	أكثر من # Ganon ذهبي ضرورية للحصول على كل جوائز الجنية السمينة، أليس كذلك؟*~صحيح        > خطأ
+Correct! # are enough.	صحيح! # تكفي.
+No! # are enough.	خطأ! # تكفي.
+In Zelda's time, the palace had # pillars, right?*             RIGHT ?          wrong  	في زمن Zelda كان للقصر # أعمدة، أليس كذلك؟*~> صحيح        خطأ
+In Zelda's time, the palace had # pillars, right?*             right            WRONG ?	في زمن Zelda كان للقصر # أعمدة، أليس كذلك؟*~صحيح        > خطأ
+Correct! There were # indeed.	صحيح! كان هناك # بالفعل.
+No! There were actually #.	خطأ! كان هناك فعلياً #.
+You already answered # of my questions, is that so?*             RIGHT ?          wrong  	لقد أجبت عن # من أسئلتي بالفعل، أليس كذلك؟*~> صحيح        خطأ
+You already answered # of my questions, is that so?*             right            WRONG ?	لقد أجبت عن # من أسئلتي بالفعل، أليس كذلك؟*~صحيح        > خطأ
+Correct! But now you did.	صحيح! لكنك الآن أجبت.
+No! But now you did.	خطأ! لكنك الآن أجبت.
+You can find a maximum of # pieces of heart in this game, right?*             RIGHT ?          wrong  	يمكنك العثور على # قطع قلب كحد أقصى في هذه اللعبة، أليس كذلك؟*~> صحيح        خطأ
+You can find a maximum of # pieces of heart in this game, right?*             right            WRONG?	يمكنك العثور على # قطع قلب كحد أقصى في هذه اللعبة، أليس كذلك؟*~   صحيح   > خطأ
+Correct! There are # in all.	صحيح! هناك # في المجموع.
+No! There are # in all.	خطأ! هناك # في المجموع.
+A blue potion costs the equivalent of # Rupees plus # Golden Ganon plus # Gold Coins, right?*             RIGHT ?          wrong  	الجرعة الزرقاء تساوي # روبية زائد # Ganon ذهبي زائد # عملة ذهبية، أليس كذلك؟*~> صحيح        خطأ
+A blue potion costs the equivalent of # Rupees plus # Golden Ganon plus # Gold Coins, right?*             right            WRONG ?	الجرعة الزرقاء تساوي # روبية زائد # Ganon ذهبي زائد # عملة ذهبية، أليس كذلك؟*~صحيح        > خطأ
+Correct! That is # Rupees.	صحيح! هذا يساوي # روبية.
+No! This equals # Rupees, so the price of a blue potion.	خطأ! هذا يساوي # روبية، وهو سعر الجرعة الزرقاء.
+In the mine, the trolley's track could change with # levers, right?*             RIGHT ?          wrong  	في المنجم، يمكن لمسار العربة أن يتغير بـ # رافعات، أليس كذلك؟*~> صحيح        خطأ
+In the mine, the trolley's track could change with # levers, right?*             right            WRONG ?	في المنجم، يمكن لمسار العربة أن يتغير بـ # رافعات، أليس كذلك؟*~صحيح        > خطأ
+Correct! There were # only.	صحيح! كان هناك # فقط.
+No! There were # only.	خطأ! كان هناك # فقط.
+You had to find # different kinds of fish to win the angling contest, right?*             RIGHT ?          wrong  	كان عليك إيجاد # أنواع مختلفة من الأسماك للفوز بمسابقة الصيد، أليس كذلك؟*~> صحيح        خطأ
+You had to find # different kinds of fish to win the angling contest, right?*             right            WRONG ?	كان عليك إيجاد # أنواع مختلفة من الأسماك للفوز بمسابقة الصيد، أليس كذلك؟*~صحيح        > خطأ
+Correct! You needed #.	صحيح! كنت تحتاج #.
+No! You needed #.	خطأ! كنت تحتاج #.
+Only the Master Sword is able to throw back the projectiles, right?*             RIGHT ?          wrong  	السيف الرئيسي وحده قادر على رد المقذوفات، أليس كذلك؟*~> صحيح        خطأ
+Only the Master Sword is able to throw back the projectiles, right?*             right            WRONG ?	السيف الرئيسي وحده قادر على رد المقذوفات، أليس كذلك؟*~صحيح        > خطأ
+Correct! Your current sword can do that too.	صحيح! سيفك الحالي يستطيع ذلك أيضاً.
+No! Your current sword can do that too.	خطأ! سيفك الحالي يستطيع ذلك أيضاً.
+Zelda is taller than you, true?**             RIGHT ?          wrong  	Zelda أطول منك، صحيح؟**~> صحيح        خطأ
+Zelda is taller than you, true?**             right            WRONG ?	Zelda أطول منك، صحيح؟**~صحيح        > خطأ
+Correct! You are a pixel more.	صحيح! أنت أطول بنقطة بكسل واحدة.
+No! You are a pixel more.	خطأ! أنت أطول بنقطة بكسل واحدة.
+The dungeon # has # floors, right?**             RIGHT ?          wrong  	الزنزانة # فيها # طوابق، أليس كذلك؟**~> صحيح        خطأ
+The dungeon # has # floors, right?**             right            WRONG ?	الزنزانة # فيها # طوابق، أليس كذلك؟**~صحيح        > خطأ
+Correct! And one only for the boss.	صحيح! وطابق واحد فقط للزعيم.
+No! # floors plus # for the boss, so #.	خطأ! # طوابق زائد # للزعيم، أي #.
+Link's demonic incarnation is a pink bunny, right?*             RIGHT ?          wrong  	تجسيد Link الشيطاني هو أرنب وردي، أليس كذلك؟*~> صحيح        خطأ
+Link's demonic incarnation is a pink bunny, right?*             right            WRONG ?	تجسيد Link الشيطاني هو أرنب وردي، أليس كذلك؟*~صحيح        > خطأ
+Correct! It's Oni Link.	صحيح! إنه Oni Link.
+No! It's Oni Link.	خطأ! إنه Oni Link.
+Tingle should never had existed, right?**             RIGHT ?          wrong  	ما كان يجب أن يوجد Tingle أبداً، أليس كذلك؟**~> صحيح        خطأ
+Tingle should never had existed, right?**             right            WRONG ?	ما كان يجب أن يوجد Tingle أبداً، أليس كذلك؟**~صحيح        > خطأ
+Er... we're wandering from the point there, but I'll say it's okay.	آ... نحن نحيد عن الموضوع هنا، لكن سأقول إنها صحيحة.
+... *To me, he shouldn't have.	... *بالنسبة لي، ما كان يجب أن يوجد.
+You want to give me Golden Ganon, right?**             RIGHT ?          wrong  	تريد أن تعطيني Ganon ذهبي، أليس كذلك؟**~> صحيح        خطأ
+You want to give me Golden Ganon, right?**             right            WRONG ?	تريد أن تعطيني Ganon ذهبي، أليس كذلك؟**~صحيح        > خطأ
+Correct! Alas...	صحيح! للأسف...
+Thanks!	شكراً!
+Snakes' bites leave you half a heart no matter your life and defense, right?*             RIGHT ?          wrong  	لدغات الثعابين تترك لك نصف قلب مهما كانت حياتك ودفاعك، أليس كذلك؟*~> صحيح        خطأ
+Snakes' bites leave you half a heart no matter your life and defense, right?*             right            WRONG ?	لدغات الثعابين تترك لك نصف قلب مهما كانت حياتك ودفاعك، أليس كذلك؟*~صحيح        > خطأ
+Correct! If you had only half a heart left, the bite leaves you nothing.	صحيح! إن لم يبقَ لك سوى نصف قلب، فاللدغة لا تترك لك شيئاً.
+No! If you had only half a heart left, the bite leaves you nothing.	خطأ! إن لم يبقَ لك سوى نصف قلب، فاللدغة لا تترك لك شيئاً.
+Link's property has # grass tuft, right?**             RIGHT ?          wrong  	في عقار Link # خصلة عشب، أليس كذلك؟**~> صحيح        خطأ
+Link's property has # grass tuft, right?**             right            WRONG ?	في عقار Link # خصلة عشب، أليس كذلك؟**~صحيح        > خطأ
+Correct! Happy to see I'm not the only who have counted them!	صحيح! سعيد برؤية أنني لست الوحيد الذي عدّها!
+Non! Do you realize I know your property better than you do???	خطأ! هل تدرك أنني أعرف عقارك أفضل منك؟؟؟
+# to the power of # is smaller than the cube root of #, is that so?*             RIGHT ?          wrong  	# أس # أصغر من الجذر التكعيبي لـ #، أليس كذلك؟*~> صحيح        خطأ
+# to the power of # is smaller than the cube root of #, is that so?*             right            WRONG ?	# أس # أصغر من الجذر التكعيبي لـ #، أليس كذلك؟*~صحيح        > خطأ
+Correct! Well, I think.	صحيح! حسناً، أظن ذلك.
+No! I think it's the other way around.	خطأ! أظنها العكس.
+It is possible to finish the game moving only in moonwalk, right?*             RIGHT ?          wrong  	يمكن إنهاء اللعبة بالمشي إلى الخلف فقط، أليس كذلك؟*~> صحيح        خطأ
+It is possible to finish the game moving only in moonwalk, right?*             right            WRONG ?	يمكن إنهاء اللعبة بالمشي إلى الخلف فقط، أليس كذلك؟*~صحيح        > خطأ
+Correct! But you can try if you want.	صحيح! لكن يمكنك التجربة إن أردت.
+No! Well, you shall try...	خطأ! حسناً، عليك أن تجرب...
+It's in the past when you can win the most money by killing an enemy, right?*             RIGHT ?          wrong  	في الماضي يمكنك ربح أكبر قدر من المال بقتل عدو، أليس كذلك؟*~> صحيح        خطأ
+It's in the past when you can win the most money by killing an enemy, right*             right            WRONG ?	في الماضي يمكنك ربح أكبر قدر من المال بقتل عدو، أليس كذلك*~صحيح        > خطأ
+Correct! It's in the present, with red Rupees.	صحيح! إنه في الحاضر، مع الروبيات الحمراء.
+No! It's in the present, with red Rupees.	خطأ! إنه في الحاضر، مع الروبيات الحمراء.
+Your sword can defeat any opponent, exept a boss, in less that # blows, right?*             RIGHT ?          wrong  	سيفك يستطيع هزيمة أي خصم، عدا الزعيم، في أقل من # ضربات، أليس كذلك؟*~> صحيح        خطأ
+Your sword can defeat any opponent, exept a boss, in less that # blows, right?*             right            WRONG ?	سيفك يستطيع هزيمة أي خصم، عدا الزعيم، في أقل من # ضربات، أليس كذلك؟*~صحيح        > خطأ
+Correct! There are enemies that can't be killed with the sword.	صحيح! هناك أعداء لا يمكن قتلهم بالسيف.
+No! There are enemies that can't be killed with the sword.	خطأ! هناك أعداء لا يمكن قتلهم بالسيف.
+The puzzle in the desert had # stones, didn't it?*             RIGHT ?          wrong  	لغز الصحراء كان فيه # أحجار، أليس كذلك؟*~> صحيح        خطأ
+The puzzle in the desert had # stones, didn't it?*             right           WRONG ?	لغز الصحراء كان فيه # أحجار، أليس كذلك؟*~صحيح        > خطأ
+Correct! And I never could find the order...	صحيح! ولم أستطع قط إيجاد الترتيب...
+No! You cheated to solve it, I'm sure...	خطأ! لقد غششت لحله، أنا متأكد...
+You played more than # hours, right?**             RIGHT ?          wrong  	لعبت أكثر من # ساعات، أليس كذلك؟**~> صحيح        خطأ
+You played more than # hours, right?**             right            WRONG ?	لعبت أكثر من # ساعات، أليس كذلك؟**~صحيح        > خطأ
+Correct! It goes by fast, doesn't it?	صحيح! الوقت يمر بسرعة، أليس كذلك؟
+No! It goes by fast, doesn't it?	خطأ! الوقت يمر بسرعة، أليس كذلك؟
+The hens in the past are more patient than the ones in the present, right?*             RIGHT ?          wrong  	الدجاجات في الماضي أكثر صبراً من تلك في الحاضر، أليس كذلك؟*~> صحيح        خطأ
+The hens in the past are more patient than the ones in the present, right?*             right            WRONG ?	الدجاجات في الماضي أكثر صبراً من تلك في الحاضر، أليس كذلك؟*~صحيح        > خطأ
+Correct! You know your stuff...	صحيح! أنت تعرف أمورك...
+No! You'll just have to check...	خطأ! عليك فقط أن تتحقق...
+It was possible to catch # different fishes in the Lake Hylia, right?*             RIGHT ?          wrong  	كان بالإمكان اصطياد # أسماك مختلفة في بحيرة Hylia، أليس كذلك؟*~> صحيح        خطأ
+It was possible to catch # different fishes in the Lake Hylia, right?*             right            WRONG ?	كان بالإمكان اصطياد # أسماك مختلفة في بحيرة Hylia، أليس كذلك؟*~صحيح        > خطأ
+Correct! There were # different species.	صحيح! كان هناك # أنواع مختلفة.
+No! There were # different species, so it was possible to find #.	خطأ! كان هناك # أنواع مختلفة، فكان بالإمكان إيجاد #.
+Santa Claus exists, is that true?**             RIGHT ?          wrong  	سانتا كلوز موجود، هل هذا صحيح؟**~> صحيح        خطأ
+Santa Claus exists, is that true?**             right            WRONG ?	سانتا كلوز موجود، هل هذا صحيح؟**~صحيح        > خطأ
+Correct! And you met him once.	صحيح! وقد قابلته مرة.
+No! You met him once.	خطأ! لقد قابلته مرة.
+In the past, the mountains had a total of # stones, right?*             RIGHT ?          wrong  	في الماضي كان في الجبال # أحجار في المجموع، أليس كذلك؟*~> صحيح        خطأ
+In the past, the mountains had a total of # stones, right?*             right            WRONG ?	في الماضي كان في الجبال # أحجار في المجموع، أليس كذلك؟*~صحيح        > خطأ
+Correct! There were # only, obviously.	صحيح! كان هناك # فقط، بالطبع.
+No! There were # only, obviously.	خطأ! كان هناك # فقط، بالطبع.
+There is a total of # carpets in this Casino, right? *             RIGHT ?          wrong  	يوجد # سجاجيد في هذا الكازينو في المجموع، أليس كذلك؟*~> صحيح        خطأ
+There is a total of # carpets in this Casino, right? *             right            WRONG ?	يوجد # سجاجيد في هذا الكازينو في المجموع، أليس كذلك؟*~صحيح        > خطأ
+Power gems can be swaped for # different type of items, right?*             RIGHT ?          wrong  	يمكن مبادلة جواهر القوة بـ # أنواع مختلفة من الأغراض، أليس كذلك؟*~> صحيح        خطأ
+Power gems can be swaped for # different type of items, right?*             right            WRONG ?	يمكن مبادلة جواهر القوة بـ # أنواع مختلفة من الأغراض، أليس كذلك؟*~صحيح        > خطأ
+Correct! I see you did not forget the frosty rock.	صحيح! أرى أنك لم تنسَ الصخرة الجليدية.
+No! You probably forgot the frosty rock.	خطأ! على الأرجح نسيت الصخرة الجليدية.
+The green tunic gives you but one point of defense, right?*             RIGHT ?          wrong  	السترة الخضراء تمنحك نقطة دفاع واحدة فقط، أليس كذلك؟*~> صحيح        خطأ
+The green tunic gives you but one point of defense, right?*             right            WRONG ?	السترة الخضراء تمنحك نقطة دفاع واحدة فقط، أليس كذلك؟*~صحيح        > خطأ
+Correct! The green tunic is your first one and gives no point of defense.	صحيح! السترة الخضراء هي الأولى لديك ولا تمنح أي نقطة دفاع.
+No! The green tunic is your first one and gives no point of defense.	خطأ! السترة الخضراء هي الأولى لديك ولا تمنح أي نقطة دفاع.
+There were # mirrors in Zelda's bedroom, right?*             RIGHT ?          wrong  	كان في غرفة نوم Zelda # مرايا، أليس كذلك؟*~> صحيح        خطأ
+There were # mirrors in Zelda's bedroom, right?*             right            WRONG ?	كان في غرفة نوم Zelda # مرايا، أليس كذلك؟*~صحيح        > خطأ
+Correct! You gave her the fifth one actually.	صحيح! أعطيتها الخامسة في الواقع.
+No! In fact you gave her the fifth one.	خطأ! في الواقع أعطيتها الخامسة.
+The Pyramid in the past had # rooms, right?**             RIGHT ?          wrong  	كان للهرم في الماضي # غرف، أليس كذلك؟**~> صحيح        خطأ
+The Pyramid in the past had # rooms, right?**             right            WRONG ?	كان للهرم في الماضي # غرف، أليس كذلك؟**~صحيح        > خطأ
+Correct! # only.	صحيح! # فقط.
+No! # only.	خطأ! # فقط.
+The fire arrows are strongest than the ice ones, right?*             RIGHT ?          wrong  	السهام النارية أقوى من الجليدية، أليس كذلك؟*~> صحيح        خطأ
+The fire arrows are strongest than the ice ones, right?*             right            WRONG ?	السهام النارية أقوى من الجليدية، أليس كذلك؟*~صحيح        > خطأ
+Correct! The fire arrows have a strength of #, the ice ones have #.	صحيح! قوة السهام النارية # وقوة الجليدية #.
+No! The fire arrows have a strength of #, the ice ones have #.	خطأ! قوة السهام النارية # وقوة الجليدية #.
+Bombs cause as many damage as hammer blows, right?*             RIGHT ?          wrong  	القنابل تسبب ضرراً بقدر ضربات المطرقة، أليس كذلك؟*~> صحيح        خطأ
+Bombs cause as many damage as hammer blows, right?*             right            WRONG ?	القنابل تسبب ضرراً بقدر ضربات المطرقة، أليس كذلك؟*~صحيح        > خطأ
+Correct! Bombs have a strength of #, the hammer of #.	صحيح! قوة القنابل # وقوة المطرقة #.
+No! Bombs have a strength of #, the hammer of #.	خطأ! قوة القنابل # وقوة المطرقة #.
+What??? You defeated me???**             RIGHT ?          right  	ماذا؟؟؟ هزمتني؟؟؟**~> صحيح   صحيح
+What??? You defeated me???**             right            RIGHT ?	ماذا؟؟؟ هزمتني؟؟؟**~   صحيح   > صحيح
+You have found the Shield of the Goddesses!!!*Now your life comes back constantly!!!	وجدت درع الإلهات!!!*الآن تعود حياتك باستمرار!!!
+On this stone is written the story of Hyrule in ancient Hylian:	على هذا الحجر مكتوبة قصة Hyrule بلغة Hylian القديمة:
+After the Goddesses Din, Nayru and Farore created Hyrule, an evil entity with an unequaled power came to occupy this land.	بعد أن خلقت الإلهات Din وNayru وFarore أرض Hyrule، جاء كيان شرير بقوة لا نظير لها واحتل هذه الأرض.
+Despite of their great powers, the Goddesses had to accept that they could never destroy this creature.	رغم قواهن العظيمة، اضطرت الإلهات إلى قبول أنهن لن يتمكنّ أبداً من تدمير هذا المخلوق.
+...*The continuation of the story is not written here. Maybe on another stone?	...*تتمة القصة غير مكتوبة هنا. ربما على حجر آخر؟
+You have found the Tunic of the Goddesses!!!*Now your magic comes back constantly!!!	وجدت سترة الإلهات!!!*الآن يعود سحرك باستمرار!!!
+Din, Nayru and Farore could not resolve to do nothing, and they challenged the evil entity.	لم تستطع Din وNayru وFarore ألا تفعلن شيئاً، فتحدّين الكيان الشرير.
+After a long and hopeless fight, they had to find a compromise and they managed to scatter the entity's power.	بعد قتال طويل ميؤوس منه، اضطررن إلى إيجاد حل وسط ونجحن في تشتيت قوة الكيان.
+However, in order to do so, they had to create devilish creatures holding fragments of the entity's power.	لكنهن اضطررن لذلك إلى خلق مخلوقات شيطانية تحمل أجزاء من قوة الكيان.
+What was left of the evil entity is locked in a human form, and shall not be set free as long as all the devilish creatures are not defeated.	ما تبقى من الكيان الشرير سُجن في هيئة بشرية، ولن يُحرَّر ما دامت كل المخلوقات الشيطانية لم تُهزم.
+Welcome among us, do you want me to explain you how does this play work?*              YES ?            no  	أهلاً بك بيننا، هل تريدني أن أشرح لك كيف تعمل هذه المسرحية؟*~> نعم        لا
+Welcome among us, do you want me to explain you how does this play work?*              yes              NO ?	أهلاً بك بيننا، هل تريدني أن أشرح لك كيف تعمل هذه المسرحية؟*~نعم        > لا
+Enemies in this dungeon are very particular, each of their attack will make you lose twice more than the previous blow.	الأعداء في هذه الزنزانة خاصون جداً، كل هجوم منهم يجعلك تخسر ضعف ما خسرته في الضربة السابقة.
+Be extremly carefull, # blows will be enough to kill you.	كن حذراً للغاية، # ضربات تكفي لقتلك.
+Plus, the number of enemy you kill, as for the number of type of enemy, are counted. A certain amount is needed to open some doors.	إضافة إلى ذلك، يُحسب عدد الأعداء الذين تقتلهم وعدد أنواعهم. مقدار معين مطلوب لفتح بعض الأبواب.
+Good luck Link, whatever happens everything end here.	حظاً سعيداً يا Link، مهما حدث فكل شيء ينتهي هنا.
+Eliminateat least # enemies of # various types and I will open the door.	اقضِ على # أعداء على الأقل من # أنواع مختلفة وسأفتح الباب.
+Good luck Link.	حظاً سعيداً يا Link.
+You have defeated enough enemies, I shall open...	لقد هزمت ما يكفي من الأعداء، سأفتح...
+Eliminate at least # enemies of # various types and I will open the door.	اقضِ على # أعداء على الأقل من # أنواع مختلفة وسأفتح الباب.
+Eliminate at least # enemies de # various types and I will open the door.	اقضِ على # أعداء على الأقل من # أنواع مختلفة وسأفتح الباب.
+Eliminate at least # enemies of various # types and I will open the door.	اقضِ على # أعداء على الأقل من # أنواع مختلفة وسأفتح الباب.
+You have found the Mask of Oni Link !!! *Press L and R together to transform yourself and become incredibly powerful.	وجدت قناع Oni Link !!! *اضغط L وR معاً لتتحول وتصبح قوياً بشكل لا يُصدَّق.
+Congratulations Link! You've defeated every single type of enemy... It's incredible...	تهانينا Link! لقد هزمت كل أنواع الأعداء... هذا لا يُصدَّق...
+I owe you a lot, do you want to be paid now?	أدين لك بالكثير، هل تريد أن تقبض الآن؟
+I'm finally able to take back my original form, be ready to take a lot!*Farewell, Hero of Hyrule!	أستطيع أخيراً استعادة هيئتي الأصلية، استعد لتلقي الكثير!*وداعاً يا بطل Hyrule!
+Hurry Link! Use the Sword of the Godesses to finish him off definitely!	أسرع يا Link! استخدم سيف الإلهات لإنهائه نهائياً!
+Not on me, goofy...	ليس عليّ، أيها الأحمق...
+Congratulations Link, let's go home now.	تهانينا Link، لنعد إلى البيت الآن.
+Justice has been done. My Master is finally avenged.	تحققت العدالة. أخيراً ثُئر لمعلّمي.
+What the hell are you doing?	ماذا بحق السماء تفعل؟
+Let me explain you the reason of our presence in the entity with no name's dungeon.	دعني أشرح لك سبب وجودنا في زنزانة الكيان الذي لا اسم له.
+After your departure from the Castle that followed my victory upon Ganon, Ganondorf gave me back the Triforce and told me his story.	بعد مغادرتك القلعة إثر انتصاري على Ganon، أعاد لي Ganondorf Triforce وروى لي قصته.
+We quickly came to the conclusion that the man of the monster's encyclopedia was highly suspicious, so when we learned from a guard that you had gone to see him, we decided to come to your help.	خلصنا سريعاً إلى أن رجل موسوعة الوحوش مريب للغاية، فحين علمنا من حارس أنك ذهبت لرؤيته، قررنا القدوم لمساعدتك.
+As we thought, only the power of the # Weapons of the Goddesses unified and used by the # Chosen ones could destroyed this plague forever.	كما ظننا، فقط قوة الأسلحة الـ # للإلهات، متحدة ومستخدمة من المختارين الـ #، تستطيع تدمير هذا الوباء إلى الأبد.
+As for Ganondorf, he has nothing to see now with the monster we knew, there is no darkness in him anymore, and he is trustworthy.	أما Ganondorf، فلم يعد له علاقة بالوحش الذي عرفناه، لم يبقَ فيه أي ظلام، وهو جدير بالثقة.
+From now on Hyrule is in peace, for good. Monsters will never reappear again, Evil is definitely defeated.	من الآن Hyrule في سلام، إلى الأبد. الوحوش لن تعود أبداً، والشر هُزم نهائياً.
+So tell me Link, what are you gonna do of your days off?	إذن قل لي يا Link، ماذا ستفعل بأيام راحتك؟
+Hyrule was saved and every threat dispeled. After long adventures, the three heroes had accomplished their destiny. **The three Goddesses came back in Hyrule to congratulate them, and then left again, taking the Triforce with them. **The powerful Ganondorf became quickly the new chief of the guards and spent the rest of his days protecting the realm against enemies that never came.	أُنقذت Hyrule وزالت كل التهديدات. بعد مغامرات طويلة، أتمّ الأبطال الثلاثة قدرهم. **عادت الإلهات الثلاث إلى Hyrule لتهنئتهم، ثم غادرن مجدداً آخذات Triforce معهن. **سرعان ما أصبح Ganondorf القوي قائد الحراس الجديد وقضى بقية أيامه يحمي المملكة من أعداء لم يأتوا قط.
+Princess Zelda was celebrated accross the entire country and far more away as being the sovereign that had brought peace on the world. **Link prefered to fly away from celebrity, he disappeared, and no one ever saw him in Hyrule again.	احتُفي بالأميرة Zelda في البلاد كلها وما وراءها بوصفها الحاكمة التي جلبت السلام للعالم. **فضّل Link الفرار من الشهرة، فاختفى ولم يره أحد في Hyrule مرة أخرى.
+After the events that occured in Termina, Princess Zelda put an end to Link's exile, announcing to the people the victory of the hero on his evil alter-ego.	بعد الأحداث التي وقعت في Termina، أنهت الأميرة Zelda نفي Link، معلنة للشعب انتصار البطل على نسخته الشريرة.
+But the Hylian knight, unable to accept his status of hero, left to live as an ermit in a forest given to him by the princess.	لكن فارس Hylian، الذي لم يقبل مكانته كبطل، غادر ليعيش ناسكاً في غابة منحتها له الأميرة.
+The existence of Termina had to be kept secret, therefore the princess hid the events that took place there and let the people living in an illusory peace.	كان لا بد من إبقاء وجود Termina سراً، لذلك أخفت الأميرة ما جرى هناك وتركت الناس يعيشون في سلام وهمي.
+But both of them perfectly knew that, from the bottom of hell, Ganon the immortal drawed his power from his	لكنهما كانا يعلمان جيداً أنه من أعماق الجحيم، كان Ganon الخالد يستمد قوته من
+first wish to the Triforce, and rounded up his army with a view to invade Hyrule.	أمنيته الأولى لـ Triforce، وجمع جيشه تمهيداً لغزو Hyrule.
+Until the day when, after months spent watching out for an attack, an event came up and put an end to this endless waiting...	حتى جاء يوم، بعد أشهر من ترقب الهجوم، وقع حدث وضع حداً لهذا الانتظار الذي لا ينتهي...
+HELLOOO !!! *MY LORD LINK !!!	هااالووو !!! *سيدي LINK !!!
+HELP : Press SELECT to consult the help.	مساعدة: اضغط SELECT لعرض المساعدة.
+Come back when you'll have a wallet and we'll talk business.	عد حين يكون معك محفظة وسنتحدث في الأعمال.
+We heard sounds of battle, and nothing more...	سمعنا أصوات معركة، ولا شيء بعدها...
+What, by all heavens, can have happened?	ماذا بحق السماوات يمكن أن يكون قد حدث؟
+This door leads to a secret room. *Get the # ranks in the Records screen and come back after having get the second end to penetrate it.	هذا الباب يؤدي إلى غرفة سرية. *احصل على الرتب الـ # في شاشة السجلات وعد بعد أن تحصل على النهاية الثانية لتدخلها.
+You may go in, Legendary Hero.	يمكنك الدخول أيها البطل الأسطوري.
+Welcome in #T's hidden room!	أهلاً بك في غرفة #T السرية!
+I am Vincent, I thought and encoded the game.	أنا Vincent، من فكّر في اللعبة وبرمجها.
+Hi, I am Lobalùz. *I helped invent the game, made some new graphics, tested the majority of the dungeons, and translated the texts.	مرحباً، أنا Lobalùz. *ساعدت في ابتكار اللعبة، وصممت بعض الرسوم الجديدة، واختبرت معظم الزنزانات، وترجمت النصوص.
+Hello, I am Raiden! *I took care of drawing the illustrations of the game(... and also the clouds on the maps, but who cares actually...).	مرحباً، أنا Raiden! *تولّيت رسم الصور التوضيحية للعبة (... وأيضاً الغيوم على الخرائط، لكن من يهتم فعلاً...).
+We may find other drawings from me on the following adress : http://alandar.deviantart.com	يمكنك العثور على رسومات أخرى لي على العنوان التالي: http://alandar.deviantart.com
+Monsters sank my boat... *I'm sorry, you will have to swim now...	الوحوش أغرقت قاربي... *آسف، سيتعين عليك السباحة الآن...
+Temple of Courage	معبد الشجاعة
+Temple of Wisdom	معبد الحكمة
+Temple of Power	معبد القوة
+Abyss Ruins	أطلال الأعماق
+Phantom Pyramid	الهرم الشبحي
+Temple of Earth	معبد الأرض
+Temple of Air	معبد الهواء
+Temple of Water	معبد الماء
+Temple of Goddesses	معبد الإلهات
+Tower of Gem	برج الجواهر
+Final Destination	الوجهة النهائية
+MONSTERS 	الوحوش 
+PLAYER SELECT	اختيار اللاعب
+OPTIONS	الخيارات
+RECORDS	السجلات
+MUSIC	الموسيقى
+SOUNDS	المؤثرات
+RETURN	رجوع
+BEST TIME : 	أفضل وقت : 
+#% RANK	رتبة #%
+ULTIMATE RANK	الرتبة القصوى
+SPEED RANK	رتبة السرعة
+ERASE	مسح
+ERASE ?	مسح ؟
+YES	نعم
+NO	لا
+LOAD	تحميل
+CANCEL	إلغاء
+Return to the game: A - Next: Right	العودة إلى اللعبة: A - التالي: يمين
+Read / Open / Speak: B	القراءة / الفتح / التحدث: B
+Confirm / Pass text: A	تأكيد / تخطي النص: A
+Move Link: Left stick	تحريك Link: عصا التحكم اليسرى
+Run: hold R	الركض: اضغط R مطولاً
+Use sword: X	استخدام السيف: X
+Spin attack: hold X then release	هجوم دوّار: اضغط X مطولاً ثم أفلت
+Item selection menu: D-Pad right	قائمة اختيار الغرض: D-Pad يمين
+Use selected object: Y	استخدام الغرض المحدد: Y
+Carry: A	الحمل: A
+See the map: L (outside or dungeons)	عرض الخريطة: L (في الخارج أو الزنزانات)
+See the map: L (in dungeons)	عرض الخريطة: L (في الزنزانات)
+See defeated monsters: D-Pad up	عرض الوحوش المهزومة: D-Pad أعلى
+See caught fishes: D-Pad down	عرض الأسماك المصطادة: D-Pad أسفل
+See barter items: D-Pad left	عرض أغراض المقايضة: D-Pad يسار
+Oni Link transformation: R then L	تحول Oni Link: R ثم L
+Look around: Right stick	النظر حولك: عصا التحكم اليمنى
+Save / Quit: Start	حفظ / خروج: Start
+HELP #/#	مساعدة #/#
+Oni Link transformation: L + R	تحول Oni Link: L + R
+Return to the game: A - Previous: Left	العودة إلى اللعبة: A - السابق: يسار
+BARTER ITEMS	أغراض المقايضة
+ BAGS OF RICE	أكياس أرز
+ BAG OF RICE	كيس أرز
+ JARS OF SPICES	برطمانات توابل
+ JAR OF SPICES	برطمان توابل
+ BAGS OF OLIVES	أكياس زيتون
+ BAG OF OLIVES	كيس زيتون
+ PEARLS	لآلئ
+ PEARL	لؤلؤة
+ FEATHERS	ريشات
+ FEATHER	ريشة
+ CHICKENS	دجاجات
+ CHICKEN	دجاجة
+ TAPESTRIES	سجاجيد
+ TAPESTRY	سجادة
+ AMULETS	تمائم
+ AMULET	تميمة
+ PERFUMES	عطور
+ PERFUME	عطر
+ MAGMA ROCKS	صخور حمم
+ MAGMA ROCK	صخرة حمم
+ FROSTY ROCKS	صخور جليدية
+ FROSTY ROCK	صخرة جليدية
+ PEPPER	فلفل
+ COGWHEEL	ترس
+ GAUGE	مقياس
+ WHEEL	عجلة
+ ENERGY CORE	نواة طاقة
+RANK : Legendary Hero	الرتبة : البطل الأسطوري
+RANK : Hero of Two Worlds	الرتبة : بطل العالمين
+RANK : Hero of Hyrule	الرتبة : بطل Hyrule
+RANK : Hero of Termina	الرتبة : بطل Termina
+RANK : Hero of Time	الرتبة : بطل الزمن
+RANK : UNKNOWN	الرتبة : مجهولة
+#% complete the game.	أنهِ اللعبة بنسبة #%.
+RANK : Legendary Sword Master	الرتبة : سيّاف أسطوري
+RANK : Sword Master	الرتبة : سيّاف ماهر
+RANK : Swanky	الرتبة : متباهٍ
+RANK : Bigheaded	الرتبة : متعجرف
+RANK : Proud	الرتبة : فخور
+Complete the game without dying,	أنهِ اللعبة دون أن تموت،
+with # hearts at the very most,	مع # قلوب على الأكثر،
+and without buying a bottle.	ودون شراء أي زجاجة.
+RANK : Legendary Marathon Runner	الرتبة : عدّاء ماراثون أسطوري
+RANK : Two Worlds Marathon Runner	الرتبة : عدّاء ماراثون العالمين
+RANK : Hyrule Marathon Runner	الرتبة : عدّاء ماراثون Hyrule
+RANK : Termina Marathon Runner	الرتبة : عدّاء ماراثون Termina
+RANK : Marathon Runner of Time	الرتبة : عدّاء ماراثون الزمن
+Complete the game in less than	أنهِ اللعبة في أقل من
+seven hours.	سبع ساعات.
+RESULTS :	النتائج :
+Game time: 	وقت اللعب: 
+Dead 	متّ 
+ times	مرات
+Pieces of heart: 	قطع القلب: 
+Power Gems: 	جواهر القوة: 
+Objects: 	الأغراض: 
+Barter items: 	أغراض المقايضة: 
+Fishes: 	الأسماك: 
+Enemies: 	الأعداء: 
+You completed the game with 	أنهيت اللعبة بنسبة 
+RANK : 	الرتبة : 
+Legendary Sword Master	سيّاف أسطوري
+Sword Master	سيّاف ماهر
+Proud	فخور
+Legendary Hero	البطل الأسطوري
+Hero of Hyrule	بطل Hyrule
+Hero of Two Worlds	بطل العالمين
+Hero of Time	بطل الزمن
+Perfectionist	الكمالي
+Zelda Fan	معجب Zelda
+Keyboard professional	محترف لوحة المفاتيح
+Experienced	متمرّس
+Novice	مبتدئ
+Living dead	الميت الحي
+Kamikaze	انتحاري
+Legendary Marathon Runner	عدّاء ماراثون أسطوري
+Hyrule Marathon Runner	عدّاء ماراثون Hyrule
+Two Worlds Marathon Runner	عدّاء ماراثون العالمين
+Marathon Runner of Time	عدّاء ماراثون الزمن
+BOW	القوس
+FAIRY BOW	قوس الجنية
+HOOKSHOT	الخطاف
+BOMBS	القنابل
+FIRE ARROWS	السهام النارية
+RED GEMSTONE	الجوهرة الحمراء
+ANVIL	السندان
+HORSESHOE	حدوة الحصان
+JEWEL	الجوهرة
+LETTER	الرسالة
+WEDDING RING	خاتم الزواج
+HAMMER	المطرقة
+FIRE ROD	عصا النار
+ICE ROD	عصا الجليد
+LANTERN	الفانوس
+ICE ARROWS	السهام الجليدية
+BLUE GEMSTONE	الجوهرة الزرقاء
+OLD BOOT	حذاء قديم
+HEAVY HAMMER	المطرقة الثقيلة
+LITTLE BELL	الجرس الصغير
+AXE	الفأس
+ROPE	الحبل
+BRIDGE'S PLAN	خطة الجسر
+MAGIC HAMMER	المطرقة السحرية
+OCARINA OF TIME	أوكارينا الزمن
+FISHING ROD	صنارة الصيد
+SUPER FISHING ROD	صنارة الصيد الفائقة
+MEGA FISHING ROD	صنارة الصيد الخارقة
+LIGHT ARROWS	السهام الضوئية
+YELLOW GEMSTONE	الجوهرة الصفراء
+BOTTLE OF WINE	زجاجة نبيذ
+GOLD DUST	غبار الذهب
+MAGIC MIRROR	المرآة السحرية
+SPOON	الملعقة
+SKULL	الجمجمة
+IOU	سند الدين
+SAW	المنشار
+GREEN GEMSTONE	الجوهرة الخضراء
+CHART	الخريطة
+BROOM	المكنسة
+MARMELADE POT	برطمان المربى
+CROISSANT	الكرواسان
+BEER	الجعة
+NAILS	المسامير
+EMPTY BOTTLE	زجاجة فارغة
+RED POTION	جرعة حمراء
+GREEN POTION	جرعة خضراء
+BLUE POTION	جرعة زرقاء
+EQUIPMENT:	العتاد:
+FISHES 	الأسماك 
+Crawfish	جراد البحر
+Smelt	الإسملت
+Zebrafish	الزيبرا
+Goby	الجوبي
+Crab	السلطعون
+Eel larvae	يرقة ثعبان البحر
+Minnow	المنو
+Goldfish	السمكة الذهبية
+Bleak	البليك
+Gudgeon	الجودجون
+Loach	اللوش
+Stickleback	أبو شوكة
+Ruffe	الروف
+Blenny	البلني
+Magikarp	ماجيكارب
+Trout	السلمون المرقط
+Ayu	الأيو
+Black perch	الفرخ الأسود
+Eel	ثعبان البحر
+Catfish	السلور
+Largemouth	القاروص
+Huchen	الهوخن
+Barbell	البربل
+Lamprey	الجلكي
+Nase	الناز
+Salmon	السلمون
+Sturgeon	الحفش
+Arctic charr	الشار القطبي
+Carp	الشبوط
+Brown bullhead	السلور البني
+SETTINGS	الإعدادات
+Language	اللغة
+Automatic	تلقائي
+Touch controls	أزرار اللمس
+ON	تشغيل
+OFF	إيقاف
+Edit controls	تعديل الأزرار
+Controls opacity	شفافية الأزرار
+Controls size	حجم الأزرار
+Vibration	الاهتزاز
+Screen mode	وضع الشاشة
+Original #:#	الأصلي 4:3
+Stretch	تمديد
+Pixel perfect	بكسلات حادة
+Image filter	مرشح الصورة
+Sharp	حاد
+Smooth	ناعم
+Swap A/B (gamepad)	تبديل A/B (اليد)
+Show FPS	إظهار الإطارات
+Hide touch with gamepad	إخفاء اللمس مع اليد
+Port credits	حقوق النسخة
+Close	إغلاق
+Back	رجوع
+PORT CREDITS	حقوق النسخة
+Telegram	تيليجرام
+Port By: The Soim	النقل بواسطة: The Soim
+Release: v#.#.#	الإصدار: v#.#.#
+Drag buttons to move them	اسحب الأزرار لتحريكها
+The Legend of Zelda: Time to Triumph	The Legend of Zelda: Time to Triumph
+Engine: SDL# (image, mixer)	المحرك: SDL2 (image وmixer)
+Fan-made, non-commercial project.	مشروع معجبين غير تجاري.
+Copyright #-# Vincent Jouillat	حقوق النشر 2007-2009 Vincent Jouillat
+Programming and team leader: Vincent Jouillat	البرمجة وقيادة الفريق: Vincent Jouillat
+Script and translation: Lobaluz	السيناريو والترجمة: Lobaluz
+Graphics: Harvestland	الرسوم: Harvestland
+Illustrations: Raiden	الرسوم التوضيحية: Raiden
+Android port: The Soim	نسخة أندرويد: The Soim
+Code base: Vita and #DS ports (littlebalup, nop#)	الأساس البرمجي: نسختا Vita و3DS (littlebalup وnop90)
+Auto-save on exit	حفظ تلقائي عند الخروج

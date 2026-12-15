@@ -1,0 +1,39 @@
+SETTINGS	الإعدادات
+Language	اللغة
+Automatic	تلقائي
+Touch controls	أزرار اللمس
+ON	تشغيل
+OFF	إيقاف
+Edit controls	تعديل الأزرار
+Controls opacity	شفافية الأزرار
+Controls size	حجم الأزرار
+Vibration	الاهتزاز
+Screen mode	وضع الشاشة
+Original 4:3	الأصلي 4:3
+Stretch	تمديد
+Pixel perfect	بكسلات حادة
+Image filter	مرشح الصورة
+Sharp	حاد
+Smooth	ناعم
+Swap A/B (gamepad)	تبديل A/B (اليد)
+Show FPS	إظهار الإطارات
+Hide touch with gamepad	إخفاء اللمس مع اليد
+Port credits	حقوق النسخة
+Close	إغلاق
+Back	رجوع
+PORT CREDITS	حقوق النسخة
+Telegram	تيليجرام
+Port By: The Soim	النقل بواسطة: The Soim
+Release: v#.#.#	الإصدار: v#.#.#
+Drag buttons to move them	اسحب الأزرار لتحريكها
+The Legend of Zelda: Time to Triumph	The Legend of Zelda: Time to Triumph
+Engine: SDL2 (image, mixer)	المحرك: SDL2 (image وmixer)
+Fan-made, non-commercial project.	مشروع معجبين غير تجاري.
+Copyright 2007-2009 Vincent Jouillat	حقوق النشر 2007-2009 Vincent Jouillat
+Programming and team leader: Vincent Jouillat	البرمجة وقيادة الفريق: Vincent Jouillat
+Script and translation: Lobaluz	السيناريو والترجمة: Lobaluz
+Graphics: Harvestland	الرسوم: Harvestland
+Illustrations: Raiden	الرسوم التوضيحية: Raiden
+Android port: The Soim	نسخة أندرويد: The Soim
+Code base: Vita and 3DS ports (littlebalup, nop90)	الأساس البرمجي: نسختا Vita و3DS (littlebalup وnop90)
+Auto-save on exit	حفظ تلقائي عند الخروج
