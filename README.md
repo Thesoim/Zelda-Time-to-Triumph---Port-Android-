@@ -56,6 +56,8 @@ Touch-button positions, button scale, overall control size, transparency, vibrat
 
 ## Credits and Rights
 
-Zelda: Time to Triumph was created by Vincent Jouillat, with original contributions by Lobalùz, Harvestland, and Raiden. This Android port is an independent, non-commercial fan project and is not affiliated with or endorsed by Nintendo or the original creators. All rights to the original game and its assets remain with their respective owners. See [`LICENSE-ORIGINAL-GAME.txt`](LICENSE-ORIGINAL-GAME.txt) for the original project’s rights notice.
+The original game was created by Vincent Jouillat, with contributions to the original release by Lobalùz, Harvestland, and Raiden. This Android adaptation builds on prior community platform ports, including the PlayStation Vita port by littlebalup and the Nintendo 3DS port by nop90. These contributors are credited for their respective upstream work and are not represented as Android-port developers.
 
-Android port by [The Soim](https://t.me/thesoim). The project also includes SDL2, SDL2_image, SDL2_mixer, libxmp, stb, and Noto Sans Arabic components under their respective licenses.
+The Android port is maintained by [The Soim](https://t.me/thesoim), who adapted the project for Android and implemented the mobile platform layer, including touch controls, controller support, Android settings, and Arabic-language support. This is an independent, non-commercial fan project and is not affiliated with or endorsed by Nintendo or the original creators. All rights to the original game and its assets remain with their respective owners. See [`LICENSE-ORIGINAL-GAME.txt`](LICENSE-ORIGINAL-GAME.txt) for the original project’s rights notice.
+
+The project also includes SDL2, SDL2_image, SDL2_mixer, libxmp, stb, and Noto Sans Arabic components under their respective licenses.
